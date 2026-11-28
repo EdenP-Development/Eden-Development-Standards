@@ -1,6 +1,9 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## PORT-WEB-23 — Final website feedback cleanup (2026-11-28)
+Updated public index, support and Sudoku pages to present itch.io feedback as the normal route rather than an unfinished dedicated support service. Three exact readbacks passed; last public source commit c49c0fd0ec6db24b6909ea31b553ddb109bf4a38. General website privacy remains unchanged, including honest lack of private contact; no product notice approval. No CSS, artwork, application or hosting settings changed. Noindex retained. Integrity run 46199763857 and browser run 46199763776 queued at inspection; deployment and test success not independently verified. Next review actual live site visually, check existing CI/deployment results, obtain owner authorization to enable indexing and publish staged sitemap. No additional infrastructure planned.
+
 ## PORT-WEB-22 — Owner-directed lightweight support (2026-11-28)
 Owner explicitly chose itch.io public comments for ordinary game feedback and deferred a dedicated support inbox, contact forms, helpdesk and paid support services. A dedicated inbox is no longer a blanket website launch gate. Public comments are not suitable for confidential or personal information; applicable private-contact, privacy, security and storefront requirements remain release-specific gates and must be resolved when required. Keep accurate visitor privacy and installation guidance. Next: final visual/content review and explicit indexing authorization; no new infrastructure. This supersedes earlier blanket contact prerequisites, not actual mandatory obligations.
 
