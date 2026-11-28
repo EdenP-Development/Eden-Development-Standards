@@ -104,3 +104,12 @@ main #help p{margin:.7rem 0}
 .standalone .hero{max-width:75ch}
 .taters{background:#faf5e9}.taters .action{background:#785633}
 .phosphor{background:#101923;color:#edf2f5}.phosphor .intro,.phosphor .card p,.phosphor footer{color:#cad5df}.phosphor a{color:#b4e3ef}.phosphor .card{background:#1d303e;border-color:#465b6a}.phosphor .action{background:#9de2da;color:#101923}.phosphor .skip:focus{color:#101923}.phosphor a:focus-visible{outline-color:#9de2da}
+
+/* PORT-WEB-24: compensate for adaptive launcher foreground safe-zone padding only in the collection. */
+.gridmates-hub .icon-frame{width:140px;height:140px;max-width:100%;flex:none;border-radius:20%;overflow:hidden;background:#214F3F;display:grid;place-items:center}
+.gridmates-hub .icon-frame.ws-frame{background:#08351F}
+.gridmates-hub .icon-frame .product-icon{width:100%;height:100%;border-radius:0;background:transparent;transform:scale(var(--icon-zoom,1))}
+.gridmates-hub .ws-frame{--icon-zoom:1.55}
+.gridmates-hub .gh-frame{--icon-zoom:1.7}
+.gridmates-hub .cr-frame{--icon-zoom:1.22}
+@media(max-width:480px){.gridmates-hub .icon-frame{width:128px;height:128px}}
