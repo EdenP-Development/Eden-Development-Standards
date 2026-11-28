@@ -18,7 +18,7 @@ Read website/CONTINUE_HERE.md and fresh main in EdenP-Development/Eden-Developme
 Rovers of Fortune is explicitly excluded by owner direction. Public listing alone does not warrant inclusion. New projects need public suitability and owner direction; existing private repositories are not an obstacle to accurate coverage of already public games.
 
 ## Public integrity verification
-Before publication run `python -m unittest discover -s website/qa -v` and `python website/qa/audit_public.py`. Review exact-revision Public website integrity CI. This is detection only; automatic Cloudflare deployment is independent. Deliberately revise prelaunch checks at authorized indexing activation.
+Before publication run `python -m unittest discover -s website/qa -p test_audit_public.py -v` and `python website/qa/audit_public.py`. Review exact-revision Public website integrity CI. This is detection only; automatic Cloudflare deployment is independent. Deliberately revise prelaunch checks at authorized indexing activation.
 
 ## Privacy handoff
 Use [portfolio privacy readiness](PRODUCT_PRIVACY_READINESS.md) for public-safe release coordination and the existing project data-handling template for detailed evidence. Product notices require exact distributed-release verification and owner approval before publication.
