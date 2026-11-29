@@ -1,5 +1,22 @@
 # PORT-04 — Shared standards adoption audit
 
+## AUDIT-FIX-05 — Current adoption checkpoint (2026-11-29)
+
+Supersedes dated PORT-04 status rows for coordination, not their historical evidence. Scope: eight active showcased products; documentary/source review and selected CI receipts from FIX-01–04, not exhaustive fresh acceptance. APP_REGISTRY.json and latest product handoffs own exact identity/evidence; no automatic feature rollout.
+
+| Product | Preserve / adopt when useful | Next product-owned gate |
+| --- | --- | --- |
+| Sudoku | Release reference; existing shared audio, curated identity, reactions and coach; preserve separate Beta2 public and Beta3 owner candidate | Beta4 calibration and accepted candidate; Amazon scout owns privacy/audience/store review; archive accepted builds |
+| Word Search | Own books, albums, backups, result cards; shared branding/audio only when helpful | Reconcile QA120 and beta126 with active branch; failed startup checks remain unresolved; handset and final disclosure |
+| Grid Hunt | Own Academy/expedition progression and earned ledger; QA609 upgrade receipt | Consolidated physical review, public scope and OS backup decision (allowBackup=true); no mandatory multiplayer |
+| Crossroads | Frozen offline beta, deterministic rules, existing startup/identity | Resolve permanent signed candidate receipt, final package and physical acceptance; no new feature scope solely for alignment |
+| Sector Rebound | Standalone approved identity, maze/combat, existing 2.5s branding direction | Separate touch failure and actual two-device play, permanent beta identity, signed candidate and disclosures |
+| The Last Taters | Public Alpha 0.12 owner-reported; local world continuity, incremental performance work | Product-owned benchmark evidence, hosted save continuity, exact public archive and policy; future native engine work separate |
+| Operation Phosphor | Browser RC8 and separate test-only Android Preview; existing arcade modes | Physical Preview playtest and exact browser artifact/privacy verification; production identity only when needed |
+| Eden Comms | Independent security charter, lifecycle lessons only | Internal 10100 receipt recorded; actual physical/independent security acceptance and exact current policy; NO-SHIP remains |
+
+Shared adoption policy: stable IDs, exact approved assets, rights and provenance, accessible controls, preserve saves/signers, scoped test receipts and recoverable archives are common foundations. Shared soundtrack, names, emotes, collections, startup implementation, multiplayer and result sharing are optional product-specific choices, not mandatory parity. Sudoku reference maturity does not certify all features. Existing audio/identity/communication references remain canonical; no additional binary duplication. Startup timing/physical acceptance and commercial rights evidence remain product-specific. Seven unified game drafts and specialized Comms draft prepared; none approved/published by audit. Independent signer custody and durable archive evidence not established by audit. No new product source or store changes.
+
 ## PORT-15 — Practical shared GridMates reuse (2026-11-28)
 
 Reopened audio, communication, identity and existing adoption records, plus Sudoku source-pinned b61d464 documentation. Latest signed Beta 3 owner upgrade acceptance recorded in SUDOKU_AMAZON_SCOUT.md; this is not feature-by-feature physical approval or public storefront acceptance. Shared assets and behavior are reusable candidates, not compulsory release dependencies.
