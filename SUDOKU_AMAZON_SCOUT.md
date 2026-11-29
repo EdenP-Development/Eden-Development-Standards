@@ -15,3 +15,6 @@ Realistic violence None; cartoon violence None; drugs None; nudity None; sex Non
 - Preserve existing itch and future Play options. No app changes or storefront mutations in this checkpoint.
 
 See AMAZON_APPSTORE_READINESS.md and templates/AMAZON_RELEASE_RECEIPT.md. Policy printouts are partial; official live guidance supplement recorded in playbook. No legal certification or release approval.
+
+## Questionnaire and release-track evidence — 2026-11-28
+Owner screenshots show seven content severity answers None, Academic No, personal info/accounts No, ads No, gambling No, location No, communication Yes. Actual selections observed, not final verified attestations. Personal information/location and child-directed obligations remain open. Release details export shows empty package upload, device selection unavailable until upload, optional date/timezone and testing instructions, mandatory unchecked export compliance. Fire OS only; no Vega. Assess exact release crypto/exports before certification; no classification made. Draft reviewer instructions: no login, solo/daily, coach, local same-version two-device Wi-Fi play, preset communication, no ads/IAP; verify against candidate before use. GO preparation/HOLD upload and submission pending exact candidate and owner authorization.
