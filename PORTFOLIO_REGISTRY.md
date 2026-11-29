@@ -489,3 +489,6 @@ QA https://github.com/EdenP-Development/the-last-taters/commit/99844eaf67a8e9e66
 
 ## TAT-MAT-01D — first private runtime integration (2026-11-29)
 Active transaction experiment 46239999187 passed nine paired checkpoints and 210 natural modular debits. Prior nine workflows green. Private branch now loads generated construction.js and routes debit/refund through module, with absent-module legacy fallback; package and tests updated through daf83d8. New runtime blob 62cb6625, version 0.12.1/v16 unchanged, public unchanged. Current full regression suite pending; verify before adaptive housing changes.
+
+## TAT-ADAPT-01 — urgent housing alternative (2026-11-29)
+Integrated accounting baseline dbe4e33 all nine workflows passed, including exact packaged save smoke. Private candidate https://github.com/EdenP-Development/the-last-taters/commit/4b0d28833c6bd9575b1431e386b88fa020f7438c allows known affordable huts when urgent housing and preferred cottage unaffordable. Paired Day200 run 46241827547 pending; no improvement claim. Runtime 0.12.1/v16, public unchanged. Verify tests and tradeoffs before material expansion.
