@@ -9,3 +9,11 @@ Key custody status (no secrets):
 Save migration evidence and limitations:
 Outstanding blockers, deferred scope and next action:
 Shared standards: https://github.com/EdenP-Development/Eden-Development-Standards
+
+## Lightweight milestone SITREP (as appropriate)
+Intent / desired outcome:
+Current objective and success criteria:
+Executed work and verified evidence:
+Blockers / limitations / owner decisions needed:
+Next concrete action and deferred scope:
+For major releases or incidents, append an AAR: intended versus actual outcome; what worked; what did not; corrective action, owner and reusable lesson. Avoid duplicate reports; existing release receipts and handoffs suffice. Use the flexible one-third planning/two-thirds execution heuristic; mandatory gates remain binding.
