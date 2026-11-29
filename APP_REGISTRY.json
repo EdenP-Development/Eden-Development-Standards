@@ -252,6 +252,16 @@
       "future_google_play": {
         "status": "long_term_not_configured",
         "beta_save_migration": "not promised"
+      },
+      "audit_candidate_scope": {
+        "persistent_qa": 120,
+        "signed_beta_candidate": 126,
+        "startup_branch": "feature/shared-startup-branding-2026-11-25",
+        "startup_failed_runs": [
+          45573661331,
+          45573661287
+        ],
+        "status": "existing separate channels accurate; startup not accepted; consolidate in product chat"
       }
     },
     {
@@ -337,6 +347,19 @@
         "status": "Chapter 3 candidate authored, not published; combined CI pending",
         "handoff": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/blob/feature/gh-v02-in-puzzle-map-look/docs/CURRENT_DEVELOPMENT_HANDOFF.md",
         "next": "Generalize chapter runtime/navigation, integrate Chapter 3 and route marker, settings/interface cleanup, save upgrade and consolidated alpha QA; owner physical playtest before release."
+      },
+      "audit_current_qa": {
+        "version_code": 10609,
+        "version_name": "0.3.0-gh02c-qa.609",
+        "source": "0e173857e7a3e7d16bc04f5fe02875c2018d1586",
+        "package_id": "com.playereden.gridmates.gridhunt.qa",
+        "certificate_sha256": "0ff2e763e5667bdfda45aab662639ea6c1c7efa813f82cd4a5cdba8225febd52",
+        "apk_sha256": "15352bd8dedd3b05cf1021927a5609733fe02eab182928ba7c5c07571dfdb31f",
+        "evidence": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/46130087809",
+        "artifact": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/46130087809/artifacts/15257560459",
+        "status": "all_three_jobs_success_including_emulator_upgrade_QA345_to_candidate",
+        "physical_acceptance": "not verified",
+        "artifact_bytes": "not independently retrieved"
       }
     },
     {
@@ -1031,6 +1054,14 @@
             "physical_total": 20
           }
         }
+      },
+      "audit_current_review": {
+        "source": "c2447b5d0c98ab717acda9dba2cbcbfdd653c934",
+        "version_code": 50,
+        "package_id": "com.playereden.ricochetrumble.review17qa",
+        "apk_sha256": "911cfdc6143b4d8443448f41e3d6bfe330d94f1c646fe6eda806dc3f0502750b",
+        "evidence": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/46107618938",
+        "status": "disposable debug review only; separate native touch workflow failure 46108205300; no production signing or publication"
       }
     },
     {
@@ -1138,6 +1169,19 @@
         "upgrade_qa_workflow": "https://github.com/EdenP-Development/Eden-Comms/actions/workflows/preview-upgrade-qa.yml",
         "upgrade_evidence": "https://github.com/EdenP-Development/Eden-Comms/blob/5803c646ff211ff01b49135e826388f2c23acfe8/docs/evidence/preview-200040-to-200043-upgrade.json",
         "signer_rejection_evidence": "https://github.com/EdenP-Development/Eden-Comms/blob/008d72a18ecfd341a1b74790378948a59fb5b5c2/docs/evidence/preview-200043-signer-rejection.json"
+      },
+      "audit_current_internal": {
+        "version_code": 10100,
+        "version_name": "0.2.12-internal-10100",
+        "source": "dc5075228ee155188600a13a430a111c77cd888f",
+        "package_id": "com.edenpractical.comms",
+        "certificate_sha256": "dad2159585f8bc804c47de056bf8a2c2f546ad25893cb64e0448eb0cf8676d06",
+        "apk_sha256": "250323d90edf73d2bc706dbc9b99f07e7d0845f5844482dfcedeccdc3060d3be",
+        "evidence": "https://github.com/EdenP-Development/Eden-Comms/actions/runs/46220791472",
+        "artifact": "https://github.com/EdenP-Development/Eden-Comms/actions/runs/46220791472/artifacts/15293299610",
+        "expires_at": "2026-12-06T03:33:20Z",
+        "status": "signed_internal_only_CI_identity_verified_not_existing_install_continuity",
+        "security_gate": "NO-SHIP; physical and independent review remain mandatory"
       }
     },
     {
@@ -1229,6 +1273,12 @@
           "signing_environment": "crossroads-beta-signing",
           "environment_protections_verified": false
         }
+      },
+      "audit_current_freeze": {
+        "source": "f99409374beb652f3661e872813c8bd392e57427",
+        "native_qa_run": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46217151101",
+        "harness_source": "4fdf27de8f8c104c962eb7a9bc5f636ada0b8e81",
+        "status": "native QA success; current permanent signing execution not located in inspected run list; physical acceptance pending"
       }
     },
     {
