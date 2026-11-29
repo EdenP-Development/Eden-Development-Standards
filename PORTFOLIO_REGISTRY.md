@@ -31,7 +31,7 @@ Read this first after chat recovery. This dated summary supersedes older managem
 | Product | Current documented position | Next practical action |
 | --- | --- | --- |
 | Sudoku | Public beta channel established; Beta 2 recorded on itch; Beta 3 owner install-over/save preservation reported in conversation, exact public upload/download reconciliation outstanding; inspected development handoff STAB-10.08 older than owner feedback | Reconcile exact distributed version and archive in product chat; Beta 4 gameplay difficulty and header review |
-| The Last Taters | Public Alpha 0.12 documented; 0.12.1 private candidate; rendering/performance work underway | Finish authentic promotional exports and measured performance improvements; preserve saves |
+| The Last Taters | Public Alpha 0.12 documented; private 0.12.1 Smooth Garden owner reports improved smoothness; maintenance native-save/audio smoke passed; three seeded Gardens reached Day100 | Day200 longevity exploration running; inspect stone scarcity and history retention; physical device and release approval remain open |
 | Operation Phosphor | Browser RC8 documented; separate offline Android Preview | Gameplay and physical Android review when practical; keep public claims scoped |
 | Word Search | Signed build 126 launcher and emulator upgrade documented; inspected branch may be stale | Find newest product handoff, consolidate current candidate, real-device acceptance before beta |
 | Crossroads | Frozen offline Beta 1 candidate and approved promotional cover; no public release established | Permanent signing, physical acceptance, release-specific disclosures and owner publication decision |
@@ -417,3 +417,6 @@ Owner console captures confirm actual questionnaire selections and new unified F
 
 ## SCOUT-07A — Unified privacy policy standard (2026-11-28)
 Owner chose one comprehensive product policy. Master templates/PRODUCT_PRIVACY_POLICY.md and consolidated Sudoku Beta3 website/drafts/sudoku-privacy.md (ebafa9d) verified, 23 sections. PRIVACY_STANDARDS.md adopts template; existing evidence registers retained, no redundant public policy. Draft only, no website/app/store changes. Next actual Amazon gates: publisher/contact, child/UGC/privacy determination, Fire testing, rights, exports, approved notice and links. GROW-03 deferred.
+
+## TAT-PORT-03B — The Last Taters (2026-11-28)
+Private development handoff: https://github.com/EdenP-Development/the-last-taters/commit/858084a6b21d17427abb241d644500e76fd8cb48 . Day100 run 46217836248 passed all 18 checkpoints across three natural seeded Gardens, final populations 50/58/51; no runtime faults or save assertion failures. All seven workflows green on 3b1caeb. Day200 run 46218424188 in progress at inspection. Owner reported improved Smooth Garden playtest; maintenance browser save reload and audio activation verified, not subjective audio or physical-device certification. No public release, signer or save format changes. Next analyze longer simulation, then address evidenced bottlenecks; retain browser-first and eventual native migration direction.
