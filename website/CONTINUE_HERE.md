@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## PORT-WEB-26 — Search discovery checkpoint
+
+PORT-WEB-26 (2026-11-28): Owner continued explicit search-discovery milestone. Atomic public commit e516472d3865db9e7f84108397d99c631eec9ed2 changes 15 page robots directives to index,follow, publishes exact staged sitemap and robots.txt in website/public, updates existing offline and live audits and makes live audit dispatch-only to avoid racing Cloudflare deployment. Commit diff and key-file readbacks verified. Integrity 46208831163 and browser 46208831182 in progress at inspection; production deployment, HTTP headers, live sitemap/routes and actual search inclusion remain unverified. Next verify existing CI and actual deployment, run live audit after deployment, then normal maintenance. No design, game, store, paid service or product privacy approval changes.
+
 ## PORT-WEB-25 — Visual closeout and verification (2026-11-28)
 
 PORT-WEB-24 browser run 46200797267 and corrected integrity run 46200824089 both completed success, confirmed from GitHub Actions. Owner supplied live GridMates collection screenshot showing normalized icon sizes; current presentation is acceptable for practical closeout, no further icon tuning planned. Earlier 30/30 route and 90/90 responsive evidence retained for tested revisions. Remaining action: explicit owner authorization to remove noindex and publish staged sitemap, update existing checks to match authorized indexing state, verify actual deployment and routes, then maintenance. No index activation, deployment or public source changes in this checkpoint. Dedicated support deferred per PORT-WEB-22; no new infrastructure. See PORTFOLIO_REGISTRY.md current snapshot for portfolio recovery.
