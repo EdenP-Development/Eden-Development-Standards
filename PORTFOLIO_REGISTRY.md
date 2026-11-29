@@ -483,3 +483,6 @@ Disposable package QA https://github.com/EdenP-Development/the-last-taters/commi
 
 ## TAT-MAT-01C.3A PASS — 2026-11-29
 Run https://github.com/EdenP-Development/the-last-taters/actions/runs/46238343182 passed four exact Chromium boot cases, seeded Day7 checkpoint parity and instrumented placement/withdrawal/commitment checks. Next disposable modular debit integration before production switching. Runtime/v16/public release unchanged; physical device and full-state parity not certified.
+
+## TAT-MAT-01C.3B — active transaction experiment (2026-11-29)
+QA https://github.com/EdenP-Development/the-last-taters/commit/99844eaf67a8e9e66c068e9230e800c7ef77165e redirects actual debit/refund in disposable instrumented browser only. Three paired seeds through Day25; run 46239999187 in progress at inspection. Prior nine workflows green on 0b6d938. No production switch, save or public changes; verify before promotion.
