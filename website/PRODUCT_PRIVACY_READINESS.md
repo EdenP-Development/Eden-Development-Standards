@@ -87,3 +87,6 @@ Signed Beta 3 candidate source and CI APK identity reconciled in ../SUDOKU_AMAZO
 
 ## SCOUT-07A — Unified policy pilot
 Sudoku Beta3 website/drafts/sudoku-privacy.md now follows the 23-section templates/PRODUCT_PRIVACY_POLICY.md (commit ebafa9d, verified exact readback). Single public product-specific document intended, internal evidence stays in existing records. Explicit absent features, unresolved brackets and publication hold retained; Beta2 draft unchanged. No approval, public URL or deployment.
+
+## SCOUT-10D — Shared contact closeout (2026-11-29 ET)
+Recommend one monitored private contact for privacy, parental and safety requests across products; itch comments remain ordinary feedback only. Actual responsible publisher/contact and required legal particulars await owner confirmation; no guessed address or incorporation claim. See SUDOKU_AMAZON_SCOUT.md SCOUT-10D for narrow Amazon inquiry draft. Exact product review and approval remain mandatory; no policy or live site publication.
