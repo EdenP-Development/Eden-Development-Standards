@@ -501,3 +501,6 @@ Owner completed shared Google Forms setup and prefers moving on without blocking
 
 ## TAT-ADAPT-02B — compact quarry trial (2026-11-29)
 All ten workflows on 26a1951 green. Day200 diagnostics distinguish no exposed edges, sampled route failures and spacing rejection. Runtime https://github.com/EdenP-Development/the-last-taters/commit/75c2f65b963b17766a20641d30a96efd972d3f7c allows compact quarry search only when standard search fails, severe shortage and no productive quarry. Tests/CI pending; next isolate against housing-only baseline and count actual compact placements. v16/public unchanged.
+
+## TAT-ADAPT-02C — isolated quarry evaluation (2026-11-29)
+140 compact quarry fixtures passed run 46245742718. QA b7ee794 tracks compact choices/matched placements; workflow 296d255 compares housing-only pinned control against current candidate. Run https://github.com/EdenP-Development/the-last-taters/actions/runs/46246016405 pending at inspection. No new production changes, v16/public unchanged. Review paired outcomes before policy decision.
