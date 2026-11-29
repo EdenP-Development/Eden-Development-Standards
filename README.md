@@ -1,5 +1,8 @@
 # Eden Development Standards
 
+## Current recovery starting point (2026-11-28)
+Read the [current portfolio snapshot](PORTFOLIO_REGISTRY.md#current-portfolio-snapshot--port-13--port-web-25-2026-11-28) and [website handoff](website/CONTINUE_HERE.md) before resuming. Shared foundations are sufficient for current scale. Finish website indexing only after owner authorization; then prioritize playable product releases, real-device feedback and recovery of accepted artifacts. No additional infrastructure without a concrete need.
+
 ## Owner direction — build for scale, not perfection (2026-11-28)
 Favor finished, enjoyable, reliable products and practical incremental growth. Before adding work, ask whether it solves a current problem, reduces repeated work, protects players or materially improves the experience; if it can be added later without substantial rework, defer it. Use stable interfaces and existing tools; avoid speculative infrastructure, duplicated documentation and perfection-driven milestone chains. Keep mandatory security, privacy, rights, signing, save preservation and release acceptance gates intact. Match effort to current risk and actual scale. Record material decisions and next actions in the existing GitHub handoff; read fresh main and current product handoff after chat recovery. This direction applies portfolio-wide, not just the website.
 
