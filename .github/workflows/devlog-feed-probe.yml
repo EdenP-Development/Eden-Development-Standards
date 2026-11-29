@@ -1,0 +1,34 @@
+name: Devlog feed verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'website/qa/devlog_*.py'
+      - 'website/qa/test_devlog_feed.py'
+      - '.github/workflows/devlog-feed-probe.yml'
+permissions:
+  contents: read
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s website/qa -p test_devlog_feed.py -v
+  public-feeds:
+    needs: fixtures
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python website/qa/devlog_probe.py
