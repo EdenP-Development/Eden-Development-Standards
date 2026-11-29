@@ -113,3 +113,12 @@ main #help p{margin:.7rem 0}
 .gridmates-hub .gh-frame{--icon-zoom:1.7}
 .gridmates-hub .cr-frame{--icon-zoom:1.22}
 @media(max-width:480px){.gridmates-hub .icon-frame{width:128px;height:128px}}
+
+/* DEVLOG-NEWS:START */
+.devlog-news{max-width:100%;min-width:0}
+.devlog-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:.75rem}
+.devlog-list li{min-width:0;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 22%,transparent);border-radius:12px;padding:1rem}
+.devlog-list li p{font-size:.875rem;margin:0 0 .35rem;overflow-wrap:anywhere}
+.devlog-list li a{display:flex;align-items:center;min-height:44px;font-weight:650;overflow-wrap:anywhere}
+.devlog-news>p{font-size:.875rem}
+/* DEVLOG-NEWS:END */
