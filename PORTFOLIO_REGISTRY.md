@@ -465,3 +465,6 @@ Module https://github.com/EdenP-Development/the-last-taters/commit/bd5caf0bb64bd
 
 ## SCOUT-09B — Owner Fire tablet available (2026-11-29 ET)
 Owner has one Fire tablet, model unknown; physical test deferred until convenient. Continue virtual tablet/API and protocol QA without blocking ongoing development; actual Fire acceptance remains before submission. Fire plus Android phone sufficient for cross-device LAN smoke test, not Fire-to-Fire coverage. No hardware purchase, app changes or new testing claimed. Detailed next actions in SUDOKU_AMAZON_SCOUT.md SCOUT-09B.
+
+## TAT-MAT-01B — recipe identity and capabilities (2026-11-29)
+Catalog https://github.com/EdenP-Development/the-last-taters/commit/7d84d9e327f4b7e326e981fdaae38400fe2822ae ; foundation run 46232979134 passed legacy parity plus 21 versioned identities/capability snapshots and numerical bounds. Prior eight workflows on 2a7c257 green. Next classic browser integration seam and actual placement/cancellation parity, no runtime/save change yet. UI/art parallel.
