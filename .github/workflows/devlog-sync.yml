@@ -1,11 +1,12 @@
 name: Devlog synchronization
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/devlog-sync.yml'
+      - 'website/qa/devlog_*.py'
+      - 'website/qa/test_devlog_*.py'
   workflow_dispatch:
-    inputs:
-      publish:
-        description: Commit validated news changes to main (false = dry run)
-        type: boolean
-        default: false
 permissions:
   contents: read
 concurrency:
@@ -16,12 +17,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
-      contents: write
+      contents: read
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          persist-credentials: false
           ref: main
       - uses: actions/setup-python@v5
         with:
@@ -39,12 +40,3 @@ jobs:
           if not changes <= allowed: raise SystemExit('Unexpected changed paths: '+str(changes-allowed))
           print('Allowed changed paths:', sorted(changes))
           PY
-      - name: Commit changed outputs only
-        if: inputs.publish == true
-        run: |
-          git add website/public/spudacus.html website/public/sudoku.html website/public/the-last-taters.html website/public/operation-phosphor.html website/public/style.css website/devlog-cache/snapshot.json
-          if git diff --cached --quiet; then echo "No content changes"; exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public itch.io devlog summaries"
-          git push origin HEAD:main
