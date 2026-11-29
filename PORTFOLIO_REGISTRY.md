@@ -468,3 +468,6 @@ Owner has one Fire tablet, model unknown; physical test deferred until convenien
 
 ## TAT-MAT-01B — recipe identity and capabilities (2026-11-29)
 Catalog https://github.com/EdenP-Development/the-last-taters/commit/7d84d9e327f4b7e326e981fdaae38400fe2822ae ; foundation run 46232979134 passed legacy parity plus 21 versioned identities/capability snapshots and numerical bounds. Prior eight workflows on 2a7c257 green. Next classic browser integration seam and actual placement/cancellation parity, no runtime/save change yet. UI/art parallel.
+
+## TAT-MAT-01C.1 — placement lifecycle parity (2026-11-29)
+Fixture https://github.com/EdenP-Development/the-last-taters/commit/5fb6e547cf97a677ce615488ecf3073280d0d644 ; foundation run 46234272536 passed 260 controlled placement/withdrawal cases. Previous eight workflows on 0aa841c green. Next deterministic classic-script module bundle, isolated parity and offline package test before live switch. Runtime/v16/public unchanged.
