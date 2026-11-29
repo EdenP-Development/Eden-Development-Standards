@@ -471,3 +471,6 @@ Catalog https://github.com/EdenP-Development/the-last-taters/commit/7d84d9e327f4
 
 ## TAT-MAT-01C.1 — placement lifecycle parity (2026-11-29)
 Fixture https://github.com/EdenP-Development/the-last-taters/commit/5fb6e547cf97a677ce615488ecf3073280d0d644 ; foundation run 46234272536 passed 260 controlled placement/withdrawal cases. Previous eight workflows on 0aa841c green. Next deterministic classic-script module bundle, isolated parity and offline package test before live switch. Runtime/v16/public unchanged.
+
+## TAT-MAT-01C.2 — deterministic construction bundle (2026-11-29)
+Generator https://github.com/EdenP-Development/the-last-taters/commit/1652dbf531d3469b6395c10082f8ec4dd26c7bf3 ; foundation run 46236133040 passed 3402 Node/classic-script VM parity cases. Bundle 5206 bytes; previous eight workflows on 5900f45 green. Next disposable exact browser package, offline file/HTTP and live lifecycle tests before switching production. Runtime/v16/public unchanged.
