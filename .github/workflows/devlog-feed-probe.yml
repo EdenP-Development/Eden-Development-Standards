@@ -38,3 +38,49 @@ jobs:
           path: ${{ runner.temp }}/devlog-preview
           retention-days: 7
           if-no-files-found: error
+  staged-site:
+    needs: fixtures
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python website/qa/devlog_pages.py "$RUNNER_TEMP/news-site"
+          python website/qa/devlog_pages.py "$RUNNER_TEMP/news-site" | tee "$RUNNER_TEMP/second-refresh.txt"
+          grep -F 'Changed site files: 0; snapshot changed: False; failed feeds: none' "$RUNNER_TEMP/second-refresh.txt"
+          python - <<'PY'
+          import sys, os
+          from pathlib import Path
+          sys.path.insert(0, 'website/qa')
+          from audit_public import audit
+          root = Path(os.environ['RUNNER_TEMP']) / 'news-site/site'
+          errors, pages, refs = audit(root, Path('website/drafts/sitemap.xml'), launched=True)
+          print(f'Integrated pages: {pages}; local references: {refs}; errors: {len(errors)}')
+          if errors: raise SystemExit('\n'.join(errors))
+          PY
+      - run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          python - <<'PY'
+          import sys, os
+          from pathlib import Path
+          sys.path.insert(0, 'website/qa')
+          import browser_public
+          browser_public.ROOT = Path(os.environ['RUNNER_TEMP']) / 'news-site/site'
+          raise SystemExit(browser_public.main())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: integrated-news-preview
+          path: |
+            ${{ runner.temp }}/news-site/site/*.html
+            ${{ runner.temp }}/news-site/site/style.css
+            ${{ runner.temp }}/news-site/snapshot.json
+          retention-days: 7
+          if-no-files-found: error
