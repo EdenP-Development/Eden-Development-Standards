@@ -1,5 +1,13 @@
 # PORT-WEB-15 — Portfolio privacy readiness register
 
+## AUDIT-FIX-03A — Shared policy coordination (2026-11-28 ET)
+
+Sudoku scout SCOUT-07A–C already owns unified 23-section policy, audience/communication and external storefront review; prefer accepted Beta4 if ready when external gates close, otherwise retain Beta3 fallback. Do not duplicate broad research or assume existing acceptance carries forward. Use templates/PRODUCT_PRIVACY_POLICY.md for other games with proportionate, verified content.
+
+Operation Phosphor RC8 browser draft aligned to all 23 headings in e1f8f377c96a9a9719ff49b24f88d0dd68bf44e0; exact readback verified. Current main HTML blob 9d45c9b6cc0aeb1080aba24383fd0648b97471d6 targeted source review confirms JSON local profile, guarded native bridge and profile replacement backup logic. Not a claim of active browser cloud, portable export, zero tracking or verified live distribution. Android Preview excluded from browser scope. Exact itch archive, hosted runtime, audience/contact/date and approval remain open.
+
+Next: reconcile Taters public Alpha 0.12 in its authorized private product context before replacing older draft; align Crossroads frozen offline policy and remaining product inventories as releases approach. Reuse one genuine monitored private inquiry method where appropriate, not a separate inbox for every game; owner confirmation and applicable legal contact requirements remain necessary. Public routes only after approval; no site/app/store changes or publication in this checkpoint. Existing general website privacy notice remains distinct.
+
 Baseline 2026-11-28. Coordination record only, not a privacy policy, product data inventory, compliance finding or release authority. Covers the curated public website portfolio. Product repositories retain exact-release evidence; this register records safe public summaries and evidence status only. Do not copy private implementation details, sensitive security findings, credentials or customer data into this public repository.
 
 ## Readiness snapshot
