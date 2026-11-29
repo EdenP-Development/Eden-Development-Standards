@@ -513,3 +513,6 @@ Module https://github.com/EdenP-Development/the-last-taters/commit/cb1073652f9ae
 
 ## TAT-MAT-02B — woven shelter tradeoff (2026-11-29)
 Isolated recipe rev2 removes wood requirement, retains low HP and thatch gathering burden. 192 choice fixtures passed run 46246979022; integration contract 49d8c9f. Next bounded job/delivery and persistence gates; quarry comparison pending. No runtime/save/public changes.
+
+## TAT-ADAPT-02 held / MAT-02C (2026-11-29)
+Paired quarry run46246016405 replicated in46246979042: mixed results, aggregate population and lifetime stone lower; compact search held in private runtime 35b68bb, adaptive housing retained. Isolated logistics c681490 models reservations, harvest, delivery and cancellation; tests pending. v16/public unchanged. Next verify and stress-test ledger before worker/save integration.
