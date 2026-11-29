@@ -1,5 +1,23 @@
 # PORT-07 — Lightweight portfolio review and recovery process
 
+## EDEN-AUDIT — Corrective roadmap and active recovery pointer (2026-11-28 ET)
+
+Owner approved proceeding with the full portfolio alignment audit and corrective work. Build for scale, not perfection. This is the central roadmap, not a new mandatory milestone chain; individual product chats continue development in parallel.
+
+| Workstream | Status at checkpoint | Practical exit condition |
+| --- | --- | --- |
+| AUDIT-FIX-01 — Recovery and documentation | Initial cleanup | README points here, current vs historical status explicit; fresh product handoffs remain authoritative |
+| AUDIT-FIX-02 — Application registry | Partial: Sudoku Beta3 owner candidate and Phosphor Preview recorded in ea77503fcf0ca24fd76fccd798209b3c40f05bdc | Reconcile remaining discrepancies only against exact receipts; preserve public vs QA vs owner candidates, original signer and independent archive status |
+| AUDIT-FIX-03 — Privacy and publishing | Open; run alongside product releases | Sudoku first, then public Taters/Phosphor, Crossroads and other approaching betas; exact delivered behavior, applicable store rules, publisher/contact, approval, stable HTTPS policy and link verification; no blanket site privacy substitute |
+| AUDIT-FIX-04 — Capability and reuse catalog | Initial reference matrix complete; source review open | Inspect exact implementations across eight products, classify asset/design/recipe/code and evidence scope, identify concrete consumers; extend DEVELOPMENT_TOOLKIT.md rather than new SDK |
+| AUDIT-FIX-05 — Alignment and simplification | Open | Correct relevant standards gaps, consolidate repeated status, retain historical records, defer speculative work, record practical next milestone for each product |
+
+P0 release protection: preserve accepted original APK archives before expiry, independent signer custody privately, current installs and saves. No key transfer to public Git, no blind merge/signing retry or store publication. Eden Comms no-ship and independent review gates remain binding. Website indexing already enabled and production deployment verified; independent HTTP route/sitemap/header check remains open, no redesign required.
+
+Next work: finish AUDIT-FIX-01; then inspect remaining registry discrepancies against newest exact product receipts (Crossroads signing execution, Word Search candidate split, Grid Hunt QA baseline, Sector Rebound beta identity, Eden Comms current acceptance); privacy work may proceed in parallel. Confirm Phosphor and Sudoku evidence already recorded rather than repeating. No game feature work required solely to satisfy this audit. Product privacy contact/effective date and owner publication approvals not inferred.
+
+Chat recovery: read README, this top roadmap, APP_REGISTRY.json and affected product's latest active handoff/PR/CI. Refresh material facts before edits; preserve parallel changes with SHA checks. Use PORTFOLIO_REGISTRY.md as historical/context record, not exclusive release authority. Record finished tasks here or in existing canonical documents. No new repository, automation or infrastructure.
+
 ## EDEN-AUDIT-01–06 — Portfolio alignment checkpoint (2026-11-28 ET)
 
 Scoped documentary audit, not exhaustive source/CI/physical/security/legal review. Hub root inventory and eight product handoffs reopened; public hub visibility confirmed, organization-wide enumeration unavailable via attempted connector endpoints. Current registry ~98.8 KB, app registry ~74.7 KB; both contain history/current-state overlap. Keep existing source hierarchy, use concise current pointers, preserve historical evidence, avoid duplicate task tracking.
