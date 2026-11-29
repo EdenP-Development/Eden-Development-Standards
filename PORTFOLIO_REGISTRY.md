@@ -534,3 +534,6 @@ Reopened exact frozen source f99409374beb652f3661e872813c8bd392e57427: product p
 
 ## TAT-MAT-03B — historical recipe identities (2026-11-29)
 Isolated archive 6699ef9, fixture26ade7b, CI c2ab5db preserve exact historical recipe ID/revision and validated properties. 23 definitions and 11 rejection fixtures pending execution. No live building/save integration. Prior CI queue remains a blocker; next verify and rehearse combined envelope/migration.
+
+## TAT-MAT-03C.1 — material envelope and CI queue control (2026-11-29)
+Atomic commit https://github.com/EdenP-Development/the-last-taters/commit/9fa8bc9e4b587b77d35a13b573b6973d401d04ca adds isolated v16-shaped material sidecar initialization and cross-binding fixtures, plus per-PR concurrency for eleven active workflows to coalesce superseded runs. Previous CI queued; new tests not verified. No production migration, genuine save fixture or runtime changes. Next verify latest CI then genuine browser save rehearsal, stronger world binding and live integration gates.
