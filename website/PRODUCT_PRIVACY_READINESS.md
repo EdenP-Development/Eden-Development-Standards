@@ -59,3 +59,6 @@ Added website/qa/browser_privacy.py, test_browser_privacy.py and .github/workflo
 
 ## PORT-WEB-20 — Scope alignment (2026-11-28)
 Product teams own exact release evidence and proportionate QA; the website consumes verified handoffs and approved notices. Existing drafts and browser harness retained; further harness expansion deferred until a real product need. Do not treat all portfolio privacy reviews as a blanket website indexing prerequisite; actual applicable privacy/support requirements and owner approval remain mandatory. Follow the practical closeout in website/CONTINUE_HERE.md. No policy approval or publication authorized.
+
+## SCOUT-05D — Sudoku product handoff (2026-11-28)
+Signed Beta 3 candidate source and CI APK identity reconciled in ../SUDOKU_AMAZON_SCOUT.md; packaged manifest/dependencies and targeted LAN/storage/backup source reviewed. Existing sudoku-privacy.md candidate updated; not approved or deployed. Full in-app policy link absent, actual store-delivered runtime/egress, contact, audience, privacy labels and rights remain open. Website maintenance can publish approved product-specific notice without new infrastructure; no public route or publication authorized here.
