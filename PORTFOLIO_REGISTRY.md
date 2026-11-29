@@ -451,3 +451,8 @@ Technical architecture https://github.com/EdenP-Development/the-last-taters/comm
 
 ## TAT-TECH/MAT/UI-00A — foundation audit (2026-11-29)
 Audit https://github.com/EdenP-Development/the-last-taters/commit/295807aa029b83f006a8ff7050a042ed77a53d14 maps construction, resources, UI and persistence seams. All 21 legacy building costs/HP frozen and initial contract run 46230553255 passed. Handoff 1bf3ade; next isolated recipe resolver, UI screenshot audit and artwork experiments. Previous seven workflows green on 21e7272; newer full suite pending. Runtime 0.12.1/v16 unchanged, no release.
+
+
+## Crossroads BETA-ITCH-08E.06 — signed candidate 3002
+
+Existing organization signing succeeded in [run 46230169012](https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012) after workflow YAML correction; no key or secret changes. Frozen source f99409374beb652f3661e872813c8bd392e57427, package com.playereden.gridmates.crossroads, version 0.1.0 code3002, pinned certificate matched in CI, v2/v3 verified. [Candidate artifact](https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012/artifacts/15296524967), independently downloaded ZIP hash and extracted APK hash matched; APK SHA256 199aa0f8c96c93ac410ad2d31133546c266e561c42bf26d9cd118e108714f490. Owner physical acceptance, install-over, privacy and publication pending. No release. See current game recovery for full details.
