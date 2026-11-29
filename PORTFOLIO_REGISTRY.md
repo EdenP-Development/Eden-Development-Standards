@@ -459,3 +459,6 @@ Existing organization signing succeeded in [run 46230169012](https://github.com/
 
 ## SCOUT-09A — Fire compatibility gap (2026-11-29)
 Central scout reviewed current Amazon Fire specs and exact Beta3 Gradle/manifest and two QA workflows. API28/30 Fire OS7/8 meet min26 in principle; inspected QA uses API36 Google APIs Pixel5 emulator with no-audio, not Fire acceptance. See SUDOKU_AMAZON_SCOUT.md SCOUT-09A for bounded tablet tests and physical checklist. Prefer available Fire OS8 hardware; no purchase or testing performed. Product chat owns implementation; Beta3 fallback/Beta4 preferred if accepted; mandatory privacy/rights/export and actual store delivery gates remain. Next confirm hardware access, run targeted compatibility tests against selected candidate.
+
+## TAT-MAT-01A — isolated accounting (2026-11-29)
+Module https://github.com/EdenP-Development/the-last-taters/commit/bd5caf0bb64bd306c6cf32beb18bc27a58a8df35 ; foundation run 46231024925 passed 21 definitions/84 fields and 4725 stock/pop cases. No runtime integration. Next bounded recipe identity/capability contract, numerical bounds and browser integration seam; actual placement/cancellation parity outstanding. Runtime 0.12.1/v16/public unchanged; parallel UI/art audit open.
