@@ -90,3 +90,6 @@ Sudoku Beta3 website/drafts/sudoku-privacy.md now follows the 23-section templat
 
 ## SCOUT-10D — Shared contact closeout (2026-11-29 ET)
 Recommend one monitored private contact for privacy, parental and safety requests across products; itch comments remain ordinary feedback only. Actual responsible publisher/contact and required legal particulars await owner confirmation; no guessed address or incorporation claim. See SUDOKU_AMAZON_SCOUT.md SCOUT-10D for narrow Amazon inquiry draft. Exact product review and approval remain mandatory; no policy or live site publication.
+
+## SCOUT-10E — Proportionate contact policy (2026-11-29)
+Owner directs simplified indie release preparation, research-first and respond to actual reviewer feedback rather than speculative infrastructure. Dedicated new email is not a gate; reuse existing authorized monitored support contact if appropriate for applicable privacy obligations. No address guessed, exposed or approved by this record. Preserve product-specific truthful policy and required legal contact particulars; no new helpdesk or accounts. See scout SCOUT-10E. No live publication.
