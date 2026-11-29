@@ -474,3 +474,6 @@ Fixture https://github.com/EdenP-Development/the-last-taters/commit/5fb6e547cf97
 
 ## TAT-MAT-01C.2 — deterministic construction bundle (2026-11-29)
 Generator https://github.com/EdenP-Development/the-last-taters/commit/1652dbf531d3469b6395c10082f8ec4dd26c7bf3 ; foundation run 46236133040 passed 3402 Node/classic-script VM parity cases. Bundle 5206 bytes; previous eight workflows on 5900f45 green. Next disposable exact browser package, offline file/HTTP and live lifecycle tests before switching production. Runtime/v16/public unchanged.
+
+## SCOUT-10B — Sudoku Beta3 artifact recovery (2026-11-29)
+Original run 46129668921 artifact 15257039340 downloaded; independent ZIP SHA256 and inner APK SHA256 match recorded values, all ZIP CRC checks pass. Owner offered verified archive; durable private custody remains unconfirmed. See SUDOKU_AMAZON_SCOUT.md SCOUT-10B for hashes and evidence. No rebuild, signer change, release or new device tests. Beta4 continues independently.
