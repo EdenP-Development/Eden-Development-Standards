@@ -477,3 +477,6 @@ Generator https://github.com/EdenP-Development/the-last-taters/commit/1652dbf531
 
 ## SCOUT-10B — Sudoku Beta3 artifact recovery (2026-11-29)
 Original run 46129668921 artifact 15257039340 downloaded; independent ZIP SHA256 and inner APK SHA256 match recorded values, all ZIP CRC checks pass. Owner offered verified archive; durable private custody remains unconfirmed. See SUDOKU_AMAZON_SCOUT.md SCOUT-10B for hashes and evidence. No rebuild, signer change, release or new device tests. Beta4 continues independently.
+
+## TAT-MAT-01C.3A — browser integration gate (2026-11-29)
+Disposable package QA https://github.com/EdenP-Development/the-last-taters/commit/fc964618103cd98b847c025be1aebf4ad85bfe18 ; workflow c05067b, run 46238343182 queued at inspection. Tests local-file/HTTP desktop/portrait startup, seeded Day7 checkpoint and original construction lifecycle against bundled API. Prior eight workflows on 590e22f green. No production switch or save/release changes; verify run before advancement.
