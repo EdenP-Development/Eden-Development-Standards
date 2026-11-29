@@ -62,3 +62,6 @@ Product teams own exact release evidence and proportionate QA; the website consu
 
 ## SCOUT-05D — Sudoku product handoff (2026-11-28)
 Signed Beta 3 candidate source and CI APK identity reconciled in ../SUDOKU_AMAZON_SCOUT.md; packaged manifest/dependencies and targeted LAN/storage/backup source reviewed. Existing sudoku-privacy.md candidate updated; not approved or deployed. Full in-app policy link absent, actual store-delivered runtime/egress, contact, audience, privacy labels and rights remain open. Website maintenance can publish approved product-specific notice without new infrastructure; no public route or publication authorized here.
+
+## SCOUT-07A — Unified policy pilot
+Sudoku Beta3 website/drafts/sudoku-privacy.md now follows the 23-section templates/PRODUCT_PRIVACY_POLICY.md (commit ebafa9d, verified exact readback). Single public product-specific document intended, internal evidence stays in existing records. Explicit absent features, unresolved brackets and publication hold retained; Beta2 draft unchanged. No approval, public URL or deployment.
