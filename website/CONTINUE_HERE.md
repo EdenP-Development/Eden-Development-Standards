@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M32B–D — Actual RSS feed verification passed (2026-11-29)
+
+Parser prototype 54dd1b2; eight regression tests 57015a4; bounded read-only HTTPS/no-redirect probe b5715b3; hosted workflow 958e70a. Actual run 46238558977 completed success at exact head 958e70a878dd150c408dd7eac811d53484c5f9df. Job 141269964429 logs confirm 8/8 tests; public-feeds job 141269994250 logs confirm successful actual RSS retrieval for Sudoku (2 entries), Taters (10 retained), Phosphor (10 retained). Up to 10 per feed, not total lifetime counts. No live content, schedule or write-capable workflow yet. Next implement deterministic cached snapshots and last-good retention, safe HTML escaping, no-change behavior, tests for failures and rendering, then preview before public integration. Owner asks to be notified when manual input needed: obtain exact official itch widget codes for Sudoku and playable upload embeds for browser titles when evaluating those integrations; confirm Redbubble storefront identity. No credentials requested, no need to intervene for feed work. Existing website deployment and product saves unchanged.
+
 ## WEB-M28–35 — Owner-approved publish-once enhancements (2026-11-29 ET)
 
 Goal: minimize ongoing upkeep. itch.io is authoritative for game downloads, prices and devlogs; Redbubble for merchandise; Eden Practical for brand, curated navigation, accurate product disclosures and links. Keep existing static Cloudflare Pages deployment, no separate checkout/account/database or custom game hosting. Future Amazon/Google Play links added when actually available.
