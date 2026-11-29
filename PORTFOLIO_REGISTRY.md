@@ -486,3 +486,6 @@ Run https://github.com/EdenP-Development/the-last-taters/actions/runs/4623834318
 
 ## TAT-MAT-01C.3B — active transaction experiment (2026-11-29)
 QA https://github.com/EdenP-Development/the-last-taters/commit/99844eaf67a8e9e66c068e9230e800c7ef77165e redirects actual debit/refund in disposable instrumented browser only. Three paired seeds through Day25; run 46239999187 in progress at inspection. Prior nine workflows green on 0b6d938. No production switch, save or public changes; verify before promotion.
+
+## TAT-MAT-01D — first private runtime integration (2026-11-29)
+Active transaction experiment 46239999187 passed nine paired checkpoints and 210 natural modular debits. Prior nine workflows green. Private branch now loads generated construction.js and routes debit/refund through module, with absent-module legacy fallback; package and tests updated through daf83d8. New runtime blob 62cb6625, version 0.12.1/v16 unchanged, public unchanged. Current full regression suite pending; verify before adaptive housing changes.
