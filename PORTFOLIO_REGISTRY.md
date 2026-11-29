@@ -462,3 +462,6 @@ Central scout reviewed current Amazon Fire specs and exact Beta3 Gradle/manifest
 
 ## TAT-MAT-01A — isolated accounting (2026-11-29)
 Module https://github.com/EdenP-Development/the-last-taters/commit/bd5caf0bb64bd306c6cf32beb18bc27a58a8df35 ; foundation run 46231024925 passed 21 definitions/84 fields and 4725 stock/pop cases. No runtime integration. Next bounded recipe identity/capability contract, numerical bounds and browser integration seam; actual placement/cancellation parity outstanding. Runtime 0.12.1/v16/public unchanged; parallel UI/art audit open.
+
+## SCOUT-09B — Owner Fire tablet available (2026-11-29 ET)
+Owner has one Fire tablet, model unknown; physical test deferred until convenient. Continue virtual tablet/API and protocol QA without blocking ongoing development; actual Fire acceptance remains before submission. Fire plus Android phone sufficient for cross-device LAN smoke test, not Fire-to-Fire coverage. No hardware purchase, app changes or new testing claimed. Detailed next actions in SUDOKU_AMAZON_SCOUT.md SCOUT-09B.
