@@ -1,3 +1,7 @@
+
+## Sudoku product development checkpoint — 2026-11-28
+Beta4 product branch [feat/beta4-calibration](https://github.com/EdenP-Development/SudokuTogether/tree/feat/beta4-calibration) created from Beta3 documentation checkpoint 881b8fc. [Current handoff](https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta4-calibration/CONTINUE_HERE.md), [Beta4 roadmap](https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta4-calibration/docs/BETA4_ROADMAP.md). Signed Beta3 owner upgrade accepted per owner, live itch binary verification and durable archive pending. B4-DIFF-01A raw generator audit committed 09c284c (1002 fixed-seed candidates), execution pending. Product chat owns gameplay calibration and concrete application fixes; Amazon scout chat owns readiness and shared publishing playbook. See SUDOKU_AMAZON_SCOUT.md for evolving storefront evidence; no submission approval or new store action. Preserve Beta3 runtime and signer. Other product statuses unchanged.
+
 # PORT-02 — Living portfolio registry
 
 ## PORT-WEB-26 — Search discovery checkpoint
