@@ -1,5 +1,18 @@
 # PORT-06 — Eden Development Toolkit: source catalog v0.1
 
+## AUDIT-FIX-04C — Standalone gameplay and communications reference systems (2026-11-29)
+
+Scoped source inspection; no new test execution or extraction.
+
+| Reference | Inspected capability | Reuse boundary |
+| --- | --- | --- |
+| Sector Rebound c2447b5d0c98ab717acda9dba2cbcbfdd653c934, web/game.js blob 95f7e7db49a3f60a3331bc1f704324ae6a5ab0c7 | Seeded connected maze with braided loops and wall geometry; projectile microstep wall/bumper reflection; objective selection; bounded last-observed target memory in supported Solo modes | EDT-05/06 existing references, not new duplicate toolkit modules. Adapt pure geometry or objective principles only for actual consumer. Solo perception excludes CTF and LAN targeting; no universal fairness claim. Review17A CI previously confirmed, separate touch test failure open. |
+| Operation Phosphor RC8 HTML blob 9d45c9b6cc0aeb1080aba24383fd0648b97471d6 | Bounded flood-fill with reused queue/stamped visited buffer, local trail perception, type-specific enemy decisions, deterministic training constructs, split-screen trail state | Arcade AI and teaching reference. Hunter uses player coordinates; do not infer universal limited perception. Preserve game-specific collision rules, measure performance before claiming gains. Existing 135-check audit reported in README, not rerun here. |
+| The Last Taters documented Alpha 0.12 | Private source inspected for seeded world generation, autonomous priorities, work allocation, persistent settlements and separated profile/recovery storage, render caching | Public-safe design lessons only; no private source paths, snippets, research internals or new performance claims. Existing EDT-07 experimental research remains separate. Product chat owns future engine decisions. |
+| Eden Comms dc5075228ee155188600a13a430a111c77cd888f | Transport-neutral lifecycle bookkeeping, monotonic timeout policy, resource ownership and cancellation patterns | Reference design only; lifecycle labels do not authorize communication. Debug and unintegrated components not production secure transport. Existing charter and no-ship gates apply. No crypto extraction or new security claim. |
+
+All eight active products now covered by scoped source-reference audit across FIX-04A/B/C. Concrete next consumer leads: Word Search postcard design for optional Sudoku sharing (privacy review first); rollback/roll-forward save recovery for new portable save features; Grid Hunt campaign validation for future authored adventures; existing EDT-05/06 geometry/AI only when needed. Avoid speculative shared SDK, universal engine, cross-game accounts or mandatory parity. No product code or publication changes.
+
 ## AUDIT-FIX-04B — Gameplay/content reference systems (2026-11-29)
 
 Exact source inspection, not new test execution or release acceptance. Reuse design/recipes before extracting code.
