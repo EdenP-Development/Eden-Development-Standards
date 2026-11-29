@@ -87,6 +87,19 @@
         "favicon": "plain-background text-free fox/grid",
         "beta3_launcher": "leaf-accent text-free fox/grid; implementation and mask testing pending",
         "guide": "https://github.com/EdenP-Development/Eden-Development-Standards/blob/main/ITCH_PUBLISHING_GUIDE.md"
+      },
+      "beta3_owner_candidate": {
+        "version_code": 32,
+        "version_name": "1.0.0-beta.3",
+        "package_id": "com.playereden.gridmates.sudoku.beta",
+        "certificate_sha256": "9d7b30b2b5dccaa4b87843fdff6f2d836d6207ea64b726ef837730572a04cf3d",
+        "source": "b61d46477c0d8e9a8ac38be349594153393f6d7f",
+        "apk_sha256": "e1d231606dbf809cef67c3082e39390081c5eb66f8cafd08597bb5a411dae08d",
+        "status": "signed_owner_upgrade_accepted_per_owner_public_distribution_unverified",
+        "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46129668921",
+        "artifact": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46129668921/artifacts/15257039340",
+        "durable_archive": "unconfirmed",
+        "public_channel_note": "Existing recorded Beta 2 publication remains unchanged pending exact public distribution reconciliation."
       }
     },
     {
@@ -1283,6 +1296,38 @@
         "audit": "https://github.com/EdenP-Development/the-last-taters/blob/dev/0.12-visual-prototype/docs/CURRENT_DEVELOPMENT_AUDIT_2026-11-28.md",
         "limitations": "Complete evergreen gallery and art archive; patch listening and embedded resolution investigation; hosted save continuity, privacy disclosure and independent recovery pending. Alpha 0.13 performance/assets/audio planned; native channels separately gated."
       }
+    },
+    {
+      "name": "Operation Phosphor",
+      "repository": "PlayerEden/Operation-Phosphor",
+      "status": "browser_RC8_documented_offline_android_preview_verified_physical_pending",
+      "channels": [
+        {
+          "name": "itch.io browser",
+          "documented_version": "RC8",
+          "public_url": "https://sir-spudacus.itch.io/operation-phosphor",
+          "publication": "documented; exact live archive not independently verified"
+        },
+        {
+          "name": "offline Android Preview",
+          "package_id": "com.projectcathode.phosphor.preview",
+          "certificate_sha256": "e117de08f6e5cab47f04f2a7e79f451d95044f7b8a610b8c53eac42550f4f42e",
+          "key_custody": "intentionally shared test-only key, not production",
+          "last_verified_version_code": 11,
+          "last_verified_source": "143a6e2fd6d6ef27674a116884dcd288bb6d8176",
+          "last_verified_apk_sha256": "6bda70b635bed8c9a13319a3977b8c5659e3306212429e978cfda87628eef43b",
+          "evidence": "https://github.com/PlayerEden/Operation-Phosphor/actions/runs/36834853558",
+          "physical_acceptance": "pending",
+          "upgrade_evidence": "https://github.com/PlayerEden/Operation-Phosphor/actions/runs/36958423611",
+          "upgrade_scope": "emulator synthetic version 1 to 2; not version 11 physical acceptance"
+        },
+        {
+          "name": "future production",
+          "package_id": null,
+          "certificate_sha256": null,
+          "key_custody": "not established"
+        }
+      ]
     }
   ]
 }
