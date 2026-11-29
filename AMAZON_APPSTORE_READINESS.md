@@ -53,3 +53,6 @@ Verify actual listing, intended device/region availability, download/install, ce
 - https://developer.amazon.com/support/legal/da
 
 Use templates/AMAZON_RELEASE_RECEIPT.md. This is practical research, not legal certification or authorization.
+
+## SCOUT-04 console reconnaissance — 2026-11-28
+Owner screenshots confirm unified Fire OS APK/AAB and Vega OS VPKG initial release, independent subsequent tracks, device targeting/staged rollout/scheduling and consolidated review. Fire-only pilot. Release details PDF pp1–2 shows App File(s), Appstore Certificate Hashes, supported devices locked until files uploaded, optional date/timezone and testing instructions (4000 chars), required export compliance certification, Submit for Review. No upload observed. Add mandatory release-specific export/import assessment: inventory cryptographic functionality (including platform APIs, authentication, confidentiality, backups, dependencies, DRM), determine applicable classification/authorization and destination restrictions before owner certifies. Free distribution does not establish exemption. Consult https://www.bis.gov/learn-support/encryption-controls and https://developer.amazon.com/docs/app-submission/faq-submission ; no classification or legal certification made. Eden Comms separate enhanced review. No automatic checkbox selection. Keep console IDs private.
