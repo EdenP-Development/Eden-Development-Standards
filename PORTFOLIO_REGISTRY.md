@@ -439,3 +439,6 @@ Lower-priority side project. Deliver a solid, self-sustaining itch.io Beta 1 at 
 
 ## TAT-PLAN-04 — development reassessment (2026-11-28)
 Game handoff https://github.com/EdenP-Development/the-last-taters/commit/d149406313726d6fadf15337da72c99c77721494 . Seven workflows green on 5b9a776; diagnostic run 46221196921 confirms unexhausted ridges but zero productive quarries in all three Day200 Gardens. Prioritize material-aware housing, resource access and observable adaptive decisions, then bounded new gameplay. AI research 03E replication technically passed but advancement blocked; keep private, no production promotion. Long-range owner vision includes underground society, wall beliefs, expeditions and eventual advanced/space technology. Browser-first, full Godot transition later. No new runtime, release or save changes.
+
+## TAT-MAT-00 — architectural diversity direction (2026-11-28)
+Owner favors adaptive construction materials and culturally divergent architecture, accepts longer alpha development. Proposed design https://github.com/EdenP-Development/the-last-taters/commit/3c7b3557a1ab1510cf7a13d5e146d1307d537806 ; audit fixed recipe coupling and preserve legacy behavior before new material pilot, explore hybrid original/generated artwork in parallel with provenance, offline and performance gates. No runtime, save, public release or asset changes.
