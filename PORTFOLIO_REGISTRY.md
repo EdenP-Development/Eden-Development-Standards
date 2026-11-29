@@ -510,3 +510,6 @@ Recovered original run 45487842212 artifact 14962779795. Independently verified 
 
 ## TAT-MAT-02A — isolated thatch prototype (2026-11-29)
 Module https://github.com/EdenP-Development/the-last-taters/commit/cb1073652f9aef8b8b00f068bed8aafae47bfa9e models bounded Tall Grass gathering/recovery and knowledge-gated shelter recipe. Provisional values, currently dominated by legacy hut; establish meaningful tradeoff before runtime integration. Foundation 46246290959 and isolated quarry 46246016405 pending at inspection. Runtime/save/public unchanged.
+
+## TAT-MAT-02B — woven shelter tradeoff (2026-11-29)
+Isolated recipe rev2 removes wood requirement, retains low HP and thatch gathering burden. 192 choice fixtures passed run 46246979022; integration contract 49d8c9f. Next bounded job/delivery and persistence gates; quarry comparison pending. No runtime/save/public changes.
