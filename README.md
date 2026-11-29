@@ -80,3 +80,6 @@ Build for scale, not perfection. Simplicity is not permission for low quality: p
 
 ## EDT-10 — Native visual QA (2026-11-28)
 [Native Android screenshot review recipe](toolkit/edt-10/v0.1/README.md): Sudoku pilot captured ten real emulator PNGs, transferred through GitHub artifact connector and directly inspected. Five capture tests passed; first workflow final validator failed due to line-split heredoc, corrected run pending. Synthetic only, complete approved QA configuration; no automatic consumer adoption, no release or physical acceptance implied.
+
+## Amazon Appstore readiness — Operation Storefront Scout
+Use [Amazon publishing playbook](AMAZON_APPSTORE_READINESS.md), [release receipt](templates/AMAZON_RELEASE_RECEIPT.md) and [Sudoku scout checkpoint](SUDOKU_AMAZON_SCOUT.md). Fire tablet-first, limited publishing rehearsal; Beta 3 if ready, Beta 4 if actual blockers remain. No automatic publication. Recheck current requirements and exact product evidence.
