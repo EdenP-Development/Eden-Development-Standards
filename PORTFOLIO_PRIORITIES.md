@@ -1,5 +1,22 @@
 # PORT-05 — Development and release priorities
 
+## AUDIT-FIX-05 — Practical active lanes (2026-11-29)
+
+Supersedes historical proposed sequencing below; not fixed release order or new milestones. Use latest product handoff before work.
+
+| Product | Near-term focus |
+| --- | --- |
+| Sudoku | Beta4 development and Amazon scout; protect accepted releases, confirm policy/contact and exact store candidate |
+| Word Search | Integrated playable beta, resolve startup and candidate-channel discrepancies; physical review |
+| Crossroads | Frozen offline Beta1 signing receipt and practical acceptance; avoid scope expansion |
+| Grid Hunt | Consolidated QA609-following physical review and public scope; retain independent earned progression |
+| Sector Rebound | Resolve touch and two-device gameplay evidence; permanent signed beta only when ready |
+| The Last Taters | Incremental performance/visual improvements, persistent saves and public browser policy; future native engine separate |
+| Operation Phosphor | Maintain RC8; physical Preview review when resumed, separate production signing |
+| Eden Comms | Internal security/reliability milestones, physical and independent review; NO-SHIP |
+
+P0 remains accepted artifact archival and independent signing-key recovery privately; existing expiry receipts in DISASTER_RECOVERY.md and APP_REGISTRY.json. P1 is actual product readiness, including approved policy and verified storefront declarations when applicable. P2 reuse only for concrete consumers; consult DEVELOPMENT_TOOLKIT.md. No blanket shared feature dependencies, cross-app sync, universal engine, additional support infrastructure or recurring audit cycles. Existing public website maintenance only, live route check remains pending. Unclassified inventory entries remain unclassified; do not silently promote or retire. Release order depends on real evidence and owner decision. No publication authorization.
+
 ## Owner direction — build for scale, not perfection (2026-11-28)
 Favor finished, enjoyable, reliable products and practical incremental growth. Before adding work, ask whether it solves a current problem, reduces repeated work, protects players or materially improves the experience; if it can be added later without substantial rework, defer it. Use stable interfaces and existing tools; avoid speculative infrastructure, duplicated documentation and perfection-driven milestone chains. Keep mandatory security, privacy, rights, signing, save preservation and release acceptance gates intact. Match effort to current risk and actual scale. Record material decisions and next actions in the existing GitHub handoff; read fresh main and current product handoff after chat recovery. This direction applies portfolio-wide, not just the website.
 
