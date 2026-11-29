@@ -492,3 +492,6 @@ Active transaction experiment 46239999187 passed nine paired checkpoints and 210
 
 ## TAT-ADAPT-01 — urgent housing alternative (2026-11-29)
 Integrated accounting baseline dbe4e33 all nine workflows passed, including exact packaged save smoke. Private candidate https://github.com/EdenP-Development/the-last-taters/commit/4b0d28833c6bd9575b1431e386b88fa020f7438c allows known affordable huts when urgent housing and preferred cottage unaffordable. Paired Day200 run 46241827547 pending; no improvement claim. Runtime 0.12.1/v16, public unchanged. Verify tests and tradeoffs before material expansion.
+
+## TAT-ADAPT-01 verified / ADAPT-02A (2026-11-29)
+All ten workflows on a08c4ba green. Paired run 46241869163: Day200 populations 39→80,53→73,79→79; all survived, housing deficits resolved in two pairs. Three-seed exploratory evidence only, no release. Access diagnosis acfdb7a adds edge rejection and bounded route sampling; verify new runs before changing resource policy. Private runtime 406f6805/v16 unchanged; UI/art parallel.
