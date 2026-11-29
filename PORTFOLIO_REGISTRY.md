@@ -480,3 +480,6 @@ Original run 46129668921 artifact 15257039340 downloaded; independent ZIP SHA256
 
 ## TAT-MAT-01C.3A — browser integration gate (2026-11-29)
 Disposable package QA https://github.com/EdenP-Development/the-last-taters/commit/fc964618103cd98b847c025be1aebf4ad85bfe18 ; workflow c05067b, run 46238343182 queued at inspection. Tests local-file/HTTP desktop/portrait startup, seeded Day7 checkpoint and original construction lifecycle against bundled API. Prior eight workflows on 590e22f green. No production switch or save/release changes; verify run before advancement.
+
+## TAT-MAT-01C.3A PASS — 2026-11-29
+Run https://github.com/EdenP-Development/the-last-taters/actions/runs/46238343182 passed four exact Chromium boot cases, seeded Day7 checkpoint parity and instrumented placement/withdrawal/commitment checks. Next disposable modular debit integration before production switching. Runtime/v16/public release unchanged; physical device and full-state parity not certified.
