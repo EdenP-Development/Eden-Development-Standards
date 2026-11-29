@@ -3,7 +3,7 @@
 **PREPUBLICATION DRAFT — frozen offline Beta 1 Android candidate only. Not effective or approved.** Internal QA and future network editions excluded. Bracketed items remain unresolved.
 
 ## 1. Product and scope
-GridMates: Crossroads is an offline board adventure developed under the Spudacus brand. This notice covers the planned Beta 1 Android edition. [Confirm responsible publisher, exact signed release and effective date.]
+GridMates: Crossroads is an offline board adventure developed under the Spudacus brand. This notice covers the planned Beta 1 Android edition. The selected signed candidate is Android 0.1.0 (3002). [Confirm responsible publisher and effective date before publication.]
 ## 2. Privacy principles
 The frozen release scope supports local play without a gameplay account or network service.
 ## 3. Information handled and why
@@ -41,13 +41,13 @@ Import requires confirmation and replaces existing local records and saved race;
 ## 19. Retention and deletion
 Local data remains until replaced or deleted, app storage is cleared or the app is uninstalled. Exported files remain separate and must be deleted separately. Back up progress before uninstalling or changing devices.
 ## 20. Privacy and parental rights
-[Confirm applicable rights, response process and monitored private inquiry method.] Do not send personal information or backup files through public comments.
+For privacy requests, including requests concerning information submitted to the developer, use the private contact form at https://eden-practical.pages.dev/support. Parents or guardians may contact us on behalf of children. Local game records and exported backups can be managed as described in section 19. [Confirm applicable rights and response process.] Do not send personal information or backup files through public comments.
 ## 21. International considerations
 [Confirm territories, applicable obligations, legal bases and provider transfers.]
 ## 22. Changes to this policy
 [Confirm effective date.] Review before adding online play, accounts, new permissions, tracking, purchases or materially different data handling. Preserve release-specific notices.
 ## 23. Contact
-[Confirm actual responsible publisher and monitored privacy contact.] Ordinary feedback may be directed to the official product page once available; no unpublished storefront URL invented.
+Spudacus is the game development brand under Eden Practical. For privacy, safety or support inquiries, visit https://eden-practical.pages.dev/support. The linked Google Forms contact form accepts messages and an optional reply email. See https://eden-practical.pages.dev/privacy for contact handling. [Confirm actual responsible operator and any required direct contact particulars.] Ordinary feedback may be directed to the official product page once available; no unpublished storefront URL invented.
 
 ## Internal release review — remove from public copy
-Source: frozen f99409374beb652f3661e872813c8bd392e57427 [PRIVACY_POLICY.md](https://github.com/EdenP-Development/GridMates-Crossroads/blob/f99409374beb652f3661e872813c8bd392e57427/docs/PRIVACY_POLICY.md), app/src/main/AndroidManifest.xml and docs/BETA_1_DISTRIBUTION_READINESS.md reopened. Product-owned original policy retained unchanged; this is its shared-template website derivative, not new legal or runtime evidence. Exact permanent signed candidate, full merged permissions/dependencies, offline play, backup/restore, audience/contact/date and owner approval remain open. Proposed /privacy/crossroads/ is not live. No publication or app change.
+Source: frozen f99409374beb652f3661e872813c8bd392e57427 [PRIVACY_POLICY.md](https://github.com/EdenP-Development/GridMates-Crossroads/blob/f99409374beb652f3661e872813c8bd392e57427/docs/PRIVACY_POLICY.md), app/src/main/AndroidManifest.xml and docs/BETA_1_DISTRIBUTION_READINESS.md reopened. Product-owned original policy retained unchanged; this is its shared-template website derivative, not new legal or runtime evidence. Permanent signing run 46230169012 completed successfully; product handoff identifies frozen source, code3002, package com.playereden.gridmates.crossroads and APK SHA256 199aa0f8c96c93ac410ad2d31133546c266e561c42bf26d9cd118e108714f490. No fresh package inspection performed here. Full merged permissions/dependencies, physical offline play, backup/restore, audience/operator/date and owner approval remain open. Shared contact configured; actual live delivery unverified. Proposed /privacy/crossroads/ is not live. No publication or app change.
