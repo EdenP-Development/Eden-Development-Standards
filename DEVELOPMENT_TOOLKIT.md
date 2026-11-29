@@ -1,5 +1,18 @@
 # PORT-06 — Eden Development Toolkit: source catalog v0.1
 
+## AUDIT-FIX-04B — Gameplay/content reference systems (2026-11-29)
+
+Exact source inspection, not new test execution or release acceptance. Reuse design/recipes before extracting code.
+
+| Product / pinned source | Reference implementation | Reuse boundary |
+| --- | --- | --- |
+| Sudoku b61d46477c0d8e9a8ac38be349594153393f6d7f | core Sudoku.kt 3725481677c2d861b93abbf19314552c76cc762e seeded generation and uniqueness; HumanSudoku.kt 2045d4a73eac528efed7cc340f90e66cb491564c deduction-only assessment and separately labeled reveal; PuzzleSupply.kt 0d8bee480c3fc44fb090898182a4c0e6f1932f3a bounded exact-grade selection; CoachPractice.kt c6cbad94d76ba93048f524befd7cbecf0eedd089 and SudokuAssistance.kt b6ae7a6cb45e70f48369a9e42e11286030290cf8 same-rule lessons and proof metadata | Reference for explainable teaching and generation validation. Preserve seed/save contract; rated supplier source does not imply accepted Beta4 rollout or calibrated difficulty. |
+| Word Search 96d03402ee8249a9dfd62304d334ad370925caf9 | WordSearchV5.kt 1b76524ec93cd2ea7abf8f87fa2faf03515b6785 pack-aware seeded selection and placement; ReviewedWordPack.kt fd63c9aa3f41fe48de57cef6692815fd13328073 bounded reviewed vocabulary projection; FrozenWordSearch.kt 4274cbb75e9f2b501fe1ee1d5b42451ddb8d23e8 exact board/answer paths and occurrence validation; BookCatalog.kt 23b43f058499ef7b146653953e03c21a4db9f02a stable metadata/IDs/digests | Reference for content-heavy games: freeze accepted content independent of generator evolution, validate catalog membership, review rights and vocabulary. Source model does not prove all packs/books published; no automatic content parity. |
+| Grid Hunt 0e173857e7a3e7d16bc04f5fe02875c2018d1586 | ClueValidation.kt 6caca07841293cb3e7b95c10f29b4152d459f89f typed fail-closed unique feature/grid answer validation; CampaignRegistry.kt a854c13dfd81e358526337a1bb92d48516c33618 prerequisite graph, cycle checks, earned vs current progress; ExpeditionProgressContract.kt f9f770602ff36ae92aefe85cc1e752aa3f366e4a immutable identity-bound solved set | Reference for authored quests and chapter unlocks. Geometry/art and authored relationships require human review; set union only for trusted validated discoveries, no authentication or network sync claim. QA609 success previously verified, individual method coverage not established here. |
+| Crossroads f99409374beb652f3661e872813c8bd392e57427 | GameSession.kt 8735642225ae960adc9fe3c33eebb5d7d058d740 seeded local rules, actions and versioned bot policies; MatchCheckpoint.kt 6baed85676cd99023d4fb1dde30839d3cbe8a4b5 reconstruct from seed/actions and compare authoritative snapshot; BotRouteLookahead.kt 26dda1ad0cd4ba8cb16c71c9a6e8621c2d4ecc35 visible graph bounded by next decision, budget, finish, dead end or cycle | Reference for board games/replayable turn engines and fair visible-state AI. Preserve old PRNG/rules/content identities; lab rules not assumed public. Native frozen QA previously verified, not permanent signed or physical acceptance. |
+
+Next inspect arcade and simulation references (Sector Rebound, Operation Phosphor, private Taters) and security-design boundary (Eden Comms), then consolidate practical consumer leads. No code extraction, product edits, new SDK, or test rerun. Privacy preparation across eight products recorded in website/PRODUCT_PRIVACY_READINESS.md; publication still gated.
+
 ## AUDIT-FIX-04A — Result sharing and recoverable restores (2026-11-29)
 
 Source-inspected reference recipes, not new shared modules or mandatory adoption. Word Search pinned 96d03402ee8249a9dfd62304d334ad370925caf9; Sudoku pinned b61d46477c0d8e9a8ac38be349594153393f6d7f.
