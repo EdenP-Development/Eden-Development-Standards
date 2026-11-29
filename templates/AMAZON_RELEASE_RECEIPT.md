@@ -19,3 +19,7 @@ Owner-approved pricing, countries, actual audience:
 GO / HOLD / Beta 4 remediation:
 Evidence references / unresolved issues / next owner action:
 No automatic submission, pricing, key transfer or release authorization.
+
+## Export compliance and release controls
+- [ ] Document exact candidate cryptographic functions, applicable export classification/authorization and destination review; owner certifies only with adequate basis.
+- [ ] Record installed certificate, supported-device selection after upload, optional scheduling/timezone, reviewer instructions (4000-character console limit observed) and final review authorization. Fire OS APK/AAB or Vega VPKG only as independently supported.
