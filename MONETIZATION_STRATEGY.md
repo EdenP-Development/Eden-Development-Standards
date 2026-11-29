@@ -33,3 +33,6 @@ BUS-02 legal and IP readiness; BUS-03 privacy and data handling; BUS-04 paid-rel
 
 ## Project handoff
 Read this strategy at new-project and release planning milestones. Continue current development; do not add monetization SDKs or change existing storefront pricing solely because of this policy. Record each proposed commercial model, decision status, dependencies and unresolved obligations in its project handoff. Bring genuine commercial decisions to the owner.
+
+## GROW-03 — Optional player-driven discovery (owner direction, 2026-11-28)
+Future Sudoku pilot: optional completion result text/image or screenshot with accurate statistics and a stable game product-page URL, leading to currently available storefronts. Use native Android share sheet, local generation, preview, no social SDK, tracking, automatic posting, incentives or forced sharing. Exclude private identifiers, room credentials and names by default; avoid daily puzzle spoilers; review child privacy and recipient-app behavior. Later evaluate reuse across GridMates and other games. No implementation or Amazon launch dependency. Retire in-app installer sharing at next appropriate approved update; ordinary storefront links can be shared externally. Preserve progress backup/restore.
