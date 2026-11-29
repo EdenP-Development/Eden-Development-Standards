@@ -28,6 +28,13 @@ class IntegrityTests(unittest.TestCase):
         self.assertTrue(any(expected in e for e in self.errors()), self.errors())
 
     def test_valid(self): self.assertEqual(self.errors(), [])
+    def test_launched(self):
+        self.index.write_text(page().replace("noindex,nofollow", "index,follow"), encoding="utf-8")
+        (self.root/"sitemap.xml").write_bytes(self.sitemap.read_bytes())
+        (self.root/"robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: "+BASE+"/sitemap.xml\n", encoding="utf-8")
+        self.assertEqual(audit(self.root, self.sitemap, launched=True)[0], [])
+        (self.root/"robots.txt").unlink()
+        self.assertIn("Public robots.txt incorrect", audit(self.root, self.sitemap, launched=True)[0])
     def test_missing_asset(self):
         (self.root/"icon.png").unlink()
         self.assertTrue(any("missing reference" in e for e in self.errors()))

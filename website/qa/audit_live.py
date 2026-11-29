@@ -27,13 +27,21 @@ def get(url):
     with urllib.request.urlopen(req, timeout=20) as r:
         data = r.read(2_000_001)
         if len(data) > 2_000_000: raise ValueError("oversize HTML")
+        if "noindex" in ",".join(r.headers.get_all("X-Robots-Tag", [])).lower(): raise ValueError("HTTP noindex header")
         return r.status, r.geturl(), r.headers.get_content_type(), Metadata(data.decode("utf-8"))
 
 def main():
-    sitemap = Path(__file__).resolve().parents[1] / "drafts/sitemap.xml"
+    sitemap = Path(__file__).resolve().parents[1] / "public/sitemap.xml"
     ns = {"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
     urls = [x.text for x in ET.parse(sitemap).findall("s:url/s:loc", ns)]
     failures = []
+    for name in ("sitemap.xml", "robots.txt"):
+        try:
+            with urllib.request.urlopen(BASE + "/" + name, timeout=20) as response:
+                assert response.status == 200 and response.geturl() == BASE + "/" + name
+                assert response.read(2_000_001) == (sitemap.parent / name).read_bytes(), "published file differs"
+        except Exception as e:
+            failures.append(f"{name}: {e}")
     for url in urls:
         if not url or urlsplit(url).netloc != urlsplit(BASE).netloc or not url.startswith(BASE+"/"):
             failures.append("Unexpected sitemap host")
@@ -45,7 +53,7 @@ def main():
                 assert status == 200 and final == url, f"status={status}, final={final}"
                 assert mime == "text/html", f"content type={mime}"
                 assert meta.canonical == [url], f"canonical={meta.canonical}"
-                assert meta.robots == ["noindex,nofollow"], f"robots={meta.robots}"
+                assert meta.robots == ["index,follow"], f"robots={meta.robots}"
                 print("PASS", requested, "->", final)
             except Exception as e:
                 failures.append(f"{requested}: {e}")
