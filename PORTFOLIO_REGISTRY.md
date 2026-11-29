@@ -1,5 +1,9 @@
 # PORT-02 — Living portfolio registry
 
+## PORT-WEB-26 — Search discovery checkpoint
+
+PORT-WEB-26 (2026-11-28): Owner continued explicit search-discovery milestone. Atomic public commit e516472d3865db9e7f84108397d99c631eec9ed2 changes 15 page robots directives to index,follow, publishes exact staged sitemap and robots.txt in website/public, updates existing offline and live audits and makes live audit dispatch-only to avoid racing Cloudflare deployment. Commit diff and key-file readbacks verified. Integrity 46208831163 and browser 46208831182 in progress at inspection; production deployment, HTTP headers, live sitemap/routes and actual search inclusion remain unverified. Next verify existing CI and actual deployment, run live audit after deployment, then normal maintenance. No design, game, store, paid service or product privacy approval changes.
+
 ## Current portfolio snapshot — PORT-13 / PORT-WEB-25 (2026-11-28)
 
 Read this first after chat recovery. This dated summary supersedes older management stage descriptions below, not the detailed evidence, project roadmaps or APP_REGISTRY.json signing records. Product chats own implementation; actual storefronts own public availability. Build for scale, not perfection.
@@ -15,7 +19,7 @@ Read this first after chat recovery. This dated summary supersedes older managem
 | Sector Rebound | Disposable review APK passed documented automated regression; physical acceptance outstanding | Gameplay and two-device testing, permanent signing before beta |
 | Eden Comms | Internal security prototype; release functionality remains gated | Follow current security charter and physical/independent acceptance; no functional public release yet |
 
-Website: live static site, 15 pages, three curated public games. Latest icon browser run 46200797267 and corrected offline integrity run 46200824089 both completed successfully. Owner screenshot confirms refined GridMates icons visually acceptable for current scope; broader physical accessibility not certified. Indexing remains intentionally disabled, sitemap staged; explicit owner approval is next. No dedicated inbox required as blanket website gate; ordinary feedback via itch comments, private-contact obligations remain product-specific. Rovers excluded by owner direction.
+Website: live static site, 15 pages, three curated public games. Latest icon browser run 46200797267 and corrected offline integrity run 46200824089 both completed successfully. Owner screenshot confirms refined GridMates icons visually acceptable for current scope; broader physical accessibility not certified. Indexing enabled in committed public source; sitemap and robots.txt committed, live deployment and search inclusion pending verification. No dedicated inbox required as blanket website gate; ordinary feedback via itch comments, private-contact obligations remain product-specific. Rovers excluded by owner direction.
 
 Shared foundations sufficient for present scale: reuse branding, asset pipeline, save/signing/recovery standards and current toolkit; adopt shared GridMates identity/audio/communication through actual product needs, not mandatory mass rollout. Commercial frameworks are preparation, not compliance or paid-release acceptance. Amazon setup is a rehearsal lane, Google Play later. Prioritize accepted artifact/key recovery and real gameplay over new infrastructure. Keep private evidence in authorized contexts.
 
