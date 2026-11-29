@@ -7,7 +7,7 @@ Baseline 2026-11-28. Coordination record only, not a privacy policy, product dat
 | Product | Website availability label | Product notice readiness | Next evidence request |
 | --- | --- | --- | --- |
 | GridMates: Sudoku | Public Android beta | Separate Beta 2 and Beta 3 drafts; neither approved | Verify delivered itch APK and reconcile release identity; exact data inventory, publisher/contact and audience |
-| The Last Taters | Public browser alpha | Initial source reviewed; unpublished notice candidate staged | Exact itch artifact, runtime network/storage verification, contact and audience |
+| The Last Taters | Public browser alpha (0.12 documented) | Older 0.10.1 source reviewed; unpublished draft requires revision for 0.12 | Product-owned exact release reconciliation, runtime evidence and applicable disclosure/contact requirements |
 | Operation Phosphor | Public browser game | Initial source reviewed; unpublished notice candidate staged | Exact itch artifact, runtime network/storage verification, contact and audience |
 | GridMates: Word Search | In development | Not assessed in this register | Release-specific data inventory, storage, permissions and runtime |
 | GridMates: Grid Hunt | In development | Not assessed in this register | Release-specific data inventory, storage, permissions and runtime |
