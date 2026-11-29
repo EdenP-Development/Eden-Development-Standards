@@ -1,6 +1,23 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M28–35 — Owner-approved publish-once enhancements (2026-11-29 ET)
+
+Goal: minimize ongoing upkeep. itch.io is authoritative for game downloads, prices and devlogs; Redbubble for merchandise; Eden Practical for brand, curated navigation, accurate product disclosures and links. Keep existing static Cloudflare Pages deployment, no separate checkout/account/database or custom game hosting. Future Amazon/Google Play links added when actually available.
+
+| Milestone | Scope / acceptance |
+| --- | --- |
+| WEB-M28 | Verify official storefront identities, public feed endpoints, embed docs and exact generated IDs. No guessed store links or upload IDs. |
+| WEB-M29 | Designs shop link and optional curated gallery using verified actual listings/assets; evaluate official Redbubble widget only if supported and appropriate. |
+| WEB-M30 | Official itch storefront widget on Sudoku; preserve direct link and accessible fallback. Future games only upon public release. |
+| WEB-M31 | Optional click-to-load browser embeds for Taters and Phosphor; verify exact upload identity, responsive/fullscreen behavior, storage partitioning and update workflow. Keep direct itch play route. Do not promise cross-origin save continuity. |
+| WEB-M32 | Static feed synchronization prototype: fixed allowlist, bounded HTTPS fetch, safe XML parse, sanitized plain-text titles/dates/links, deterministic output; retain last good per-feed snapshot on error, no content commits when unchanged. |
+| WEB-M33 | Individual game update summaries and combined Spudacus news; link original posts, no full article mirroring. Manual refresh plus modest scheduled GitHub workflow if verified; no backend by default. |
+| WEB-M34 | Test malicious feed input, missing/empty/stale feeds, network failure, mobile/accessibility, third-party requests, CSP, consent/privacy notice, actual embedded save behavior. No secrets, no unreviewed third-party script. |
+| WEB-M35 | Deploy approved scope, verify CI and live routes, record refresh/update limitations and maintenance handoff. |
+
+Owner approved plan and implementation, not blanket third-party tracking consent or release changes. First validate sources and existing site contracts; use fixtures until real feeds confirmed. Do not add placeholders to live pages or claim successful synchronization before evidence. Preserve existing public links, indexing, game saves and release identities. Existing product privacy publication gates remain separate. Redbubble identity candidate EdenPractical and itch devlog.rss candidate endpoints require verification. If playable embeds bind to specific uploads, verify update behavior before enabling; prefer link-only if continuity cannot be established.
+
 ## PORT-WEB-27 — Production deployment verified; maintenance transition (2026-11-28 ET)
 Cloudflare Pages canonical production deployment c6576c52-b5bf-4227-9df0-32cf1a7f29dd completed successfully at 2026-11-29T00:57:00.989311Z for exact search discovery commit e516472d3865db9e7f84108397d99c631eec9ed2. GitHub integrity run 46208831163 job 141177679254 logs: 12/12 tests passed, 15 pages, 196 local references, zero errors. Browser run 46208831182 job 141177679288 logs: 90 cases, zero failures. Direct public HTTP access unavailable in this session (web retrieval unavailable and container DNS failure); GitHub connector lacks workflow dispatch. Live route/header/sitemap audit remains pending; owner can use Actions > Live website route verification > Run workflow on main, then record result. No actual search inclusion claimed. Website development scope complete; ordinary maintenance, with this remaining lightweight live verification, not new infrastructure. Update public content only for material product changes, approved assets or corrections. No new source, hosting, storefront or product changes in this checkpoint.
 
