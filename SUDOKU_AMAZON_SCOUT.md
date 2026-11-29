@@ -1,0 +1,17 @@
+# Sudoku Amazon reconnaissance — initial console/policy receipt (2026-11-28)
+Status: GO preparation, HOLD submission. Existing draft listing, free Fire tablet-first pilot; Beta 3 if ready, otherwise route actual blockers into Beta 4. No ongoing parity promise or new features solely for Amazon without need.
+
+## Console export evidence (owner supplied, six pages)
+App title GridMates: Sudoku; SKU SPUD-GM-SUDOKU; Games / Brain & Puzzle; Indie, Casual, Multiplayer; English; default customer support selected (verify actual public contact privately). English US description and images marked complete. Two fox icons and three promotional-style screenshot thumbnails uploaded; banner present. Free; all supported countries/regions; ALL AGE GROUPS selected (supersedes earlier 16+ snapshot); questionnaire marked Complete but individual answers not visible. User data collection/transfer No selected; policy URL blank. No evidence of binary upload, LAT, supported device list, approval or availability. Private console IDs, contact and raw PDFs excluded from hub.
+
+## Preliminary questionnaire for documented Beta 3 design, not final attestations
+Realistic violence None; cartoon violence None; drugs None; nudity None; sex None; intolerance None; profanity None; educational purpose No (recreation with coaching); verify all exact packaged content. Account creation or other personal info collected: pending data audit (no mandatory accounts alone insufficient). Ads No, gambling No, location likely No pending manifest/behavior and SDK checks. User-generated content OR user-to-user communication Yes (curated local names, preset Quick Chat, emotes, Partner Ping). Confirm actual child-directed audience and regional obligations; do not restrict age to evade policy. Assess UGC applicability/safeguards for bounded messages with Amazon as needed. No data collection/transfer answer not finalized; separate local processing and user-initiated peer sharing from collection and third-party transfer under Amazon definitions. Verify data deletion, SDKs and applicable age-signal obligations. Publish approved release-specific policy and in-app disclosures where required; no blanket no-data claim.
+
+## Remaining release gates
+- SCOUT-01 reconcile exact accepted Beta 3 source/APK/receipt, package/cert/version and owner test with current app registry. Previous retrieved active handoff was STAB-10.08, unsigned version32 and synthetic upgrade work, not accepted signed proof; latest actual status must be re-read before proceeding. No QA/unsigned upload.
+- SCOUT-02 Fire physical testing, device availability, tablet assets and actual screenshots; Fire TV excluded unless separately verified. No hardware purchase.
+- SCOUT-03 rights receipt (track entitlement, exact dependency notices and asset provenance), privacy and audience/communication review, valid public policy/contact, verify every questionnaire answer and actual store copy. Replace misleading promotional mockups in screenshot slots with authentic captures.
+- SCOUT-04 onward release track, signing choice and installed certificate/backup continuity, approved upload, LAT, actual review, public launch and after-action report. Separate explicit approval for actual actions.
+- Preserve existing itch and future Play options. No app changes or storefront mutations in this checkpoint.
+
+See AMAZON_APPSTORE_READINESS.md and templates/AMAZON_RELEASE_RECEIPT.md. Policy printouts are partial; official live guidance supplement recorded in playbook. No legal certification or release approval.
