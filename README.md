@@ -89,3 +89,22 @@ Use [Amazon publishing playbook](AMAZON_APPSTORE_READINESS.md), [release receipt
 
 ## Owner direction — execution-oriented development (2026-11-28)
 Plan sufficiently. Execute deliberately. Learn continuously. Adapt the military one-third/two-thirds planning principle as a flexible heuristic: roughly one-third planning/reconnaissance and two-thirds implementation, testing, release execution and learning, not a measured quota or literal military doctrine. Build for scale, not perfection; never bypass mandatory security, privacy, rights, signing, save preservation or release gates. For meaningful milestones identify intent, objective, scope, success criteria, blockers and next action; move to execution when enough is known. Research only questions that change decisions; avoid speculative features, repetitive audits and paperwork. Use existing handoffs for concise SITREPs: objective, completed/verified work, limitations, decisions and next action; distinguish planned, implemented, tested and released. Record major release/incident AARs: intended outcome, actual outcome, what worked, what failed, corrective actions/owners and reusable lessons. Keep routine fixes lightweight. Owner retains authority over consequential decisions/public releases. On chat recovery read fresh hub and product handoff, do not repeat completed work. Apply across all products; no new management infrastructure required.
+
+## The Eden Principles — owner-approved (2026-11-28)
+
+**Mission:** Create enjoyable games and practical software that respect the people who use them, through thoughtful design, responsible development and sustainable growth.
+
+**Operating motto:** Plan sufficiently. Execute deliberately. Learn continuously.
+
+1. **Build for scale, not perfection.** Prepare for growth without overengineering for problems we don't have.
+2. **Earn the purchase.** Create products worth paying for rather than manipulating customers into spending.
+3. **Respect the player.** Respect their time, money, privacy, progress and freedom of choice.
+4. **Design out the risk.** Prevent problems through thoughtful design before introducing complex systems to manage them.
+5. **Maintain momentum.** Plan sufficiently, execute deliberately and avoid analysis paralysis.
+6. **Verify before declaring victory.** Test our work rather than assume it functions correctly.
+7. **Preserve progress.** Protect player saves, development work, assets and institutional knowledge.
+8. **Learn once, apply everywhere.** Share proven solutions and lessons across our portfolio.
+9. **Keep simplicity intentional.** Complexity must earn its place. Simplicity should never mean poor quality.
+10. **Enjoy the mission.** Remember why we started. Revenue and growth should support our passion, not consume it.
+
+Apply these principles to Spudacus, GridMates, EPS, EPD and future Eden Practical projects. They guide tradeoffs, not exceptions to mandatory legal, privacy, security, rights, signing, save-preservation or release gates. Use the existing execution-oriented development direction and handoffs; no additional reporting system. Internal operating philosophy only; public website adaptation requires separate approval. No assertion of incorporated business status.
