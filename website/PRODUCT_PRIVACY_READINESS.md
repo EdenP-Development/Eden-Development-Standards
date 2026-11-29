@@ -1,5 +1,13 @@
 # PORT-WEB-15 — Portfolio privacy readiness register
 
+## AUDIT-FIX-03C — Remaining product policy scope (2026-11-29)
+
+Word Search Beta126 source reviewed: main manifest, local SoloStore, GameBackupManager, NearbyCoopRuntime/ViewModel and ResultPostcard; draft b085f34d6cdd8b5b6190d7e674684f90c4836137. Editable display names, nearby TCP and chat differ from Sudoku curated identity; result sharing and local PNG cache need exact field/retention and child privacy review. Grid Hunt QA609 source reviewed: main manifest has no declared internet/location permission but allowBackup=true; local progression/preferences, build-time asset downloads distinct from runtime. Draft 708ad74a78a45ed8725abd895974e56ab656d1ab; final backup rules and public scope unresolved. Sector Rebound existing source-pinned privacy review and data register aligned into draft 728c7df4437c2e590c4c70bc97af087407d688c8; no permanent signed candidate, final enabled LAN/Daily features or runtime acceptance inferred.
+
+Eden Comms retains its specialized product-owned policy and mandatory PRIVACY_SECURITY_CHARTER; reopened exact source checkpoint dc5075228ee155188600a13a430a111c77cd888f docs/drafts/EDEN_COMMS_PRIVACY_POLICY_WORKING_DRAFT.md and charter. Existing draft scoped to earlier internal build 10049, not current production. Do not duplicate security-sensitive details into public hub or imply production privacy guarantees. Maintain product-owned review; eventual public policy derivative only after exact release reconciliation, physical and independent security acceptance and approval. NO-SHIP remains.
+
+Seven games have unified 23-heading drafts; Eden Comms has separate specialized working draft. All eight have a policy preparation record, none approved/published here. Shared contact/publisher, actual audience, exact delivered behavior and applicable requirements still open. Next owner decision: confirm a monitored private privacy inquiry method and responsible publisher (privately as appropriate); Sudoku scout owns store-specific gates. Continue source-level reuse audit in parallel rather than prolong draft-only work. Word Search postcard renderer is a concrete reuse lead for Sudoku future result sharing; review data minimization/child sharing before adopting. No app, storefront or live website changes.
+
 ## AUDIT-FIX-03B — Taters and Crossroads draft reconciliation (2026-11-29 ET)
 
 Taters documented Alpha 0.12 release source reviewed in authorized private context, distinct from older 0.10.1 and newer maintenance/research builds. Public-safe 23-section draft updated in 9d1bcccaed849628195b083c701045a316fbce08; local Garden/profile recovery, lifetime records and separate deletion behavior clarified. Exact hosted bytes/runtime, complete dependency inventory, audience/contact/date and approval remain open. Crossroads frozen offline policy, main manifest and distribution readiness reopened; 23-section website derivative in 6e330383c472ab4ea37bcc02c05b645c1372d8ee, original product policy unchanged. Permanent signed candidate and final merged/runtime evidence remain open. Both draft readbacks verified. No public policy publication or app/website production change.
@@ -23,11 +31,11 @@ Baseline 2026-11-28. Coordination record only, not a privacy policy, product dat
 | GridMates: Sudoku | Public Android beta | Separate Beta 2 and Beta 3 drafts; neither approved | Verify delivered itch APK and reconcile release identity; exact data inventory, publisher/contact and audience |
 | The Last Taters | Public browser alpha (0.12 documented) | Unified Alpha 0.12 draft; documented release source reviewed | Product-owned exact release reconciliation, runtime evidence and applicable disclosure/contact requirements |
 | Operation Phosphor | Public browser game | Unified RC8 draft; targeted source reviewed | Exact itch artifact, runtime network/storage verification, contact and audience |
-| GridMates: Word Search | In development | Not assessed in this register | Release-specific data inventory, storage, permissions and runtime |
-| GridMates: Grid Hunt | In development | Not assessed in this register | Release-specific data inventory, storage, permissions and runtime |
+| GridMates: Word Search | In development | Unified Beta126 source draft | Release-specific data inventory, storage, permissions and runtime |
+| GridMates: Grid Hunt | In development | Unified QA609 source draft; OS backup enabled | Release-specific data inventory, storage, permissions and runtime |
 | GridMates: Crossroads | In development (website label) | Unified frozen Beta 1 draft; main manifest and policy reviewed | Reconcile frozen release evidence and owner approval; see website/drafts/crossroads-beta1-privacy.md |
-| Sector Rebound | In development | Not assessed in this register | Release-specific data inventory, peer transfers, player information and controls |
-| Eden Comms | Experimental | Not assessed in this register; stricter charter applies | Exact release evidence and independent security/physical acceptance under project charter |
+| Sector Rebound | In development | Unified conditional Beta1 draft | Release-specific data inventory, peer transfers, player information and controls |
+| Eden Comms | Experimental | Specialized product-owned draft; stricter charter applies | Exact release evidence and independent security/physical acceptance under project charter |
 
 Availability labels reflect the website, not a fresh storefront audit. Unknown means unreviewed here, not absent or unsafe. Rovers of Fortune excluded by owner direction; designs storefronts require separate review if activated.
 
