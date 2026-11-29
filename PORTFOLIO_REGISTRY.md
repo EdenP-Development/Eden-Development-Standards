@@ -431,3 +431,8 @@ Run 46218424188 passed all 30 checkpoints across three seeds, final populations 
 
 ## PORT-OPS — Execution-oriented operating philosophy (2026-11-28)
 Owner endorsed adapted one-third/two-thirds planning heuristic, concise SITREPs, intent-driven milestones, rehearsals/checklists, AARs and persistent GitHub handoffs. README and existing PROJECT_HANDOFF template updated; no new management system. Heuristic not fixed quota; actual mandatory release/security/privacy/rights/save/signing gates retained. Current central priority remains Sudoku SCOUT-07C practical policy closure then rights/export and Fire testing; individual products continue their own active milestones. No application, public website or storefront changes.
+
+
+## Crossroads portfolio priority — owner direction (2026-11-28)
+
+Lower-priority side project. Deliver a solid, self-sustaining itch.io Beta 1 at a deliberate pace, then pause active feature development while owner prioritizes other projects and gathers feedback. Beta 2 is feedback-driven, with no fixed date; suggested passive maintenance only for material defects. Existing release gates and explicit launch approval remain. See [current Crossroads recovery](https://github.com/EdenP-Development/GridMates-Crossroads/blob/marketing/beta-1-media-kit/docs/BETA_1_CURRENT_RECOVERY.md). No publication or new monitoring schedule authorized.
