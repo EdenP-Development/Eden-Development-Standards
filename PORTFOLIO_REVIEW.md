@@ -1,5 +1,24 @@
 # PORT-07 — Lightweight portfolio review and recovery process
 
+## EDEN-AUDIT-01–06 — Portfolio alignment checkpoint (2026-11-28 ET)
+
+Scoped documentary audit, not exhaustive source/CI/physical/security/legal review. Hub root inventory and eight product handoffs reopened; public hub visibility confirmed, organization-wide enumeration unavailable via attempted connector endpoints. Current registry ~98.8 KB, app registry ~74.7 KB; both contain history/current-state overlap. Keep existing source hierarchy, use concise current pointers, preserve historical evidence, avoid duplicate task tracking.
+
+| Product | Latest inspected evidence | Reference strengths / next practical work |
+| --- | --- | --- |
+| Sudoku | feat/beta4-calibration CONTINUE_HERE.md blob 4aaccbaba339765485b7a55bdf7379c9b5c9257f, B4-DIFF-03A | Release engineering reference; isolated Medium supplier core success reported, Android preview pending; separate Beta3 signed owner acceptance from public Beta2 record. |
+| Word Search | ci/word-search-beta-signing CONTINUE_HERE.md blob af7d62afa98b28e3fa06d21af86913003964b2f7 | Books/albums/content and asset packaging; persistent QA120 distinct from signed beta126; reconcile active candidate. |
+| Crossroads | marketing/beta-1-media-kit docs/BETA_1_CURRENT_RECOVERY.md blob 87d89dbaf2ce0dd912ced9faf92173086aee6b2e | Tabletop mechanics/startup overlay; native race and rematch QA reported passed; existing signing result unresolved; practical physical acceptance next. |
+| Grid Hunt | feature/gh-v02-in-puzzle-map-look handoff blob 247e707147213fe9e2319a374066d63778229fd9 | Map progression, safe settings and upgrade QA; GH-V46-N selector verification pending, QA596 previous green per record. |
+| Sector Rebound | main CONTINUE_HERE.md blob dbd81afb9dd0ea11d76583931a98782f77af8d4d | Seeded mazes, bot decisions, action modes; review17A disposable APK verified per receipt; physical 0/20 recorded; actual beta signing remains gated. |
+| The Last Taters | Public Alpha 0.12 owner-reported; maintenance handoff reviewed privately | Simulation, persistence and performance lessons; keep private source details private; measured gains not independently established. |
+| Operation Phosphor | PlayerEden/Operation-Phosphor main README and PHOSPHOR_Cloud_Build_Preview.md | Arcade progression, split-screen and HTML packaging; separate offline Preview package com.projectcathode.phosphor.preview, test-only signer; registry entry missing. |
+| Eden Comms | Merged PRs 267–270 newer than docs/CURRENT_HANDOFF.md | Security engineering reference only; 27 synthetic Android TLS acceptance cases reported, 28th test authored not verified; no-ship, physical and independent review mandatory. |
+
+Shared capability source: DEVELOPMENT_TOOLKIT.md EDT-01–10, including executed synthetic utility experiments and native QA pilot; no universal engine or automatic adoption. Keep core protection, exact assets and consumer-specific tests. Defer speculative simulation tuning, cross-app ownership, unnecessary feature parity, new infrastructure. Product privacy readiness: website/PRODUCT_PRIVACY_READINESS.md, general website notice separate; five unpublished draft versions across four games as previously recorded. Prioritize Sudoku and existing public games, then imminent betas. No legal clearance or publication.
+
+Correct stale README current recovery language (website already deployed with indexing enabled; live HTTP verification remains open), use current product and audit links. Future bounded work: reconcile exact candidate receipts in APP_REGISTRY (no public promotion without actual distribution evidence), complete privacy approval, inspect current source for reusable capabilities not yet verified, and confirm owner archives. No source migration, history deletion, new keys, storefront actions or policy publication. No new mandatory audit cycle; use existing product chats and records.
+
 2026-11-25. Proposed operating process for Eden Practical, Spudacus, GridMates, EPS and EPD. Keep individual projects autonomous; central standards are the coordination layer, not a second task tracker.
 
 ## When to review
