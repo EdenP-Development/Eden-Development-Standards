@@ -1,5 +1,8 @@
 # Disaster recovery
 
+## PORT-14 — Practical release preservation priority (2026-11-28)
+Current Sudoku Beta 4 gameplay branch and Amazon scout are independent workstreams; see SUDOKU_AMAZON_SCOUT.md and product handoff. Scout records signed Beta 3 code32 verification and owner update success; owner-playtest artifact 15257039340 expires 2026-12-12T09:23:59Z and audit artifact 15257422200 expires 2026-12-12T09:24:01Z. Earlier product handoff records historical Beta 2 artifact 14962779795 expiration 2026-12-08T21:12:14Z. Confirm current service metadata and existing independent owner archive before retrieval; preserve exact accepted bytes and receipts in authorized private storage, not public Git. No claim of lost data, completed backup or independently verified itch download. Do not duplicate scout or gameplay work; next practical owner action is archive confirmation and original key recovery status. Website remains in maintenance; no new infrastructure planned.
+
 ## Lost or unavailable signing material
 Stop distribution, preserve installed games and old APKs. Check original build receipts, owner-controlled encrypted backups, password manager and GitHub secret availability (names only). Run original certificate preflight after authorized restoration. Never expose key contents, brute force passwords or generate a substitute for an in-place update. A missing Actions secret is not proof the original key is lost.
 
