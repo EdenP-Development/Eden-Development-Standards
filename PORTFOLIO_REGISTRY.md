@@ -448,3 +448,6 @@ Owner accepts justified alpha overhaul of resource economy, possible currency an
 
 ## TAT-TECH-00 — Codex and platform preparation (2026-11-29)
 Technical architecture https://github.com/EdenP-Development/the-last-taters/commit/088ca3c323c77b6d54cc16478d00144481f896c1 ; root AGENTS.md 73295d1; handoff 82be63c; roadmap 21e7272. Source inventory 8,326 lines classic game.js, three SVGs, seven-file maintenance package. Owner wants maintainable boundaries, reusable art and eventual APK preparation. Next TECH-00/MAT-00/UI-MAT-00 audit, pure legacy recipe contract, asset and packaging validation. Browser-first, optional wrapper evaluation, deliberate full Godot later. No native route, signer, package identity or toolchain selected; runtime/v16/public release unchanged.
+
+## TAT-TECH/MAT/UI-00A — foundation audit (2026-11-29)
+Audit https://github.com/EdenP-Development/the-last-taters/commit/295807aa029b83f006a8ff7050a042ed77a53d14 maps construction, resources, UI and persistence seams. All 21 legacy building costs/HP frozen and initial contract run 46230553255 passed. Handoff 1bf3ade; next isolated recipe resolver, UI screenshot audit and artwork experiments. Previous seven workflows green on 21e7272; newer full suite pending. Runtime 0.12.1/v16 unchanged, no release.
