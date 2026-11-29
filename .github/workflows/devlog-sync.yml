@@ -17,12 +17,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
-      contents: read
+      contents: write
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          persist-credentials: true
           ref: main
       - uses: actions/setup-python@v5
         with:
@@ -40,3 +40,16 @@ jobs:
           if not changes <= allowed: raise SystemExit('Unexpected changed paths: '+str(changes-allowed))
           print('Allowed changed paths:', sorted(changes))
           PY
+      - name: Controlled first publication
+        if: github.event_name == 'push'
+        run: |
+          if git ls-files --error-unmatch website/devlog-cache/snapshot.json >/dev/null 2>&1; then
+            echo "Initial snapshot already tracked; no automatic publication from this rehearsal"
+            exit 0
+          fi
+          git add website/public/spudacus.html website/public/sudoku.html website/public/the-last-taters.html website/public/operation-phosphor.html website/public/style.css website/devlog-cache/snapshot.json
+          if git diff --cached --quiet; then echo "No content changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish initial validated itch.io development news"
+          git push origin HEAD:main
