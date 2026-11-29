@@ -414,3 +414,6 @@ Added [Amazon publishing playbook](AMAZON_APPSTORE_READINESS.md), [release recei
 
 ## SCOUT-04 — Release-track reconnaissance (2026-11-28)
 Owner console captures confirm actual questionnaire selections and new unified Fire/Vega workflow. Updated AMAZON_APPSTORE_READINESS.md, templates/AMAZON_RELEASE_RECEIPT.md and SUDOKU_AMAZON_SCOUT.md with binary/device dependency, optional reviewer instructions/scheduling and mandatory export certification gate. Fire-only pilot. Official BIS encryption guidance and Amazon FAQ referenced; no export classification or attestation. No binary uploaded, console changes or private identifiers committed. Next reconcile exact accepted Beta 3 receipt and audit data/crypto/rights, then authorized upload/device screening. Beta 4 remains fallback.
+
+## SCOUT-07A — Unified privacy policy standard (2026-11-28)
+Owner chose one comprehensive product policy. Master templates/PRODUCT_PRIVACY_POLICY.md and consolidated Sudoku Beta3 website/drafts/sudoku-privacy.md (ebafa9d) verified, 23 sections. PRIVACY_STANDARDS.md adopts template; existing evidence registers retained, no redundant public policy. Draft only, no website/app/store changes. Next actual Amazon gates: publisher/contact, child/UGC/privacy determination, Fire testing, rights, exports, approved notice and links. GROW-03 deferred.
