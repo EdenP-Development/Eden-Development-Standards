@@ -1,5 +1,26 @@
 # PORT-02 — Living portfolio registry
 
+## Current portfolio snapshot — PORT-13 / PORT-WEB-25 (2026-11-28)
+
+Read this first after chat recovery. This dated summary supersedes older management stage descriptions below, not the detailed evidence, project roadmaps or APP_REGISTRY.json signing records. Product chats own implementation; actual storefronts own public availability. Build for scale, not perfection.
+
+| Product | Current documented position | Next practical action |
+| --- | --- | --- |
+| Sudoku | Public beta channel established; Beta 2 recorded on itch; Beta 3 owner install-over/save preservation reported in conversation, exact public upload/download reconciliation outstanding; inspected development handoff STAB-10.08 older than owner feedback | Reconcile exact distributed version and archive in product chat; Beta 4 gameplay difficulty and header review |
+| The Last Taters | Public Alpha 0.12 documented; 0.12.1 private candidate; rendering/performance work underway | Finish authentic promotional exports and measured performance improvements; preserve saves |
+| Operation Phosphor | Browser RC8 documented; separate offline Android Preview | Gameplay and physical Android review when practical; keep public claims scoped |
+| Word Search | Signed build 126 launcher and emulator upgrade documented; inspected branch may be stale | Find newest product handoff, consolidate current candidate, real-device acceptance before beta |
+| Crossroads | Frozen offline Beta 1 candidate and approved promotional cover; no public release established | Permanent signing, physical acceptance, release-specific disclosures and owner publication decision |
+| Grid Hunt | Advanced internal alpha, expedition persistence and content development | Consolidated current build, real-device gameplay/save acceptance, then beta |
+| Sector Rebound | Disposable review APK passed documented automated regression; physical acceptance outstanding | Gameplay and two-device testing, permanent signing before beta |
+| Eden Comms | Internal security prototype; release functionality remains gated | Follow current security charter and physical/independent acceptance; no functional public release yet |
+
+Website: live static site, 15 pages, three curated public games. Latest icon browser run 46200797267 and corrected offline integrity run 46200824089 both completed successfully. Owner screenshot confirms refined GridMates icons visually acceptable for current scope; broader physical accessibility not certified. Indexing remains intentionally disabled, sitemap staged; explicit owner approval is next. No dedicated inbox required as blanket website gate; ordinary feedback via itch comments, private-contact obligations remain product-specific. Rovers excluded by owner direction.
+
+Shared foundations sufficient for present scale: reuse branding, asset pipeline, save/signing/recovery standards and current toolkit; adopt shared GridMates identity/audio/communication through actual product needs, not mandatory mass rollout. Commercial frameworks are preparation, not compliance or paid-release acceptance. Amazon setup is a rehearsal lane, Google Play later. Prioritize accepted artifact/key recovery and real gameplay over new infrastructure. Keep private evidence in authorized contexts.
+
+Recovery: read this snapshot, [website handoff](website/CONTINUE_HERE.md) and relevant current product handoff. Do not repeat completed milestones or infer exact release acceptance from old branch records. Refresh only material changes; preserve historical sections below. This is a management reconciliation, not independent full portfolio audit, new publication, signer change or release authority.
+
 Updated 2026-11-25. Management snapshot, not a release authority. APP_REGISTRY.json remains authoritative for recorded signing/distribution evidence; project branches and handoffs may contain newer facts. All commercial readiness reviews remain open unless supported by an exact acceptance receipt. Do not infer approval from a missing record.
 
 | Product | Brand | Repository / evidence | Current documented stage | Startup adoption | Next milestone / risk |
