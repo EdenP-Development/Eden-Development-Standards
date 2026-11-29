@@ -1,5 +1,8 @@
 # Eden Development Standards
 
+## PORT-WEB-27 — Production deployment verified; maintenance transition (2026-11-28 ET)
+Cloudflare Pages canonical production deployment c6576c52-b5bf-4227-9df0-32cf1a7f29dd completed successfully at 2026-11-29T00:57:00.989311Z for exact search discovery commit e516472d3865db9e7f84108397d99c631eec9ed2. GitHub integrity run 46208831163 job 141177679254 logs: 12/12 tests passed, 15 pages, 196 local references, zero errors. Browser run 46208831182 job 141177679288 logs: 90 cases, zero failures. Direct public HTTP access unavailable in this session (web retrieval unavailable and container DNS failure); GitHub connector lacks workflow dispatch. Live route/header/sitemap audit remains pending; owner can use Actions > Live website route verification > Run workflow on main, then record result. No actual search inclusion claimed. Website development scope complete; ordinary maintenance, with this remaining lightweight live verification, not new infrastructure. Update public content only for material product changes, approved assets or corrections. No new source, hosting, storefront or product changes in this checkpoint.
+
 ## Current recovery starting point (2026-11-28)
 Read the [current portfolio snapshot](PORTFOLIO_REGISTRY.md#current-portfolio-snapshot--port-13--port-web-25-2026-11-28) and [website handoff](website/CONTINUE_HERE.md) before resuming. Shared foundations are sufficient for current scale. Finish website indexing only after owner authorization; then prioritize playable product releases, real-device feedback and recovery of accepted artifacts. No additional infrastructure without a concrete need.
 
