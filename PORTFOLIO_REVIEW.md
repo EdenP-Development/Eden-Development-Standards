@@ -1,13 +1,24 @@
 # PORT-07 — Lightweight portfolio review and recovery process
 
+## AUDIT-FIX-01/02 — Verified registry reconciliation (2026-11-28 ET)
+
+README recovery pointers corrected in 19b0baf9cd61c1535c972c51fd7fe23d63153b1a. Registry reconciliation 583777d83de74f008cce03de477e4b6dd1c8a684 verified by exact readback. Existing accepted/public and historical channel fields retained; new scoped audit candidate receipts are not promotions.
+
+- Grid Hunt QA609 run 46130087809: all three jobs success, actual emulator UI and QA345 install-over job passed; identity and APK hash from build log. Artifact 15257560459 expires Dec 12 UTC. Not physical or public beta acceptance.
+- Eden Comms internal 10100 run 46220791472: actual signed identity and APK digest from job log; artifact 15293299610 expires Dec 6 UTC. Separate instrumentation run 46218358504 success, disposable signer. Physical/independent review and no-ship remain; no inference of existing install continuity.
+- Crossroads run 46217151101 native QA success independently confirmed; current permanent signed frozen build not located in inspected recent runs, not proof it never ran. Do not retrigger blindly.
+- Word Search QA120 and signed beta126 separate; startup draft runs 45573661331 and 45573661287 failed; product chat owns repair/consolidation.
+- Sector Rebound review17A success; separate native touch run 46108205300 failed. Actual beta signing remains gated.
+- No new APK download, byte rehash, key/branch/store changes or public acceptance. Next AUDIT-FIX-03: coordinate Sudoku policy evidence and product-specific notices; avoid duplicating Amazon scout. AUDIT-FIX-04 source-level reuse inspection follows/in parallel. Record unresolved verification rather than repeat successful audits.
+
 ## EDEN-AUDIT — Corrective roadmap and active recovery pointer (2026-11-28 ET)
 
 Owner approved proceeding with the full portfolio alignment audit and corrective work. Build for scale, not perfection. This is the central roadmap, not a new mandatory milestone chain; individual product chats continue development in parallel.
 
 | Workstream | Status at checkpoint | Practical exit condition |
 | --- | --- | --- |
-| AUDIT-FIX-01 — Recovery and documentation | Initial cleanup | README points here, current vs historical status explicit; fresh product handoffs remain authoritative |
-| AUDIT-FIX-02 — Application registry | Partial: Sudoku Beta3 owner candidate and Phosphor Preview recorded in ea77503fcf0ca24fd76fccd798209b3c40f05bdc | Reconcile remaining discrepancies only against exact receipts; preserve public vs QA vs owner candidates, original signer and independent archive status |
+| AUDIT-FIX-01 — Recovery and documentation | Recovery entry point corrected (19b0baf); retain history | README points here, current vs historical status explicit; fresh product handoffs remain authoritative |
+| AUDIT-FIX-02 — Application registry | Scoped reconciliation complete: ea77503 and 583777d; unresolved release evidence stays open | Reconcile remaining discrepancies only against exact receipts; preserve public vs QA vs owner candidates, original signer and independent archive status |
 | AUDIT-FIX-03 — Privacy and publishing | Open; run alongside product releases | Sudoku first, then public Taters/Phosphor, Crossroads and other approaching betas; exact delivered behavior, applicable store rules, publisher/contact, approval, stable HTTPS policy and link verification; no blanket site privacy substitute |
 | AUDIT-FIX-04 — Capability and reuse catalog | Initial reference matrix complete; source review open | Inspect exact implementations across eight products, classify asset/design/recipe/code and evidence scope, identify concrete consumers; extend DEVELOPMENT_TOOLKIT.md rather than new SDK |
 | AUDIT-FIX-05 — Alignment and simplification | Open | Correct relevant standards gaps, consolidate repeated status, retain historical records, defer speculative work, record practical next milestone for each product |
