@@ -1,5 +1,11 @@
 # PORT-WEB-15 — Portfolio privacy readiness register
 
+## AUDIT-FIX-03B — Taters and Crossroads draft reconciliation (2026-11-29 ET)
+
+Taters documented Alpha 0.12 release source reviewed in authorized private context, distinct from older 0.10.1 and newer maintenance/research builds. Public-safe 23-section draft updated in 9d1bcccaed849628195b083c701045a316fbce08; local Garden/profile recovery, lifetime records and separate deletion behavior clarified. Exact hosted bytes/runtime, complete dependency inventory, audience/contact/date and approval remain open. Crossroads frozen offline policy, main manifest and distribution readiness reopened; 23-section website derivative in 6e330383c472ab4ea37bcc02c05b645c1372d8ee, original product policy unchanged. Permanent signed candidate and final merged/runtime evidence remain open. Both draft readbacks verified. No public policy publication or app/website production change.
+
+Four product drafts now follow shared template (Sudoku Beta3, Phosphor browser, Taters browser, Crossroads Beta1); separate Sudoku Beta2 draft retained. Next review Word Search, Grid Hunt, Sector Rebound product-owned privacy evidence and Eden Comms charter; avoid inventing current release features. Privacy contact/publisher confirmation and actual release approval remain shared practical blockers. No new infrastructure.
+
 ## AUDIT-FIX-03A — Shared policy coordination (2026-11-28 ET)
 
 Sudoku scout SCOUT-07A–C already owns unified 23-section policy, audience/communication and external storefront review; prefer accepted Beta4 if ready when external gates close, otherwise retain Beta3 fallback. Do not duplicate broad research or assume existing acceptance carries forward. Use templates/PRODUCT_PRIVACY_POLICY.md for other games with proportionate, verified content.
@@ -15,11 +21,11 @@ Baseline 2026-11-28. Coordination record only, not a privacy policy, product dat
 | Product | Website availability label | Product notice readiness | Next evidence request |
 | --- | --- | --- | --- |
 | GridMates: Sudoku | Public Android beta | Separate Beta 2 and Beta 3 drafts; neither approved | Verify delivered itch APK and reconcile release identity; exact data inventory, publisher/contact and audience |
-| The Last Taters | Public browser alpha (0.12 documented) | Older 0.10.1 source reviewed; unpublished draft requires revision for 0.12 | Product-owned exact release reconciliation, runtime evidence and applicable disclosure/contact requirements |
-| Operation Phosphor | Public browser game | Initial source reviewed; unpublished notice candidate staged | Exact itch artifact, runtime network/storage verification, contact and audience |
+| The Last Taters | Public browser alpha (0.12 documented) | Unified Alpha 0.12 draft; documented release source reviewed | Product-owned exact release reconciliation, runtime evidence and applicable disclosure/contact requirements |
+| Operation Phosphor | Public browser game | Unified RC8 draft; targeted source reviewed | Exact itch artifact, runtime network/storage verification, contact and audience |
 | GridMates: Word Search | In development | Not assessed in this register | Release-specific data inventory, storage, permissions and runtime |
 | GridMates: Grid Hunt | In development | Not assessed in this register | Release-specific data inventory, storage, permissions and runtime |
-| GridMates: Crossroads | In development (website label) | Unpublished Beta 1 draft staged; not independently assessed here | Reconcile frozen release evidence and owner approval; see website/drafts/crossroads-beta1-privacy.md |
+| GridMates: Crossroads | In development (website label) | Unified frozen Beta 1 draft; main manifest and policy reviewed | Reconcile frozen release evidence and owner approval; see website/drafts/crossroads-beta1-privacy.md |
 | Sector Rebound | In development | Not assessed in this register | Release-specific data inventory, peer transfers, player information and controls |
 | Eden Comms | Experimental | Not assessed in this register; stricter charter applies | Exact release evidence and independent security/physical acceptance under project charter |
 
