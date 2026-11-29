@@ -1,5 +1,13 @@
 # PORT-06 — Eden Development Toolkit: source catalog v0.1
 
+## EDEN-AUDIT-01 — Cross-product strengths and reference implementations (2026-11-28)
+
+Owner identifies Sudoku as the release-maturity reference, not the universal gameplay/architecture reference. The Last Taters and Operation Phosphor also have substantial gameplay development. Include a capability/reuse inventory and product privacy readiness in the overall portfolio alignment audit. Extend this existing toolkit catalog rather than create a parallel inventory or universal SDK.
+
+Audit all eight showcased products for actual strengths, exact reference source, test/acceptance scope, portable design versus coupled implementation, rights/privacy and consumer applicability. Preliminary investigation targets (not verified feature inventory): Sudoku release engineering, progression, coaching and local play; Word Search generation and book/album UX; Grid Hunt expedition/map puzzles and upgrade QA; Crossroads tabletop mechanics, map UI and startup overlay; Sector Rebound seeded geometry, bot decisions and action game modes; public-facing Taters simulation/persistence/rendering lessons (private implementation review stays private); Operation Phosphor arcade modes, local split-screen and browser packaging; Eden Comms security engineering lessons under its independent charter, not a reusable production secure transport claim.
+
+For each capability classify as reference design, reusable asset, bounded code/recipe or product-specific; link exact source and executed evidence before marking verified. Reuse only when a concrete product benefits; preserve game identity, save schemas, signing and rights. No automatic adoption, feature parity mandate or speculative extraction. Record product-specific privacy notices in website/PRODUCT_PRIVACY_READINESS.md; prioritize Sudoku, public browser games and upcoming beta releases. The general website notice is not a game policy. Actual approved notices, monitored inquiry route and applicable storefront requirements remain release-specific. This records audit scope and owner direction only; no new source verification of the preliminary targets, product changes or publication.
+
 2026-11-25. Catalog of inspected implementations and reuse candidates, not a released shared library. Each adopter must review rights, dependencies, exact source, tests and integration. No code copied from private or third-party projects into this public catalog. Blob IDs identify inspected bytes; branch links may advance.
 
 | Candidate | Source / inspected blob | What exists | Reuse boundary |
