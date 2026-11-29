@@ -1,5 +1,18 @@
 # PORT-04 — Shared standards adoption audit
 
+## PORT-15 — Practical shared GridMates reuse (2026-11-28)
+
+Reopened audio, communication, identity and existing adoption records, plus Sudoku source-pinned b61d464 documentation. Latest signed Beta 3 owner upgrade acceptance recorded in SUDOKU_AMAZON_SCOUT.md; this is not feature-by-feature physical approval or public storefront acceptance. Shared assets and behavior are reusable candidates, not compulsory release dependencies.
+
+| Consumer | Reuse when useful | Defer |
+| --- | --- | --- |
+| Sudoku | Maintain existing audio, Fox V1 reactions, curated names and collection pilot | New shared infrastructure; preserve Beta4 gameplay focus |
+| Word Search | Six-track Cozy Puzzle library, suitable semantic sounds, familiar local collections/name builder when appropriate | Unneeded multiplayer features; do not delay first beta solely for shared adoption |
+| Grid Hunt | Existing expedition/Academy progression, familiar collection design, suitable common artwork and effects | Tabletop Strategy soundtrack until actually produced and approved; communication until multiplayer needs it |
+| Crossroads | Existing tabletop identity and progression, suitable common artwork/effects | New audio/identity/communication scope in frozen offline Beta1; later adoption independently reviewed |
+
+Canonical sources: audio/gridmates/library/v0.1/README.md and manifest (six tracks, six SFX; owner generation-time Pro attestation already recorded; private supporting rights evidence remains open); communication/gridmates/README.md (12 Fox V1 semantic IDs, canonical transport cd404ef, verified artwork CI 45791675576; 14 approved replies in Sudoku pilot); identity/gridmates/README.md (171 words, 30 starters, 141 achievement-linked, 47 bundles, 188442 structural combinations before restrictions). Cosmetic rewards and eligibility stay local; no universal progression engine, shared account/entitlement service, automatic cross-app sync or new currency. Preserve stable IDs, existing saves, package and signer; use exact approved asset bytes and applicable rights, not regenerated duplicates. Physical feature-specific and consumer acceptance remain open. No new binary assets, application edits, catalog changes, rollout or publication. Existing standards sufficient; next adopt only in product chat when it solves an actual need. Central hub returns to maintenance and release coordination.
+
 2026-11-25. Scope: six active Android products, central APP_REGISTRY.json and RELEASE_CHECKLIST.md, SAVE_PRESERVATION.md, DISASTER_RECOVERY.md, selected live development handoffs and existing PORT-01/03 evidence. Older projects deferred until resumed. This is a documentary evidence review, not independent execution of tests, security audit, legal clearance or release approval. Missing evidence does not prove implementation absent.
 
 ## Evidence matrix
