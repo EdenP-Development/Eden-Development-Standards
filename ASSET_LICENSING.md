@@ -40,3 +40,6 @@ See [portfolio rights adoption](PORTFOLIO_RIGHTS_ADOPTION.md) for project-specif
 
 ## Shared asset protection (BIP-06, 2026-11-27)
 See [shared asset licensing boundaries](SHARED_ASSET_PROTECTION.md) for the existing MIT grant, inspected branding/audio evidence and proposed prospective separation of tools and creative assets. Preserve existing grants, paths and notices. No license amendment, asset move or visibility change authorized. Private ownership evidence remains access-controlled.
+
+## Owner declaration — portfolio asset sourcing (2026-11-29)
+Owner confirms artwork and related visual assets have been created using ChatGPT, music using Suno Pro, and fonts selected through ChatGPT-assisted research for lawful use. Owner also confirmed the six Cozy Puzzle tracks were generated and downloaded during active Pro using own prompts, not remixes of other users' songs. Treat this as a reusable owner provenance declaration, not independent verification of every asset, historical provider terms, font licenses, input rights or copyright exclusivity. Retain asset-specific manifests and verify actual license conditions, notices and release contents; exceptions/new sources require review. Do not repeat the same general sourcing question across projects. No distribution authorization or license amendment.
