@@ -1,5 +1,23 @@
 # PORT-07 — Lightweight portfolio review and recovery process
 
+## AUDIT-FIX-05 — Scoped audit closeout and current recovery pointer (2026-11-29)
+
+Overall documentary and scoped source-reference audit complete for the eight showcased products. Not exhaustive organization enumeration, fresh test coverage, security/legal clearance or release approval. No new shared engine, SDK, accounts, cross-game entitlement service, infrastructure, application edits or publication. Preserve historical records below; read latest product handoffs before changing current facts.
+
+| Workstream | Current disposition | Canonical record |
+| --- | --- | --- |
+| FIX-01 | Recovery entry point corrected | README.md |
+| FIX-02 | Scoped registry reconciliation complete; exact unresolved release gates retained | APP_REGISTRY.json |
+| FIX-03 | Eight product policy preparation records; seven unified game drafts and specialized Comms draft; none published | website/PRODUCT_PRIVACY_READINESS.md |
+| FIX-04 | Scoped source-reference catalog across eight products; no new test execution or universal library | DEVELOPMENT_TOOLKIT.md |
+| FIX-05 | Adoption and practical lanes reconciled | PORTFOLIO_STANDARDS_ADOPTION.md; PORTFOLIO_PRIORITIES.md |
+
+Closeout references: FIX-03C f2c2857fea1d0e0cab34075acde235d963128105; FIX-04A e0bf93176cc78d45029bff6f515daa3242bcb324, FIX-04B 2c45a7a94a8423d62915f63d7ecafdbfa90e650a, FIX-04C 6420fd423f1fe76c7369c18c944d3d7cf75ce600; adoption 6b0ee9ad9a3f64723508f455fca7dd5889ad6776, priorities 9dcd87943e7a5e2ff5f7ee0dd194e3dcffd63674.
+
+Remaining practical work: archive accepted artifacts before expiry and confirm independent signer recovery privately; finalize accurate product notices against exact release scope, responsible publisher, monitored contact, audience and applicable store requirements; verify public bytes/physical acceptance as appropriate; preserve Comms no-ship and independent security gates. Website production deployed with indexing enabled; independent live verification pending. No forced release sequence. Unclassified historical entries remain unclassified. Product-specific failures and acceptance gaps stay with their development chats, not another hub-wide milestone chain.
+
+For a new game/app: define playable goal and platform, inspect relevant reference implementation in DEVELOPMENT_TOOLKIT.md, decide local identity/save/release boundaries, use existing brand/asset rights and privacy standards proportionately, build a playable slice and test actual behavior. Reuse only when useful. Existing product chats continue; hub maintenance is triggered by material release, policy, shared asset or recovery changes. No scheduled audit or speculative extraction required.
+
 ## AUDIT-FIX-01/02 — Verified registry reconciliation (2026-11-28 ET)
 
 README recovery pointers corrected in 19b0baf9cd61c1535c972c51fd7fe23d63153b1a. Registry reconciliation 583777d83de74f008cce03de477e4b6dd1c8a684 verified by exact readback. Existing accepted/public and historical channel fields retained; new scoped audit candidate receipts are not promotions.
@@ -19,9 +37,9 @@ Owner approved proceeding with the full portfolio alignment audit and corrective
 | --- | --- | --- |
 | AUDIT-FIX-01 — Recovery and documentation | Recovery entry point corrected (19b0baf); retain history | README points here, current vs historical status explicit; fresh product handoffs remain authoritative |
 | AUDIT-FIX-02 — Application registry | Scoped reconciliation complete: ea77503 and 583777d; unresolved release evidence stays open | Reconcile remaining discrepancies only against exact receipts; preserve public vs QA vs owner candidates, original signer and independent archive status |
-| AUDIT-FIX-03 — Privacy and publishing | Open; run alongside product releases | Sudoku first, then public Taters/Phosphor, Crossroads and other approaching betas; exact delivered behavior, applicable store rules, publisher/contact, approval, stable HTTPS policy and link verification; no blanket site privacy substitute |
-| AUDIT-FIX-04 — Capability and reuse catalog | Initial reference matrix complete; source review open | Inspect exact implementations across eight products, classify asset/design/recipe/code and evidence scope, identify concrete consumers; extend DEVELOPMENT_TOOLKIT.md rather than new SDK |
-| AUDIT-FIX-05 — Alignment and simplification | Open | Correct relevant standards gaps, consolidate repeated status, retain historical records, defer speculative work, record practical next milestone for each product |
+| AUDIT-FIX-03 — Privacy and publishing | Draft preparation complete; publication gates open | Sudoku first, then public Taters/Phosphor, Crossroads and other approaching betas; exact delivered behavior, applicable store rules, publisher/contact, approval, stable HTTPS policy and link verification; no blanket site privacy substitute |
+| AUDIT-FIX-04 — Capability and reuse catalog | Scoped source review complete | Inspect exact implementations across eight products, classify asset/design/recipe/code and evidence scope, identify concrete consumers; extend DEVELOPMENT_TOOLKIT.md rather than new SDK |
+| AUDIT-FIX-05 — Alignment and simplification | Scoped closeout complete | Correct relevant standards gaps, consolidate repeated status, retain historical records, defer speculative work, record practical next milestone for each product |
 
 P0 release protection: preserve accepted original APK archives before expiry, independent signer custody privately, current installs and saves. No key transfer to public Git, no blind merge/signing retry or store publication. Eden Comms no-ship and independent review gates remain binding. Website indexing already enabled and production deployment verified; independent HTTP route/sitemap/header check remains open, no redesign required.
 
