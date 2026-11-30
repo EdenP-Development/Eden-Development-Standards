@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M30A — Sudoku storefront entry (2026-11-30)
+
+Owner accepted link-only Redbubble outcome. Verified official itch.io widget documentation https://itch.io/docs/creators/widget and public Sudoku storefront https://sir-spudacus.itch.io/gridmates-sudoku lists Beta 3 ZIP, Android 8.0+, free with optional donations. Production Sudoku hero CTA clarified Android download and storefront-managed release instructions at a5afb835970d956daefdec9de57489733f36e3c5, exact readback verified. Existing devlog markers preserved. Actual numeric widget ID/generated iframe URL not yet retrieved; do not guess or confuse project ID with upload/devlog ID. Owner may provide official code using public Embed link or creator dashboard Widgets. Then integrate optional responsive iframe with direct fallback and update website privacy scope; test on existing production site per owner preference. Taters/Phosphor playable embeds are separate and require exact official generated URLs and storage compatibility review. No game file changes.
+
 ## WEB-M29I — Owner mobile trial; restore reliable storefront (2026-11-30)
 
 Owner screenshot confirms production gallery activated, showing wrapper message but no merchandise. No causal diagnosis established; browser/device conditions and sandbox compatibility remain possible factors. Restore link-only Designs page, remove active-gallery privacy paragraph and public loader, preserve draft and tests. Fix purple link color overriding CTA foreground with white on brand purple. Direct storefront remains available. No separate deployment needed. Next verify production deployment and owner view, then proceed to itch integration; revisit widget only with evidence of a viable approach.
