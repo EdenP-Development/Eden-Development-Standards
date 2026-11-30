@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths.",
   "apps": [
     {
@@ -74,9 +74,9 @@
         "devlog_url": "https://sir-spudacus.itch.io/gridmates-sudoku/devlog/1804670/gridmates-sudoku-beta-2-growing-our-little-puzzle-game",
         "owner_reinstall": "same-version signed reinstall with retained progress reported",
         "next": "Beta 3 development; outstanding housekeeping: public verification, durable APK/art archive and reviewed source promotion",
-        "archive_verification": "Recovered original CI candidate ZIP; CRC and APK SHA256 match receipt; live itch bytes not compared; durable archive pending"
+        "archive_verification": "Historical handoff reports ZIP CRC and APK hash checks; not independently repeated in PORT-20C. Live itch bytes and durable archive unconfirmed."
       },
-      "status": "beta2_published_owner_report_public_verification_pending",
+      "status": "beta3_signed_owner_upgrade_accepted_public_bytes_unverified_beta4_development",
       "future_google_play": {
         "proposed_package_id": "com.playereden.gridmates.sudoku",
         "status": "long_term_not_configured",
@@ -99,7 +99,13 @@
         "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46129668921",
         "artifact": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46129668921/artifacts/15257039340",
         "durable_archive": "unconfirmed",
-        "public_channel_note": "Existing recorded Beta 2 publication remains unchanged pending exact public distribution reconciliation."
+        "public_channel_note": "Beta 3 owner-reported public in prior coordination; exact live distribution not independently verified. Preserve historical Beta 2 publication record.",
+        "artifact_expires": "2026-12-12T09:23:59Z",
+        "artifact_zip_sha256": "1e3974955392b8c04e3a9649a539e3b693a2cde4a9b4f83d844e4f875567b0f4"
+      },
+      "active_development": {
+        "branch": "feat/beta4-calibration",
+        "status": "development_only_not_release_candidate"
       }
     },
     {
@@ -1187,20 +1193,28 @@
     {
       "name": "GridMates: Crossroads",
       "repository": "EdenP-Development/GridMates-Crossroads",
-      "status": "verified_offline_release_freeze_private_signing_authorization_pending",
+      "status": "permanent_signed_beta1_3002_owner_physical_acceptance_pending",
       "channels": [
         {
           "name": "production",
           "package_id": "com.playereden.gridmates.crossroads",
-          "certificate_sha256": null,
+          "certificate_sha256": "e13d5b336c01a7ca4f29e83072ac304adc3a4233cf484b43268a88aec3f28914",
           "last_accepted_version_code": null,
           "last_accepted_version_name": null,
           "last_accepted_source": null,
           "last_accepted_apk_sha256": null,
-          "key_custody": "unverified_no_production_signer_configured",
-          "secret_names": [],
+          "key_custody": "existing organization signing secrets succeeded; independent owner backup pending",
+          "secret_names": [
+            "GRIDMATES_CROSSROADS_BETA_KEYSTORE_BASE64",
+            "GRIDMATES_CROSSROADS_BETA_KEYSTORE_PASSWORD"
+          ],
           "configured_default_version_code": 1,
-          "configured_version_name": "0.1.0"
+          "configured_version_name": "0.1.0",
+          "last_verified_version_code": 3002,
+          "last_verified_version_name": "0.1.0",
+          "last_verified_source": "f99409374beb652f3661e872813c8bd392e57427",
+          "last_verified_apk_sha256": "199aa0f8c96c93ac410ad2d31133546c266e561c42bf26d9cd118e108714f490",
+          "evidence": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012"
         },
         {
           "name": "persistent QA",
@@ -1232,7 +1246,7 @@
         "apk_sha256": null,
         "artifact_zip_sha256": "51f35d57015eb7a5c70e3bb7832273207e9ac6f02f3edff1061f8a351af7cdc5"
       },
-      "recovery_status": "owner_private_backup_and_secret_availability_unverified",
+      "recovery_status": "signing secrets operational; owner private backup and durable candidate archive unconfirmed",
       "physical_upgrade_verified": false,
       "migration": {
         "status": "ownership_and_read_write_verified_fresh_ci_pending",
@@ -1240,7 +1254,7 @@
         "repository_id": 1460737884
       },
       "public_beta": {
-        "status": "historical_signed_2002_not_current_frozen_candidate",
+        "status": "signed_current_frozen_candidate_not_accepted_or_published",
         "proposed_package_id": "com.playereden.gridmates.crossroads",
         "proposed_secret_names": [
           "GRIDMATES_CROSSROADS_BETA_KEYSTORE_BASE64",
@@ -1251,6 +1265,34 @@
         "evidence": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/45486186420",
         "key_custody": "owner backup verification pending",
         "candidate": {
+          "version_code": 3002,
+          "version_name": "0.1.0",
+          "source": "f99409374beb652f3661e872813c8bd392e57427",
+          "workflow_source": "0cb9bb0d7b87c99d0f93e040a1a43f6a964c00b3",
+          "run": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012",
+          "artifact": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012/artifacts/15296524967",
+          "artifact_zip_sha256": "93619483b1ce94d4c81e641e9fe869a7318406508a3840e451fe2c56e56bfa6e",
+          "artifact_expires": "2026-12-13T05:44:52Z",
+          "apk_sha256": "199aa0f8c96c93ac410ad2d31133546c266e561c42bf26d9cd118e108714f490",
+          "owner_accepted": false,
+          "install_over_tested": false,
+          "publication": "not authorized",
+          "evidence_scope": "GitHub run and artifact metadata rechecked; APK hash and certificate from product recovery receipt, no fresh binary verification"
+        },
+        "current_release_freeze": {
+          "source": "f99409374beb652f3661e872813c8bd392e57427",
+          "rehearsal": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46124332268",
+          "android_qa": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46124332236",
+          "private_signed_current_candidate": true,
+          "physical_acceptance": false,
+          "registration_pr": "https://github.com/EdenP-Development/GridMates-Crossroads/pull/122",
+          "release_pr": "https://github.com/EdenP-Development/GridMates-Crossroads/pull/121",
+          "marketing_pr": "https://github.com/EdenP-Development/GridMates-Crossroads/pull/123",
+          "signing_environment": "crossroads-beta-signing",
+          "environment_protections_verified": false,
+          "signing_execution": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012"
+        },
+        "historical_candidate_2002": {
           "version_code": 2002,
           "version_name": "0.1.0",
           "source": "86120c37c1f175349b4ead4529e944e111b4347e",
@@ -1260,25 +1302,13 @@
           "apk_sha256": null,
           "owner_accepted": false,
           "install_over_tested": false
-        },
-        "current_release_freeze": {
-          "source": "f99409374beb652f3661e872813c8bd392e57427",
-          "rehearsal": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46124332268",
-          "android_qa": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46124332236",
-          "private_signed_current_candidate": false,
-          "physical_acceptance": false,
-          "registration_pr": "https://github.com/EdenP-Development/GridMates-Crossroads/pull/122",
-          "release_pr": "https://github.com/EdenP-Development/GridMates-Crossroads/pull/121",
-          "marketing_pr": "https://github.com/EdenP-Development/GridMates-Crossroads/pull/123",
-          "signing_environment": "crossroads-beta-signing",
-          "environment_protections_verified": false
         }
       },
       "audit_current_freeze": {
         "source": "f99409374beb652f3661e872813c8bd392e57427",
         "native_qa_run": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46217151101",
         "harness_source": "4fdf27de8f8c104c962eb7a9bc5f636ada0b8e81",
-        "status": "native QA success; current permanent signing execution not located in inspected run list; physical acceptance pending"
+        "status": "native QA success; permanent signing execution success independently confirmed via run metadata; physical acceptance pending"
       }
     },
     {
