@@ -1,3 +1,6 @@
+## Owner direction — 2026-11-30
+Beta 4 is now the intended Sudoku Amazon Fire tablet pilot candidate, conditional on exact artifact and existing Scout release gates. Supersedes earlier Beta 3 preference; retain Beta 3 evidence as baseline, refresh only changed release-specific evidence. No upload, submission, publication or pricing change authorized. itch remains primary; Google Play later. Product roadmap includes a bounded Daily presentation refinement and defers durable Daily Journal/rewards to Beta 5. See SudokuTogether docs/BETA4_ROADMAP.md.
+
 # Sudoku Amazon reconnaissance — initial console/policy receipt (2026-11-28)
 Status: GO preparation, HOLD submission. Existing draft listing, free Fire tablet-first pilot; Beta 3 if ready, otherwise route actual blockers into Beta 4. No ongoing parity promise or new features solely for Amazon without need.
 
