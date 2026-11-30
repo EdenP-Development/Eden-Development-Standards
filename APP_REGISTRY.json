@@ -205,7 +205,14 @@
             "evidence": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45572831566/artifacts/15003871338",
             "record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/9ff464a50a636cca049659ab4182c88ee8c62fbf/docs/devlog/2026-11-25_WORD_SEARCH_HANDSET_LIBRARY_AND_COLLECTION.md"
           },
-          "launcher_icon_standard": "https://github.com/EdenP-Development/Eden-Development-Standards/blob/9821e84330057c7744ff0f84ae3e85d380445c57/branding/gridmates/app-icons/v1.0/README.md"
+          "launcher_icon_standard": "https://github.com/EdenP-Development/Eden-Development-Standards/blob/9821e84330057c7744ff0f84ae3e85d380445c57/branding/gridmates/app-icons/v1.0/README.md",
+          "durable_archive": {
+            "status": "private Drive upload and complete retrieval; SHA256 and CRC verified against provider; inner APK hash matched existing registry",
+            "date": "2026-11-30",
+            "artifact_zip_sha256": "974554bec03542b8139548780a818a0ed5f5cfef509df259ed311521b537b8cf",
+            "verification_zip_sha256": "142f94e00b7bcd4743f7d662220ac74c3525ccccb2113b286a66f35040ffbf87",
+            "private_locator": "retained outside public repository"
+          }
         },
         {
           "name": "production",
@@ -366,6 +373,17 @@
         "status": "all_three_jobs_success_including_emulator_upgrade_QA345_to_candidate",
         "physical_acceptance": "not verified",
         "artifact_bytes": "not independently retrieved"
+      },
+      "qa596_recovery": {
+        "status": "private Drive upload and complete retrieval; ZIP SHA256 and CRC verified against provider; APK hash calculated, not fresh signature verification",
+        "source": "c05fc5a3a23c1a7e32d661352fcc02b39cd8c7bc",
+        "run": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/46125591896",
+        "artifact": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/46125591896/artifacts/15255871253",
+        "artifact_zip_sha256": "ed4a4a2d625f35d7d672c86e743da56290f5856017fdec2af503d0ea5bf0c72d",
+        "apk_sha256": "297d00d395db1812da2df0e9542122cdc70920719f03cf85834a07b0ee3061a7",
+        "upgrade_evidence_zip_sha256": "3d8986e93136a88ad3e4c17259024a452e5f8f48c4147b59d0799714fef8af05",
+        "scope": "internal QA only; historical permanent signing proof run returned no artifacts; no public acceptance",
+        "private_locator": "retained outside public repository"
       }
     },
     {
