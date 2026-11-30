@@ -9,6 +9,7 @@ Key custody status (no secrets):
 Save migration evidence and limitations:
 Outstanding blockers, deferred scope and next action:
 Shared standards: https://github.com/EdenP-Development/Eden-Development-Standards
+Development environment troubleshooting: consult PORT-20B and the [dated client compatibility study](../toolkit/CHATGPT_CLIENT_COMPATIBILITY_2026-11-30.md) if previously working GitHub actions become unavailable or trigger Work handoffs. Distinguish installed Windows ChatGPT from desktop browser and Android; prefer an available authorized workflow, and retest rather than assume a permanent restriction.
 
 ## Lightweight milestone SITREP (as appropriate)
 Intent / desired outcome:
