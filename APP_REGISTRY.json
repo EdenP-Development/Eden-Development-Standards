@@ -74,7 +74,7 @@
         "devlog_url": "https://sir-spudacus.itch.io/gridmates-sudoku/devlog/1804670/gridmates-sudoku-beta-2-growing-our-little-puzzle-game",
         "owner_reinstall": "same-version signed reinstall with retained progress reported",
         "next": "Beta 3 development; outstanding housekeeping: public verification, durable APK/art archive and reviewed source promotion",
-        "archive_verification": "Historical handoff reports ZIP CRC and APK hash checks; not independently repeated in PORT-20C. Live itch bytes and durable archive unconfirmed."
+        "archive_verification": "Original GitHub ZIP and inner APK SHA256 independently matched recorded hashes; ZIP CRC passed; private Drive upload succeeded and metadata size matched 2026-11-30; Drive byte readback pending. Private locator retained outside public repository."
       },
       "status": "beta3_signed_owner_upgrade_accepted_public_bytes_unverified_beta4_development",
       "future_google_play": {
@@ -98,7 +98,7 @@
         "status": "signed_owner_upgrade_accepted_per_owner_public_distribution_unverified",
         "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46129668921",
         "artifact": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46129668921/artifacts/15257039340",
-        "durable_archive": "unconfirmed",
+        "durable_archive": "Original GitHub ZIP and inner APK SHA256 independently matched recorded hashes; ZIP CRC passed; private Drive upload succeeded and metadata size matched 2026-11-30; Drive byte readback pending. Private locator retained outside public repository.",
         "public_channel_note": "Beta 3 owner-reported public in prior coordination; exact live distribution not independently verified. Preserve historical Beta 2 publication record.",
         "artifact_expires": "2026-12-12T09:23:59Z",
         "artifact_zip_sha256": "1e3974955392b8c04e3a9649a539e3b693a2cde4a9b4f83d844e4f875567b0f4"
@@ -1246,7 +1246,7 @@
         "apk_sha256": null,
         "artifact_zip_sha256": "51f35d57015eb7a5c70e3bb7832273207e9ac6f02f3edff1061f8a351af7cdc5"
       },
-      "recovery_status": "signing secrets operational; owner private backup and durable candidate archive unconfirmed",
+      "recovery_status": "Signing secrets operational; candidate ZIP copied to unshared Drive with metadata verified; Drive byte readback and independent owner key backup pending.",
       "physical_upgrade_verified": false,
       "migration": {
         "status": "ownership_and_read_write_verified_fresh_ci_pending",
@@ -1277,7 +1277,8 @@
           "owner_accepted": false,
           "install_over_tested": false,
           "publication": "not authorized",
-          "evidence_scope": "GitHub run and artifact metadata rechecked; APK hash and certificate from product recovery receipt, no fresh binary verification"
+          "evidence_scope": "GitHub run and artifact metadata rechecked; APK hash and certificate from product recovery receipt, no fresh binary verification",
+          "durable_archive": "Original GitHub ZIP and inner APK SHA256 independently matched recorded hashes; ZIP CRC passed; private Drive upload succeeded and metadata size matched 2026-11-30; Drive byte readback pending. Private locator retained outside public repository."
         },
         "current_release_freeze": {
           "source": "f99409374beb652f3661e872813c8bd392e57427",
