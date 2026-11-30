@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M29H — Owner-approved production gallery trial (2026-11-30)
+
+Owner explicitly prefers testing directly on existing production site rather than separate queued preview. Publish fixture-tested opt-in sandboxed gallery, direct shop fallback and privacy disclosure together. Actual vendor rendering remains unverified (hosted network timed out); owner browser test on /designs needed. No automatic third-party load. Roll back gallery if unusable; keep storefront link. No additional preview deployment required.
+
 ## WEB-M29G — Owner browser preview (2026-11-30)
 
 Owner requested temporary preview link for real browser testing. Separate branch preview-redbubble-gallery, exact preview commit f6c3977aecce72e2e7cca96f93da49018482049f, contains staged gallery loader and unlisted noindex redbubble-preview.html in branch public directory only. Cloudflare preview deployment 67290c39-fd90-47f3-8cba-bea2325950fd queued at inspection; assigned URL https://67290c39.eden-practical.pages.dev/redbubble-preview . Not yet confirmed deployed. Production Designs remains link-only. Owner to test load, images, layout, product links and close, preferably desktop and phone. Record observations before production integration. Preview is public to anyone with link, not access-controlled. Remove temporary preview branch/deployment when no longer needed, subject to owner approval. No production widget or privacy changes.
