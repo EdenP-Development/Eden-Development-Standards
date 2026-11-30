@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M29G — Owner browser preview (2026-11-30)
+
+Owner requested temporary preview link for real browser testing. Separate branch preview-redbubble-gallery, exact preview commit f6c3977aecce72e2e7cca96f93da49018482049f, contains staged gallery loader and unlisted noindex redbubble-preview.html in branch public directory only. Cloudflare preview deployment 67290c39-fd90-47f3-8cba-bea2325950fd queued at inspection; assigned URL https://67290c39.eden-practical.pages.dev/redbubble-preview . Not yet confirmed deployed. Production Designs remains link-only. Owner to test load, images, layout, product links and close, preferably desktop and phone. Record observations before production integration. Preview is public to anyone with link, not access-controlled. Remove temporary preview branch/deployment when no longer needed, subject to owner approval. No production widget or privacy changes.
+
 ## WEB-M29F — Real Redbubble connection timed out (2026-11-30)
 
 Exact run 46531285487 at f44655a: fixture job 142245557933 passed all eight cases again; live-vendor job 142246029231 failed at 390 and 1440px with TimeoutError, requests to www.redbubble.com observed, no HTTP responses logged. This does not prove sandbox incompatibility or widget discontinuation. Added independent bounded script retrieval diagnostic 12305b917ab2a663224c2a56183411a81c39ff34 and workflow job b24bdb1a46142dbfdb1d5bfb4c988c2a2a010754; run 46532422669 queued. Diagnostic logs status/final hostname/type/size/hash/constructor presence; network errors reported as diagnostics rather than test pass evidence. Next inspect actual job logs, distinguish CDN/network failure from widget behavior. If hosted network remains blocked, retain production link-only and consider a narrowly scoped owner browser preview test; do not weaken sandbox or deploy unverified external script. No public files changed. Avoid custom scraper or duplicated catalog. Continue itch widget integration independently if Redbubble blocked.
