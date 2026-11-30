@@ -537,3 +537,6 @@ Isolated archive 6699ef9, fixture26ade7b, CI c2ab5db preserve exact historical r
 
 ## TAT-MAT-03C.1 — material envelope and CI queue control (2026-11-29)
 Atomic commit https://github.com/EdenP-Development/the-last-taters/commit/9fa8bc9e4b587b77d35a13b573b6973d401d04ca adds isolated v16-shaped material sidecar initialization and cross-binding fixtures, plus per-PR concurrency for eleven active workflows to coalesce superseded runs. Previous CI queued; new tests not verified. No production migration, genuine save fixture or runtime changes. Next verify latest CI then genuine browser save rehearsal, stronger world binding and live integration gates.
+
+## TAT-MAT-03C.2 — genuine save rehearsal (2026-11-30)
+All eleven workflows on 9fa8bc9 passed; foundation 46251121825 confirms material stress/knowledge/persistence/identity/envelope. Quarry rollback 46251121801 matches housing-only outcomes across three Day200 pairs. Commit c32b61fd58d27f7944d41831a5c46e1af08e6c97 captures actual v16 browser save bytes in maintenance QA and rehearses read-only material envelope with SHA256 preservation receipts. New CI pending; no production migration or release. Next verify logs and strengthen world bindings.
