@@ -122,3 +122,6 @@ main #help p{margin:.7rem 0}
 .devlog-list li a{display:flex;align-items:center;min-height:44px;font-weight:650;overflow-wrap:anywhere}
 .devlog-news>p{font-size:.875rem}
 /* DEVLOG-NEWS:END */
+
+/* Designs storefront: preserve readable CTA contrast against the brand background. */
+.epd .action{background:#69427e;color:#fff}

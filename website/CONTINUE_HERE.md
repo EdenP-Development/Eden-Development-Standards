@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M29I — Owner mobile trial; restore reliable storefront (2026-11-30)
+
+Owner screenshot confirms production gallery activated, showing wrapper message but no merchandise. No causal diagnosis established; browser/device conditions and sandbox compatibility remain possible factors. Restore link-only Designs page, remove active-gallery privacy paragraph and public loader, preserve draft and tests. Fix purple link color overriding CTA foreground with white on brand purple. Direct storefront remains available. No separate deployment needed. Next verify production deployment and owner view, then proceed to itch integration; revisit widget only with evidence of a viable approach.
+
 ## WEB-M29H — Owner-approved production gallery trial (2026-11-30)
 
 Owner explicitly prefers testing directly on existing production site rather than separate queued preview. Publish fixture-tested opt-in sandboxed gallery, direct shop fallback and privacy disclosure together. Actual vendor rendering remains unverified (hosted network timed out); owner browser test on /designs needed. No automatic third-party load. Roll back gallery if unusable; keep storefront link. No additional preview deployment required.
