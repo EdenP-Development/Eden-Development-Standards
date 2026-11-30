@@ -6,6 +6,7 @@ on:
       - 'website/drafts/redbubble-gallery.js'
       - 'website/drafts/designs-widget-preview.html'
       - 'website/qa/test_redbubble_preview.py'
+      - 'website/qa/redbubble_live.py'
       - '.github/workflows/redbubble-preview.yml'
 permissions:
   contents: read
@@ -23,3 +24,17 @@ jobs:
       - run: python -m pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python website/qa/test_redbubble_preview.py
+  live-vendor:
+    needs: fixtures
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python website/qa/redbubble_live.py
