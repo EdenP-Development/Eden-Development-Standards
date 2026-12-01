@@ -92,3 +92,35 @@ These establish comparable functionality but not an exhaustive market assessment
 - Test narrow/small phones, large fonts, accessible touch targets, screen reader labels and long shopping lists.
 
 No new product repository, code, build or publication established by this update.
+
+## Multi-inventory and reusable build plans — 2026-12-01
+Owner scenario: one tool should serve groceries/meal preparation and independent woodworking businesses equally well, without forcing food-centric language or an 'enterprise' interface on everyone.
+
+### Design decision: inventories are workspaces, not product editions
+- At setup offer suggested starting templates **Household**, **Business**, or **Blank/Custom**, with plain descriptions and a skip option. These are defaults for sample categories, terminology and optional features, not permanent modes or restrictions.
+- Users may create multiple separately named inventories (e.g. Home Pantry, Garage Spares, Woodshop Materials, Business Cage). They may switch templates or customize terminology later without data loss.
+- Shared generic foundation: an **Item**, one or more **Inventories**, optional **Locations**, and a reusable **Plan** (displayed as Recipe, Build, Kit, or Custom per workspace). No hardcoded food-only entity model.
+- Inventory quantities and plan requirements have units, conversion rules and optional variants; preserve original units, handle fractional measures and prevent invalid conversions. Inventory-level separation and scoped aggregation matter for business safety.
+- Simple home and business use can coexist without separate applications. A business-ready experience must avoid pantry-specific wording unless household/food template selected.
+
+### Plans: recipes, builds, kits and assemblies
+- A Plan is a named saved output (e.g. vegetable soup / wooden shelf / emergency kit / office supply bundle) with a list of required items and quantities, optional yield/servings, substitutions, notes/photos and optional instructions.
+- For each plan calculate status against the selected inventory: **Ready** (all required tracked and sufficient), **Almost** (some missing), **Needs supplies** (many missing), **Unknown** (missing inventory data or unit mismatch). Color is supplemental: always show labels and exact missing quantity, not only red/yellow/green.
+- Use count of complete plans possible = min(floor(available / required)) across required items with compatible units; where lots/locations or reservations matter, enforce actual available quantities, not just theoretical stock.
+- A missing catalog item or untracked stock is **unknown**, not zero; show what needs checking. Optional substitutions must be explicitly selected and counted, not guessed.
+- Plans can add only missing quantities to a shopping/purchase list, with explicit source and optional buy links. Never silently buy or consume inventory.
+- For household meals, planning/cooking does not necessarily deduct stock; ask user to confirm **Made/Cooked** and actual quantities used. For woodworking, **Built** may record material consumption, offcuts/waste and finished stock later. No complex production accounting in first release.
+- Reuse shopping-list mechanics for groceries or business procurement; labels should adapt by workspace, e.g. Shopping List / Supply List / Purchase List, without hiding discoverability.
+- Avoid a simplistic completion percentage based solely on item counts if quantities are dramatically unequal; prioritize exact shortages and number of feasible batches/servings. If using traffic-light tiers, define and test transparent semantics rather than arbitrary percentages.
+
+### Example workflows (illustrative only)
+**Home pantry**: save grilled cheese (bread 2 slices, cheese 2 slices); pantry shows available stock; Ready when all tracked sufficient, Unknown when bread not tracked, Needs supplies if cheese insufficient. Choose add missing cheese to weekly shopping list.
+**Woodshop**: save wall shelf (board feet of lumber, four brackets, eight screws). The workshop inventory shows whether one or several shelves can be built; create a purchase list for bracket shortfall, optional finished-product stock tracking later.
+**Business cage**: tool/part kit assembled from components; employee permissions, approval and concurrent updates are postponed until robust shared-business mode.
+
+### Initial development scope
+Ship the simple inventory + shopping list vertical slice first. Implement generic item, inventory, list and plan-compatible data boundaries from the beginning; add read-only plan availability calculation when core quantities are trustworthy. Editable plans and purchasing shortages can follow as an early milestone, not an obligatory complete meal planner/ERP in V0.1.
+First-use template is optional and reversible; initial views default to core functionality, with advanced controls progressively disclosed. Avoid proliferation of new apps or duplicating templates as separate codebases.
+
+### Repository transfer
+Owner created a new personal Inventory repository but has not yet provided/verified its exact name or completed transfer. Do not assume transfer complete. Current hub document remains canonical discovery record until repository ownership and handoff are verified.
