@@ -37,9 +37,11 @@ def main():
     failures = []
     for name in ("sitemap.xml", "robots.txt"):
         try:
-            with urllib.request.urlopen(BASE + "/" + name, timeout=20) as response:
+            request = urllib.request.Request(BASE + "/" + name, headers={"User-Agent":"EdenPractical-WebsiteQA/1.0"})
+            with urllib.request.urlopen(request, timeout=20) as response:
                 assert response.status == 200 and response.geturl() == BASE + "/" + name
                 assert response.read(2_000_001) == (sitemap.parent / name).read_bytes(), "published file differs"
+                print("PASS", BASE + "/" + name, "(exact bytes)")
         except Exception as e:
             failures.append(f"{name}: {e}")
     for url in urls:
