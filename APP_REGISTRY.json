@@ -1234,6 +1234,21 @@
           "zip_sha256": "96a338ab7215b115d96dfdf6a3558f30855cdf02f7f674c72d9e9ffaa778a49f"
         },
         "scope": "internal 10100 only; no fresh signature verification, physical acceptance, security clearance or independent signing-key recovery; evidence archive not full 38-stage acceptance receipt"
+      },
+      "port22c1_recovery": {
+        "date": "2026-11-30",
+        "source": "30cee6e81cf8713bf5b1ad15056e0df90b8248a6",
+        "version_code": 10119,
+        "version_name": "0.2.12-internal-10119",
+        "run": 46538001514,
+        "artifact": 15434672434,
+        "bytes": 16837224,
+        "zip_sha256": "b518ae84bfcdb0b53947d537440233d6b648318f7db55bfe9d47a04df6b19e17",
+        "apk_sha256": "a5a39023728f67beb75153dec41d11657b4da3e63ddeb37fb22b3c0c15b76fe9",
+        "certificate_sha256": "dad2159585f8bc804c47de056bf8a2c2f546ad25893cb64e0448eb0cf8676d06",
+        "status": "unshared Drive upload and complete retrieval size and SHA256 verified; ZIP CRC passed; inner APK hash matched packaged receipt; certificate from packaged CI identity receipt only",
+        "scope": "internal only; no fresh signature check, installed signer continuity, physical acceptance or public authorization",
+        "private_locator": "retained outside public repository"
       }
     },
     {
@@ -1471,6 +1486,13 @@
         "status": "historical Android preview workflow returned no artifacts; recovery pending",
         "run": 36834853558,
         "scope": "RC8 browser and newer Android recovery sources require investigation"
+      },
+      "port22c1_source_audit": {
+        "date": "2026-11-30",
+        "status": "RC8 HTML source accessible in GitHub; independent source archive pending; recent October Android workflow artifacts unavailable",
+        "source_blob": "9d45c9b6cc0aeb1080aba24383fd0648b97471d6",
+        "source_path": "operation_phosphor_v1.6_play_games_foundation_rc8.html",
+        "scope": "source only; not exact hosted bytes or recovered historical APK"
       }
     }
   ]
