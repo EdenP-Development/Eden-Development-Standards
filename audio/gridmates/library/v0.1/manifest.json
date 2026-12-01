@@ -230,11 +230,34 @@
         "provider": "Suno",
         "generation_date": null,
         "download_date": null,
-        "track_specific_entitlement": "pending_confirmation"
+        "track_specific_entitlement": "owner_confirmed_suno_pro_2026-12-01"
       },
-      "rights": "pending",
+      "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
       "selection": "owner_retained_for_audition"
+    },
+    {
+      "id": "tabletop-02",
+      "revision": "0.1",
+      "family": "tabletop-strategy",
+      "title": "Tabletop Adventure",
+      "role": "rotation_candidate",
+      "duration_seconds": 150,
+      "master": {
+        "format": "Opus stereo 48 kHz M4A",
+        "bytes": 2719060,
+        "sha256": "212792f59e06e006841af577b4b166557c93e22baa96d66400243d138d5bdd61"
+      },
+      "runtime": null,
+      "provenance": {
+        "provider": "Suno",
+        "generation_date": null,
+        "download_date": null,
+        "track_specific_entitlement": "owner_confirmed_suno_pro_2026-12-01"
+      },
+      "rights": "owner_attested_pending_publication_review",
+      "distribution_authorized": false,
+      "selection": "owner_submitted_for_audition"
     }
   ],
   "effects": [
