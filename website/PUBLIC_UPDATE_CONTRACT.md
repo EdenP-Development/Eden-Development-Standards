@@ -1,5 +1,9 @@
 # Public website maintenance contract
 
+## WEB-M37 — Context-driven public presentation (2026-11-30 ET)
+
+Owner emphasizes METT-TC as an internal analogy: adapt execution to objective, circumstances, audience, risk and resources. Consistent values do not require identical treatments, layouts, documentation or testing depth. Choose what fits, when it fits and why; preserve mandatory safeguards. The public Ten Principles of Eden retain the approved names and motto, with concise personal wording and a flexible introduction. Keep them optional within About rather than creating a new route or uniform content requirement. Do not turn principles into corporate branding or a rigid checklist.
+
 ## WEB-M36 — Independent creator voice (owner direction, 2026-11-30 ET)
 
 Eden Practical is the personal portfolio of an independent hobby developer, not a company or development team. Use natural first-person singular when speaking as the creator, neutral wording for product facts and clear, proportionate privacy/support language. Credit the owner's wife as a playtester and source of feedback without implying a formal team. Avoid corporate jargon, inflated expertise, self-deprecation, cheesy slogans, filler paragraphs and unnecessary rewrites. Preserve accurate availability, safety, privacy and feature distinctions. AI-assisted development is a workflow tool, not the portfolio identity; if relevant, describe its use for speed alongside owner-directed design, review and testing, without unsupported expertise claims or comparisons to other developers. No need for a homepage AI statement. Preserve generated devlog blocks verbatim; do not rewrite historical external titles. Apply this voice to future public copy, not a mandatory rewrite of internal engineering documentation.
