@@ -1,1 +1,11 @@
-<resources><string name="app_name">Eden Starter Demo</string><string name="title">Android starter demo</string><string name="increment">Add one</string><string name="count">Count: %1$d</string></resources>
+<resources>
+    <string name="app_name">Eden Starter Demo</string>
+    <string name="title">Android starter demo</string>
+    <string name="increment">Add one</string>
+    <string name="count">Count: %1$d</string>
+    <string name="loading">Loading progress…</string>
+    <string name="ready">Progress ready.</string>
+    <string name="saving">Saving…</string>
+    <string name="saved">Saved locally.</string>
+    <string name="blocked">Progress unavailable or not saved. Restart to retry; existing record was not reset.</string>
+</resources>

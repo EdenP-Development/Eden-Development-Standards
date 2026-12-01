@@ -60,4 +60,4 @@ jobs:
           emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none
           disable-animations: true
           script: |
-            cd starters/android/v0.1 && gradle --no-daemon :app:connectedDebugAndroidTest && python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug 2
+            cd starters/android/v0.1 && gradle --no-daemon :app:connectedDebugAndroidTest && python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug 3 && python scripts/cold_restart.py
