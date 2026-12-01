@@ -726,7 +726,7 @@
           "status": "toolkit_verified_data_and_rights_source_registers_drafted",
           "data_register": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/a56ff3947fd8d1e6eecf2778838da515535e9323/docs/DATA_HANDLING_REGISTER_2026-11-27.md",
           "asset_rights_register": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/1cc530a80b6196469b082591f9b02b520a4b2597/docs/ASSET_RIGHTS_REGISTER_2026-11-27.md",
-          "next": "Collect consolidated physical gameplay review and correct reproduced issues; restricted signing/rights/privacy/archive remain open",
+          "next": "Verify P01 HUD, measured turn tuning, Suno production and context-aware audio, finish current hub reconciliation and physical release gates",
           "staging": {
             "source": "d72442684bc73ead75ce5a9bf800e795509522c9",
             "workflow": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/45950890516",
@@ -1049,7 +1049,7 @@
             "signing_access_review": "b4d83f8aff0c1a386e0a58c85b4c66d7158926e5"
           },
           "consolidated_review": {
-            "status": "build_PASS_downloaded_hash_verified_physical_pending",
+            "status": "owner_positive_gameplay_feedback_21_screenshots_reviewed_formal_acceptance_pending",
             "pr": 189,
             "source": "c2447b5d0c98ab717acda9dba2cbcbfdd653c934",
             "runs": [
@@ -1075,7 +1075,31 @@
             "apk_sha256": "911cfdc6143b4d8443448f41e3d6bfe330d94f1c646fe6eda806dc3f0502750b",
             "physical_checklist": "3aa273c1d4f8b3666bde86e9328c75ae8190c9cd",
             "physical_passed": 0,
-            "physical_total": 20
+            "physical_total": 20,
+            "screenshot_count": 21
+          },
+          "refinement": {
+            "status": "roadmap_committed_first_HUD_fix_CI_pending",
+            "pr": 190,
+            "source": "0986a51cfe872c0e372ce70ee9c7d3eb3a367d00",
+            "roadmap": "docs/BETA1_PLAYTEST_REFINEMENT_2026-11-30.md",
+            "hub_reference": "e435e96b89809087469c5bc237d325b974afcb34",
+            "runs": [
+              {
+                "id": 46561456315,
+                "name": "SR-B1-P01 HUD refinement",
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 46561453503,
+                "name": ".github/workflows/sr-hub-14c-native-touch.yml",
+                "status": "completed",
+                "conclusion": "failure"
+              }
+            ],
+            "rotation": "requested_slightly_snappier_not_implemented",
+            "audio": "six_context_tracks_proposed_not_generated"
           }
         }
       },
