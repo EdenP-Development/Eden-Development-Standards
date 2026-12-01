@@ -8,7 +8,8 @@ import org.edenstarter.core.VoiceFactory
 
 /** Explicit resource allowlist, no URL/network input. Prepare on a dedicated owner thread. */
 class LocalAudioFactory(context: Context, approved: Map<String, Int>) : VoiceFactory {
-    private val app = context.applicationContext
+    // Keep the supplied resource namespace (including test/split/package contexts).
+    private val sourceResources = context.resources
     private val resources = approved.toMap()
     override fun create(asset: String, loop: Boolean): AudioVoice {
         val id = requireNotNull(resources[asset]) { "Unknown local audio asset" }
@@ -18,7 +19,7 @@ class LocalAudioFactory(context: Context, approved: Map<String, Int>) : VoiceFac
                 .setUsage(AudioAttributes.USAGE_GAME)
                 .setContentType(if (loop) AudioAttributes.CONTENT_TYPE_MUSIC else AudioAttributes.CONTENT_TYPE_SONIFICATION)
                 .build())
-            app.resources.openRawResourceFd(id).use { fd ->
+            sourceResources.openRawResourceFd(id).use { fd ->
                 requireNotNull(fd)
                 player.setDataSource(fd.fileDescriptor, fd.startOffset, fd.length)
             }
@@ -31,7 +32,7 @@ class LocalAudioFactory(context: Context, approved: Map<String, Int>) : VoiceFac
                 override fun release() { player.release() }
             }
         } catch (e: Exception) {
-            player.release()
+            try { player.release() } catch (cleanup: Exception) { e.addSuppressed(cleanup) }
             throw e
         }
     }
