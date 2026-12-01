@@ -44,3 +44,6 @@ Latest integrated Sudoku runtime 1088451 passed Android gate 45894433045 and uns
 
 ## Current entitlement status — 2026-11-27
 Owner explicitly confirmed all six final Cozy Puzzle library v0.1 tracks were generated during Suno Pro, purchased for these projects. See [canonical owner attestation](library/v0.1/README.md#owner-confirmed-generation-entitlement--2026-11-27). This supersedes earlier uncertainty about generation-time plan for these exact six tracks; reuse the record, not repeated confirmation requests. Supporting private evidence and final publication review remain distinct. No change to earlier free-tier exclusions or other soundtrack families.
+
+## Standalone game audio counterpart — 2026-11-30
+Sector Rebound is the designated first standalone context-aware soundtrack pilot. See [standalone game audio](../standalone-games/README.md). Reuse engineering lessons across pilots; do not require the shared puzzle library or Music Corner in standalone games. Proposed only; no change to GridMates acceptance or approved track scope.
