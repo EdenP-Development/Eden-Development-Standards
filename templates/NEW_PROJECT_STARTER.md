@@ -35,3 +35,5 @@ Initialize only approved repository/visibility and minimum viable platform tooli
 
 ## Exit
 A new project is ready to develop when its product brief, technology choice, minimum structure, build/test path, data boundaries and first milestone are understood. This template itself does not establish implementation, CI success, release readiness or rights clearance.
+
+Use the [creative resource catalog](../creative/README.md) for optional resource discovery. Record selected IDs/revisions and local mapping; consult canonical manifests, verify rights and bytes, and retain distinct product identity. No automatic library import.
