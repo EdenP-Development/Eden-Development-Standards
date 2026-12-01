@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createSaveTransfer} from '../src/save-transfer.mjs';
+const make=(extra={})=>createSaveTransfer({product:'demo',version:1,validate:v=>typeof v==='string',...extra});
+test('portable unicode round trip',()=>{const c=make();const e=c.encode('森 🐝');assert.equal(e.status,'ok');assert.deepEqual(c.decode(e.text),{status:'ok',value:'森 🐝'});});
+test('wrong product and unsupported version',()=>{const e=make().encode('ok').text;assert.equal(make({product:'other'}).decode(e).status,'wrong_product');assert.equal(make({version:2}).decode(e).status,'unsupported_version');});
+test('malformed and invalid data rejected',()=>{const c=make();for(const x of ['broken','null','[]','{}',42])assert.equal(c.decode(x).status,'invalid');assert.equal(c.encode(42).status,'invalid');});
+test('UTF-8 limit enforced on import and export',()=>{const c=make({maxBytes:80});const large='🐝'.repeat(30);assert.equal(c.encode(large).status,'too_large');assert.equal(c.decode(make().encode(large).text).status,'too_large');});
+test('validator errors and serialization failure handled',()=>{const c=make({validate:()=>{throw Error('bad');}});assert.equal(c.encode('x').status,'invalid');assert.equal(c.decode(make().encode('x').text).status,'invalid');const v={};v.self=v;assert.equal(make({validate:()=>true}).encode(v).status,'invalid');});
+test('no implicit write or migration',()=>{const c=make();const original={format:'eden-save',product:'demo',version:1,value:'old'};const text=JSON.stringify(original);assert.equal(c.decode(text).value,'old');assert.equal(text,JSON.stringify(original));});
