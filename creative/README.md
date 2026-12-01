@@ -1,0 +1,24 @@
+# Eden Creative Resource Library
+PORT-25B / v0.1 / 2026-11-30
+
+Start with [catalog.v0.1.json](catalog.v0.1.json), a discovery index over existing canonical resource guides. It is not a binary asset package, new license, rights clearance, or distribution authorization.
+
+## Select, don't inherit
+- Creator scope: Spudacus attribution where appropriate.
+- Family scope: GridMates or EPS identity and deliberately shared resources; consult current family rules and adoption gates.
+- Optional scope: compatible design, audio and integration recipes.
+- Product-specific resources remain in their product's own manifest and master storage. Do not automatically import them into other games.
+
+## New project workflow
+1. Complete the creative direction in [new-project starter](../templates/NEW_PROJECT_STARTER.md).
+2. Select only relevant catalog IDs and exact revisions. Consult the canonical guide and applicable member manifest.
+3. Verify actual rights, provenance, source bytes and intended use. Owner-confirmed Suno Pro provenance is recorded for six exact Cozy Puzzle tracks; independent rights evidence and release approval remain separate.
+4. Obtain the original or appropriate runtime variant from authorized storage; compare its expected SHA-256. Never copy an entire library just to use one asset.
+5. Map selected assets to local stable IDs, package locally and verify actual bytes, appearance/playback, accessibility and performance. Preserve project-specific identity.
+6. Record adoption and recovery evidence in the existing project asset register/handoff. A new derivative gets its own version and fingerprint.
+
+## Evidence boundaries
+Three branding runtime entries have historical byte-transfer evidence, not fresh independent master recovery. Cozy Puzzle runtime archive reconstruction and six track hashes were verified in Sudoku run 46559659888; independent backup retrieval and original Opus master recovery remain open. Desktop effects export evidence is historical, Android byte equivalence pending. Tabletop Strategy is planned with no tracks. No product-specific catalog entries have been inventoried yet. Keep private masters, prompts, account receipts and locators out of public Git; existing grants and pinned paths unchanged.
+
+## Maintenance
+Add entries when a concrete reusable resource exists. Use canonical manifests for per-file metadata and do not duplicate them. Update evidence with exact source and executed checks. Validate unique IDs, existing guide paths, member references, revision and fingerprint shape before claiming catalog consistency. Do not confuse metadata checks with binary checks or owner visual approval. Preserve historical revisions and avoid forced updates across consumers.
