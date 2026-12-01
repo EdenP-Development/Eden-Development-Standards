@@ -13,3 +13,7 @@ Maintain shared privacy policy templates, app-specific disclosures based on veri
 
 ## The Last Taters transfer — 2026-11-27
 Owner completed transfer to https://github.com/EdenP-Development/the-last-taters. Same repository ID 1403738770, private visibility, seven pre-transfer branch heads and read/write permissions verified; historical runs visible and runtime unchanged. Actions settings, tags, secret scopes and independent restore pending. Browser-first itch.io, eventual PC and Play channels; no new signing identity or public release.
+
+## Operation Phosphor transfer — 2026-12-01
+
+Owner transferred to https://github.com/EdenP-Development/Operation-Phosphor. Repository ID 1399282898, private visibility, admin/read/write access, main and active feature/mobile-menu-ux branch heads and prior documentation preserved; historical Actions and unexpired Preview artifact metadata verified. Product handoff 6e16ce9cdadc1865fe3eb065a746be7c54da310b records evidence. New organization-context builds, secret/runners/policy and independent archive retrieval remain pending. No package/signing/runtime/publication change. Browser-first, Android and future downloadable PC; progressive Godot preparation.

@@ -12,7 +12,7 @@ Supersedes historical proposed sequencing below; not fixed release order or new 
 | Grid Hunt | Consolidated QA609-following physical review and public scope; retain independent earned progression |
 | Sector Rebound | Resolve touch and two-device gameplay evidence; permanent signed beta only when ready |
 | The Last Taters | Incremental performance/visual improvements, persistent saves and public browser policy; future native engine separate |
-| Operation Phosphor | Maintain RC8; physical Preview review when resumed, separate production signing |
+| Operation Phosphor | Active browser/Android development; preserve APK, finish runtime/save-update QA, progressive Godot preparation; separate production signing |
 | Eden Comms | Internal security/reliability milestones, physical and independent review; NO-SHIP |
 
 P0 remains accepted artifact archival and independent signing-key recovery privately; existing expiry receipts in DISASTER_RECOVERY.md and APP_REGISTRY.json. P1 is actual product readiness, including approved policy and verified storefront declarations when applicable. P2 reuse only for concrete consumers; consult DEVELOPMENT_TOOLKIT.md. No blanket shared feature dependencies, cross-app sync, universal engine, additional support infrastructure or recurring audit cycles. Existing public website maintenance only, live route check remains pending. Unclassified inventory entries remain unclassified; do not silently promote or retire. Release order depends on real evidence and owner decision. No publication authorization.
@@ -80,7 +80,7 @@ Supersedes PORT-20D's historical archive-pending wording, not product release ga
 | Sector Rebound | Resolve actual touch and two-device gameplay gaps, then signed beta candidate subject to existing gates. |
 | The Last Taters | Continue incremental art/performance/persistence work in product chat; preserve future browser freeze; engine migration separate. |
 | Eden Comms | Continue exact security acceptance milestones and physical/independent review; NO-SHIP remains. |
-| Word Search and Operation Phosphor | Respect owner-directed resumption; preserve existing work, do not force modernization for hub coverage. |
+| Word Search and Operation Phosphor | Respect owner-directed resumption; OP resumed and transferred to EdenP. Preserve existing work, no forced modernization. |
 | Website | Existing website workstream owns material storefront updates and live verification; no duplicate redesign. |
 
 Central management returns to event-driven maintenance. Next useful central deliverable only when needed: exact release evidence reconciliation, approved publishing copy/policy, or a concrete shared capability requested by a product. Local recovery may proceed in parallel; mandatory custody and release gates remain binding. No fixed publication order or new recurring infrastructure. No product code, storage, credentials or storefront changes in this checkpoint.

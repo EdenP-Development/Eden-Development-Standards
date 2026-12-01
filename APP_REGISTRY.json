@@ -1502,8 +1502,8 @@
     },
     {
       "name": "Operation Phosphor",
-      "repository": "PlayerEden/Operation-Phosphor",
-      "status": "browser_RC8_documented_offline_android_preview_verified_physical_pending",
+      "repository": "EdenP-Development/Operation-Phosphor",
+      "status": "browser_first_android_preview_active_development_progressive_godot_physical_pending",
       "channels": [
         {
           "name": "itch.io browser",
@@ -1519,9 +1519,9 @@
           "last_verified_version_code": 11,
           "last_verified_source": "143a6e2fd6d6ef27674a116884dcd288bb6d8176",
           "last_verified_apk_sha256": "6bda70b635bed8c9a13319a3977b8c5659e3306212429e978cfda87628eef43b",
-          "evidence": "https://github.com/PlayerEden/Operation-Phosphor/actions/runs/36834853558",
+          "evidence": "https://github.com/EdenP-Development/Operation-Phosphor/actions/runs/36834853558",
           "physical_acceptance": "pending",
-          "upgrade_evidence": "https://github.com/PlayerEden/Operation-Phosphor/actions/runs/36958423611",
+          "upgrade_evidence": "https://github.com/EdenP-Development/Operation-Phosphor/actions/runs/36958423611",
           "upgrade_scope": "emulator synthetic version 1 to 2; not version 11 physical acceptance"
         },
         {
@@ -1543,6 +1543,25 @@
         "source_blob": "9d45c9b6cc0aeb1080aba24383fd0648b97471d6",
         "source_path": "operation_phosphor_v1.6_play_games_foundation_rc8.html",
         "scope": "source only; not exact hosted bytes or recovered historical APK"
+      },
+      "organization_transfer": {
+        "date": "2026-12-01",
+        "repository_id": 1399282898,
+        "visibility": "private",
+        "previous_repository": "PlayerEden/Operation-Phosphor",
+        "active_branch": "feature/mobile-menu-ux",
+        "handoff_commit": "6e16ce9cdadc1865fe3eb065a746be7c54da310b",
+        "scope": "ownership, connector access, branches, historical Actions and artifact metadata verified; new CI and durable archive pending"
+      },
+      "current_development_preview": {
+        "source": "d295004d6dbfc744ec7c6e5c254bfa03a01cd6ed",
+        "run": 46559036402,
+        "artifact": 15445785268,
+        "expires_at": "2026-12-15T02:12:51Z",
+        "archive_size_bytes": 3171419,
+        "provider_archive_sha256": "3a671dd5617975cd1fa24180ababeecec5309000e70c5d062a52289a4df94e62",
+        "apk_sha256": "b8a04e524a85d26ad0a71bc75a260f1ef0949e9544fa8e75648588eabc0268e1",
+        "scope": "product handoff APK hash; artifact metadata rechecked, independent durable archive pending; current runtime branding and upgrade tests incomplete"
       }
     }
   ]
