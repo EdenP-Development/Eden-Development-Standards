@@ -135,3 +135,30 @@ main #help p{margin:.7rem 0}
 /* WEB-M31B: themed player surfaces and readable notices. */
 .itch-play{padding:clamp(.85rem,2vw,1.5rem);border:1px solid var(--player-border);border-radius:14px;background:var(--player-surface);scroll-margin-top:1rem}
 .itch-play h2{margin-top:0;margin-bottom:.5rem}.itch-play p{margin:.55rem 0}.itch-play .player-release{font-weight:700;font-size:.875rem}.itch-play .actions{gap:.65rem;margin-top:1rem}.itch-play .notice{font-size:.9rem;color:var(--player-muted)}.itch-play #game-status:empty{display:none}.game-frame iframe{border:1px solid var(--player-border);border-radius:8px}.game-frame iframe:fullscreen{border:0;border-radius:0}.taters{--player-border:#d8c4a8;--player-surface:#fffaf0;--player-muted:#545d56}.phosphor{--player-border:#465b6a;--player-surface:#172633;--player-muted:#bdcbd5}.phosphor .notice{color:#bdcbd5}.phosphor .itch-play .action:focus-visible{outline-color:#9de2da}
+
+/* WEB-M34A — Game-specific themes; shared layout and local assets only. */
+.game-page.sudoku-theme{--game-bg:#f5f1e2;--game-surface:#fffdf6;--game-hero:#e6e9d5;--game-accent:#254f39;--game-on-accent:#fff;--game-ink:#263a2a;--game-muted:#4b5b4c;--game-link:#31563a;--game-border:#c5cdb7}
+.game-page.ws{--game-bg:#f5eee2;--game-surface:#fffaf1;--game-hero:#e8d7bd;--game-accent:#765333;--game-on-accent:#fff;--game-ink:#3d3026;--game-muted:#655548;--game-link:#67482e;--game-border:#d4bea2}
+.game-page.gh{--game-bg:#eef3ed;--game-surface:#f9fcf7;--game-hero:#dceae3;--game-accent:#365e67;--game-on-accent:#fff;--game-ink:#243d3e;--game-muted:#405b5e;--game-link:#285960;--game-border:#b9d0c8}
+.game-page.cr{--game-bg:#f5eddd;--game-surface:#fffaf0;--game-hero:#ead8b9;--game-accent:#795632;--game-on-accent:#fff;--game-ink:#3b3022;--game-muted:#625344;--game-link:#634927;--game-border:#cfb58b}
+.game-page.sr{--game-bg:#101d28;--game-surface:#1d303e;--game-hero:#243b49;--game-accent:#e8ad52;--game-on-accent:#15202a;--game-ink:#ecf1f4;--game-muted:#c0cdd5;--game-link:#b4e3ef;--game-border:#47606e}
+.game-page.taters{--game-bg:#f5efdf;--game-surface:#fffaf0;--game-hero:#e2e9d1;--game-accent:#785633;--game-on-accent:#fff;--game-ink:#303925;--game-muted:#526047;--game-link:#31583b;--game-border:#c6c5a5}
+.game-page.phosphor{--game-bg:#0b1210;--game-surface:#121f19;--game-hero:#17291e;--game-accent:#a4e87d;--game-on-accent:#102013;--game-ink:#e1f4df;--game-muted:#b6cdb8;--game-link:#b0eaa0;--game-border:#385b42}
+.game-page{background:var(--game-bg);color:var(--game-ink)}
+.game-page header,.game-page footer{border-color:var(--game-border)}
+.game-page a{color:var(--game-link)}
+.game-page .action{background:var(--game-accent);color:var(--game-on-accent)}
+.game-page :is(.intro,.notice,figcaption,footer,.card p){color:var(--game-muted)}
+.game-page :is(.hero,.ws-hero,.gh-hero){max-width:none;background:var(--game-hero);border:1px solid var(--game-border);border-radius:18px;padding:clamp(1rem,3vw,2rem);margin-bottom:clamp(1.5rem,3vw,2rem)}
+.game-page .hero>p:not(.notice){max-width:70ch}
+.game-page :is(.card,.itch-play,.devlog-list li,.ws-gallery figure,.gh-gallery figure,.cr-gallery figure,.sr-gallery figure){background:var(--game-surface);border-color:var(--game-border)}
+.game-page .ws-gallery figure{border:1px solid var(--game-border);border-radius:12px;padding:.75rem}
+.game-page .help-note{background:var(--game-surface);border-color:var(--game-accent)}
+.game-page .itch-play{--player-surface:var(--game-surface);--player-muted:var(--game-muted);--player-border:var(--game-border)}
+.game-page .skip:focus{background:var(--game-surface);color:var(--game-ink)}
+.game-page :is(a,button):focus-visible{outline:3px solid var(--game-link);outline-offset:4px}
+.game-page h2{font-size:clamp(1.2rem,2.3vw,1.55rem)}
+.game-page.phosphor h1{font-family:ui-monospace,Consolas,monospace;letter-spacing:.025em}
+.game-page.phosphor .hero{border-top:3px solid var(--game-accent)}
+.game-page.sr .hero{border-top:3px solid var(--game-accent)}
+@media(max-width:600px){.game-page .hero,.game-page .ws-hero,.game-page .gh-hero{border-radius:12px}.game-page .actions{gap:.5rem}.game-page nav{max-width:100%}}

@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M34A — Seven game-page themes (2026-11-30)
+
+Owner requested each website page reflect actual game theme. First CSS-only visual pass based on existing page artwork descriptions, established game identity and owner screenshots of Taters/Phosphor/Sudoku: sudoku: Woodland puzzle table; word-search: Illustrated book library; grid-hunt: Coastal expedition map; crossroads: Wood-framed tabletop adventure; sector-rebound: Tactical arcade hangar; the-last-taters: Garden colony and amber soil; operation-phosphor: Dark green phosphor terminal. Add scoped game-page class and shared theme tokens; retain original content, artwork labels, game embeds, availability, links, and devlog markers. Phosphor shifts from blue/teal to readable green terminal palette; Sector retains blue/amber distinction. No new artwork or game-code changes. Exact asset color sampling and fresh visual screenshots for all pages not performed; colors are proposed first-pass interpretation, not verified in-game palette values. Next inspect CI, deployment, owner screenshots and narrower viewport contrast/layout; Codex review deferred due to owner quota. No preview branch required.
+
 ## WEB-M31B — Owner mobile embed visual acceptance and player polish (2026-11-30)
 
 Owner supplied four production screenshots showing Taters Alpha 0.12 and Phosphor v1.5 expanded with rendered main menus and collapsed views. Both embed visuals accepted at observed viewport; fullscreen control visible, actual fullscreen, touch gameplay, save persistence and other viewports unverified. Screenshot reveals low contrast Phosphor notices. Refine both player sections with themed surfaces, readable notice text, shorter heading/instructions and frame borders; retain explicit load, direct fallback, original aspect ratios, save warning and existing embed IDs. No changes to game files or devlog markers. Owner reported Codex review quota exhausted; normal CI remains required and no Codex review claimed. Next verify production and automated tests, then assess broader website mobile layout and visual consistency.
