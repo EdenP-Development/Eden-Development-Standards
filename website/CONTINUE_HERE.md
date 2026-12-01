@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M37 — Public principles and context-driven presentation (2026-11-30 ET)
+
+Owner approved continuing with public-facing Ten Principles of Eden and emphasized METT-TC/context-dependent treatment. Homepage commit 128ab98a43359f0ee1eba5bf3749f2a5b2912ad8 adds native expandable How I work content inside existing About section, retaining all ten approved names and operating motto. Chose inline optional disclosure instead of separate page to avoid another route, sitemap and navigation maintenance. No scripts, assets, game changes or external requests added. Maintenance contract records proportional application, not uniform formatting or mandatory extra process. Source-level count verified before commit; exact production and automated browser/integrity verification still open for WEB-M36/M37 and prior push CI gap. Next inspect deployment and test results; owner visual review before closeout.
+
 ## WEB-M36 — Independent creator editorial pass (2026-11-30 ET)
 
 Reviewed visible copy on all 15 public pages. Owner wants a concise, natural, confident independent hobby developer voice; wife credited for playtesting and feedback, no corporate/team impression, no filler or AI-centric branding. Homepage c674fff89fa94154f92ceb173b65a77118e17822, support 1d6b5bc0773907d6c7213e4f744c5f9150e2d30c, privacy c2cf6c7a92520a58cddc4bfbf4a344df5e9ca658 and designs eec50901eee775037da6ec5c0433697cae09c357 updated. Other eleven pages retained because existing product-focused copy is already appropriate. No changes to links, feature claims, generated devlogs, game code, styles or hosting configuration. PUBLIC_UPDATE_CONTRACT.md records future voice guidance. No AI statement added to homepage; optional process wording only when relevant. Next verify exact revision CI/production and owner visual review; WEB-M35D push CI remains unverified. No final acceptance claimed.
