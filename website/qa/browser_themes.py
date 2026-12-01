@@ -9,8 +9,6 @@ ROOT = Path(__file__).resolve().parents[1] / "public"
 PAGES = ("sudoku","word-search","grid-hunt","crossroads","sector-rebound","the-last-taters","operation-phosphor","spudacus","gridmates","index")
 EMBEDS = {
     "sudoku": ("itch-load","itch-widget","https://itch.io/embed/5384398"),
-    "the-last-taters": ("game-load","game-frame","https://itch.io/embed-upload/20890575?color=d8d2b8"),
-    "operation-phosphor": ("game-load","game-frame","https://itch.io/embed-upload/19296585?color=0a0a0a"),
 }
 CONTRAST = """() => {
  const lum = c => {
@@ -66,6 +64,9 @@ def main():
                         assert page.evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1")
                         contrast=page.evaluate(CONTRAST)
                         assert not contrast, f"Text contrast: {contrast}"
+                        if name in ('the-last-taters','operation-phosphor'):
+                            assert page.locator('main .hero a.action[href="https://sir-spudacus.itch.io/'+name+'"]').count()==1
+                            assert not page.locator('#game-load, #game-frame, script[src="itch-play.js"]').count()
                         if name in EMBEDS:
                             button_id,host_id,url=EMBEDS[name]
                             button=page.locator("#"+button_id)
@@ -78,12 +79,6 @@ def main():
                             page.frame_locator("#"+host_id+" iframe").locator("#fixture").wait_for()
                             assert requests==[url],requests
                             assert page.evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1")
-                            if name!="sudoku":
-                                assert frame.get_attribute("allowfullscreen") is not None
-                                page.once("dialog",lambda d:d.dismiss())
-                                button.click()
-                                assert frame.count()==1
-                                page.once("dialog",lambda d:d.accept())
                             button.click()
                             assert frame.count()==0
                             assert button.get_attribute("aria-expanded")=="false"

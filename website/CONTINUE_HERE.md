@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M35C — Owner-directed evergreen browser game links (2026-11-30)
+
+Owner chose to remove playable embeds to eliminate release-specific upload ID maintenance. Both browser game pages retain their individual themes, descriptions, direct Play on itch.io primary CTA and generated devlog blocks. Remove public itch-play.js and embedded release labels, revise website privacy and targeted browser tests to verify direct links/no player controls; Sudoku optional project widget remains unchanged. Update PUBLIC_UPDATE_CONTRACT.md so routine releases at existing listings need no website edits. Historical playable implementation retained in Git history. Previous mobile menu acceptance is historical, not a current feature. Existing embedded-site saves may not transfer to itch.io; do not claim migration or delete visitor browser data. No game, itch.io, or hosting configuration changes. Next verify exact revision CI and deployment. Owner does not want additional embed infrastructure.
+
 ## WEB-M35B — Release maintenance and final route check (2026-11-30)
 
 Added concise ongoing maintenance rules to PUBLIC_UPDATE_CONTRACT.md, including coordinated playable upload ID, release label and fixture updates, automatic devlogs, theme conventions and owner-directed proportionate staging. Existing live route audit was dispatch-only and connector has no dispatch action. Add a narrowly scoped push trigger for changes to the live audit workflow itself, retain manual dispatch, and run existing read-only checks against already deployed production. No public page, game, hosting configuration or storefront changes. Final owner visual review remains open. Check run logs; no live result claimed yet.

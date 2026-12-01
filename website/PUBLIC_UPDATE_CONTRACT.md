@@ -8,12 +8,12 @@ Use the existing hub, Cloudflare Pages and itch.io. Do not create a new website 
 |---|---|
 | New itch.io devlog | Existing six-hour synchronization handles the supported feeds; inspect failures only when needed. |
 | Sudoku update | Verify the same project storefront remains valid; review platform requirements and copy only if changed. |
-| New Taters or Phosphor playable release | Obtain the official Embed game code for the actual public upload; verify upload ID, dimensions and color. Update website/public/itch-play.js, matching release label in the game HTML and expected fixture URL in website/qa/browser_themes.py together. |
+| New Taters or Phosphor playable release | Existing direct itch.io game link remains valid; update the website only if public availability, URL or material advertised features change. |
 | New merchandise | Existing Redbubble shop link needs no catalog edits. |
 | New game | Use existing game-page theme tokens and directory card conventions; choose colors and approved artwork appropriate to the actual game. Preserve accessibility and accurate availability. |
 | Product privacy/support change | Coordinate exact release evidence and approval under PRODUCT_PRIVACY_READINESS.md. |
 
-Keep external content optional and direct links available. Never assume embedded and direct itch.io saves are interchangeable. Preserve DEVLOG-NEWS generated blocks and cache ownership. Use existing integrity and browser checks (140 browser cases at the accepted baseline); inspect exact revision and Cloudflare deployment. Minor reversible visual updates may go straight to main per owner preference; isolate substantial or risky changes as appropriate. No mandatory Codex review until quota returns; document missing review. A live route check does not establish search-engine indexing, accessibility certification or gameplay/save compatibility.
+Keep external content optional and direct links available. Browser games are played directly on itch.io; do not reintroduce release-specific playable embeds without owner approval. Preserve DEVLOG-NEWS generated blocks and cache ownership. Use existing integrity and browser checks (140 browser cases at the accepted baseline); inspect exact revision and Cloudflare deployment. Minor reversible visual updates may go straight to main per owner preference; isolate substantial or risky changes as appropriate. No mandatory Codex review until quota returns; document missing review. A live route check does not establish search-engine indexing, accessibility certification or gameplay/save compatibility.
 
 ## PORT-WEB-26 — Search discovery checkpoint
 
@@ -25,7 +25,7 @@ Owner explicitly chose itch.io public comments for ordinary game feedback and de
 For all Eden Practical project chats. Product development remains independent; the website is an evergreen public directory, not a live CI dashboard.
 
 ## When to update
-Public release, changed availability, new platform, approved public artwork, material changes to advertised features or support/privacy terms. Internal QA, refactors, draft branches and experimental features do not require website edits.
+Changed public availability, public URL, new platform, approved public artwork, material changes to advertised features or support/privacy terms. Routine updates on an existing itch.io listing need no manual website edit. Internal QA, refactors, draft branches and experimental features do not require website edits.
 
 ## Release handoff
 Record product name, public channel and exact URL, public release stage, supported platform, release receipt, date verified, approved artwork source and any changed privacy/support information in the product handoff. Send a concise update to the central portfolio registry. Verify actual storefront availability; do not infer it from a GitHub tag or signed QA artifact. Keep private source and unpublished details out of public records.
