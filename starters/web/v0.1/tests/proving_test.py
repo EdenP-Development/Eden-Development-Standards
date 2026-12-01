@@ -35,7 +35,12 @@ class Proving(unittest.TestCase):
         p.locator('#transfer').fill(text.replace('"score":0','"score":5'));p.locator('#preview').click()
         expect(p.locator('#score')).to_have_text('0');p.locator('#restore').click();expect(p.locator('#score')).to_have_text('5')
         self.assertEqual(p.evaluate("JSON.parse(localStorage.getItem('eden.proving.prior')).value.score"),0)
+        self.assertEqual(p.evaluate("JSON.parse(localStorage.getItem('eden.proving.progress')).value.score"),5)
         p.reload();expect(p.locator('#score')).to_have_text('5')
+        # Idle simulation must never award a target merely because a restored position overlaps it.
+        p.wait_for_timeout(300);expect(p.locator('#score')).to_have_text('5')
+        p.locator('#field').focus();p.keyboard.down('ArrowRight')
+        expect(p.locator('#score')).to_have_text('6');p.keyboard.up('ArrowRight')
     def test_preferences_and_real_media_play(self):
         p=self.page;p.locator('#motion').check();p.locator('#mute').check();p.reload()
         expect(p.locator('#motion')).to_be_checked();expect(p.locator('#mute')).to_be_checked()
