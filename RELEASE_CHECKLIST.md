@@ -39,3 +39,15 @@ For first releases, explicitly record no previous distributed baseline; test cle
 
 ### Existing tooling and bounded adoption
 EDT-02 v0.2 (toolkit/edt-02/v0.2/README.md) verifies two independently recorded APK hashes, expected package, single signer and increasing ordinary versionCode using trusted aapt/apksigner. Scope: ordinary monolithic APKs; split/major-version detection incomplete. No device or save access in preflight. Synthetic emulator fixture is hardcoded com.example.edtfixture; never pass product APKs to it or run it on a personal device. Fifteen mocked tests previously recorded; real SDK/emulator workflow .github/workflows/edt-02-preflight.yml remains unverified. Current connector commit-run lookup returned no PR-triggered runs; does not establish failure or success. No workflow dispatch available through inspected connector actions. Next obtain actual run ID from Actions (manual dispatch if owner chooses) and verify both jobs before toolkit acceptance. Product-specific CI remains authoritative for real save schemas; use Word Search signed 125→126 evidence as documentary reference, not as an EDT-02 execution. Sudoku Beta 3 proposed first practical release receipt pilot when exact signed candidate and accepted baseline bytes exist; no signing or release authorized here.
+
+## PORT-22D — Durable archive gate (2026-11-30)
+
+Apply the detailed procedure in [Disaster recovery](DISASTER_RECOVERY.md#port-22d--durable-artifact-preservation-standard-2026-11-30) and the [artifact recovery receipt](templates/ARTIFACT_RECOVERY_RECEIPT.md) at candidate freeze and before distribution.
+
+- [ ] Exact original candidate, prior compatible distributed baseline (or first-release rationale), selected QA evidence and source/build references identified.
+- [ ] Actual artifact expiration and provider digest recorded when available; original archive SHA-256, size and integrity checked; internal APK/browser package hash compared to independent recorded evidence where available.
+- [ ] Independent authorized storage confirmed, with sharing reviewed; full retrieval SHA-256 and archive integrity independently checked.
+- [ ] Public-safe receipt and registry/handoff readback completed; private locator held separately.
+- [ ] Signing-key recovery, actual APK signature verification, physical upgrade, rights/security and owner publication approval separately satisfied as applicable; no inference from archive pass.
+
+Missing durable recovery of required release bytes blocks distribution under the existing policy. Internal QA may continue with documented gaps; no automatic publication, credential changes or cleanup.
