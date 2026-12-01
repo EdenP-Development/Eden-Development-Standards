@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {fitViewport,pointerToLogical,applyViewport} from '../src/viewport.mjs';
+const fit=(width,height,extra={})=>fitViewport({width,height,logicalWidth:800,logicalHeight:600,...extra});
+test('wide and tall fit preserves aspect ratio',()=>{const a=fit(1600,600);assert.equal(a.scale,1);assert.equal(a.x,400);assert.equal(a.y,0);const b=fit(400,800);assert.equal(b.scale,.5);assert.equal(b.y,250);});
+test('pointer maps through CSS rectangle and offsets',()=>{const a=fit(1600,600);const r={left:100,top:50,width:800,height:300};assert.deepEqual(pointerToLogical(a,r,500,200),{x:400,y:300});});
+test('letterbox and out of bounds rejected',()=>{const a=fit(1600,600);const r={left:0,top:0,width:1600,height:600};for(const [x,y] of [[399,200],[1200,200],[800,600],[-1,0],[NaN,3]])assert.equal(pointerToLogical(a,r,x,y),null);});
+test('device pixel ratio capped',()=>{const a=fit(800,600,{dpr:3});assert.equal(a.pixelWidth,1600);assert.equal(a.pixelHeight,1200);});
+test('pixel budget enforced',()=>{const a=fit(4000,3000,{dpr:3,maxPixels:1000000});assert.ok(a.pixelWidth*a.pixelHeight<=1000000);});
+test('invalid dimensions fail and zero rect ignored',()=>{for(const w of [0,-1,Infinity,NaN])assert.throws(()=>fit(w,600));assert.equal(pointerToLogical(fit(800,600),{width:0,height:10,left:0,top:0},0,0),null);});
+test('canvas uses backing pixel transform',()=>{const a=fit(1600,600,{dpr:2});const canvas={width:0,height:0};let transform;applyViewport(canvas,{setTransform:(...v)=>transform=v},a);assert.deepEqual([canvas.width,canvas.height],[3200,1200]);assert.deepEqual(transform,[2,0,0,2,800,0]);});
