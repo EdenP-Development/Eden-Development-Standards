@@ -23,7 +23,7 @@
         "Grid Hunt",
         "Crossroads"
       ],
-      "status": "proposed_no_tracks"
+      "status": "audition_candidate_intake"
     }
   ],
   "tracks": [
@@ -212,6 +212,29 @@
       },
       "rights": "pending",
       "distribution_authorized": false
+    },
+    {
+      "id": "tabletop-01",
+      "revision": "0.1",
+      "family": "tabletop-strategy",
+      "title": "Whimsy in the Woods",
+      "role": "rotation_candidate",
+      "duration_seconds": 89.12,
+      "master": {
+        "format": "Opus stereo 48 kHz M4A",
+        "bytes": 1590559,
+        "sha256": "df536c92c27ec5209003e584f75fb0b5b1131a102dafd6002496a2f365bc5684"
+      },
+      "runtime": null,
+      "provenance": {
+        "provider": "Suno",
+        "generation_date": null,
+        "download_date": null,
+        "track_specific_entitlement": "pending_confirmation"
+      },
+      "rights": "pending",
+      "distribution_authorized": false,
+      "selection": "owner_retained_for_audition"
     }
   ],
   "effects": [
