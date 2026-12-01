@@ -23,7 +23,7 @@
         "Grid Hunt",
         "Crossroads"
       ],
-      "status": "six_candidates_intake_complete"
+      "status": "runtime_derivatives_verified_private_adoption_pending"
     }
   ],
   "tracks": [
@@ -223,9 +223,16 @@
       "master": {
         "format": "Opus stereo 48 kHz M4A",
         "bytes": 1590559,
-        "sha256": "df536c92c27ec5209003e584f75fb0b5b1131a102dafd6002496a2f365bc5684"
+        "sha256": "df536c92c27ec5209003e584f75fb0b5b1131a102dafd6002496a2f365bc5684",
+        "recovery_status": "private_drive_byte_identical_2026-12-01"
       },
-      "runtime": null,
+      "runtime": {
+        "filename": "tabletop_01.m4a",
+        "format": "AAC-LC stereo 48 kHz 128 kbps target",
+        "bytes": 1451806,
+        "sha256": "4f5d43e6d0c23532e64450abab101419641dd7c75c4c1a74eb21b96e878b275d",
+        "duration_seconds": 89.133
+      },
       "provenance": {
         "provider": "Suno",
         "generation_date": null,
@@ -234,7 +241,18 @@
       },
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
-      "selection": "owner_retained_for_audition"
+      "selection": "owner_retained_for_audition",
+      "normalization_targets": {
+        "lufs": -20,
+        "dbtp": -2,
+        "lra": 11
+      },
+      "measured_loudness": {
+        "master_lufs": -16.2,
+        "master_dbtp": -2.94,
+        "runtime_lufs": -20.04,
+        "runtime_dbtp": -6.69
+      }
     },
     {
       "id": "tabletop-02",
@@ -246,9 +264,16 @@
       "master": {
         "format": "Opus stereo 48 kHz M4A",
         "bytes": 2719060,
-        "sha256": "212792f59e06e006841af577b4b166557c93e22baa96d66400243d138d5bdd61"
+        "sha256": "212792f59e06e006841af577b4b166557c93e22baa96d66400243d138d5bdd61",
+        "recovery_status": "private_drive_byte_identical_2026-12-01"
       },
-      "runtime": null,
+      "runtime": {
+        "filename": "tabletop_02.m4a",
+        "format": "AAC-LC stereo 48 kHz 128 kbps target",
+        "bytes": 2445430,
+        "sha256": "00e78e47b362419e7bba0abc9757976acac62f12bd69db6f7ae7e9db4a331957",
+        "duration_seconds": 150.013
+      },
       "provenance": {
         "provider": "Suno",
         "generation_date": null,
@@ -257,7 +282,18 @@
       },
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
-      "selection": "owner_submitted_for_audition"
+      "selection": "owner_submitted_for_audition",
+      "normalization_targets": {
+        "lufs": -20,
+        "dbtp": -2,
+        "lra": 11
+      },
+      "measured_loudness": {
+        "master_lufs": -16.91,
+        "master_dbtp": -2.59,
+        "runtime_lufs": -20.04,
+        "runtime_dbtp": -5.84
+      }
     },
     {
       "id": "tabletop-03",
@@ -269,9 +305,16 @@
       "master": {
         "format": "Opus stereo 48 kHz M4A",
         "bytes": 2831919,
-        "sha256": "2fecf24ce80ccc3aabff869dddc66f347ca8f12eb0fc6fdbf8ccd927e4012089"
+        "sha256": "2fecf24ce80ccc3aabff869dddc66f347ca8f12eb0fc6fdbf8ccd927e4012089",
+        "recovery_status": "private_drive_byte_identical_2026-12-01"
       },
-      "runtime": null,
+      "runtime": {
+        "filename": "tabletop_03.m4a",
+        "format": "AAC-LC stereo 48 kHz 128 kbps target",
+        "bytes": 2466956,
+        "sha256": "2f31914d2ec512fb957cce1ab9d3a66f0dec232c4327242a35959ece195abd21",
+        "duration_seconds": 150.613
+      },
       "provenance": {
         "provider": "Suno",
         "generation_date": null,
@@ -280,7 +323,18 @@
       },
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
-      "selection": "owner_submitted_for_audition"
+      "selection": "owner_submitted_for_audition",
+      "normalization_targets": {
+        "lufs": -20,
+        "dbtp": -2,
+        "lra": 11
+      },
+      "measured_loudness": {
+        "master_lufs": -15.91,
+        "master_dbtp": -2.27,
+        "runtime_lufs": -20.03,
+        "runtime_dbtp": -5.84
+      }
     },
     {
       "id": "tabletop-04",
@@ -292,9 +346,16 @@
       "master": {
         "format": "Opus stereo 48 kHz M4A",
         "bytes": 2841107,
-        "sha256": "7886d13ca7acf5b610ea6ed0b6430ed0c085ea860e98c8feb8c0b5045d24034d"
+        "sha256": "7886d13ca7acf5b610ea6ed0b6430ed0c085ea860e98c8feb8c0b5045d24034d",
+        "recovery_status": "private_drive_byte_identical_2026-12-01"
       },
-      "runtime": null,
+      "runtime": {
+        "filename": "tabletop_04.m4a",
+        "format": "AAC-LC stereo 48 kHz 128 kbps target",
+        "bytes": 2438869,
+        "sha256": "8a8926d7288879588ac86a4e62c3f0c0876531aab66e51e73ddb00e98bab47a7",
+        "duration_seconds": 149.933
+      },
       "provenance": {
         "provider": "Suno",
         "generation_date": null,
@@ -303,7 +364,18 @@
       },
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
-      "selection": "owner_submitted_for_audition"
+      "selection": "owner_submitted_for_audition",
+      "normalization_targets": {
+        "lufs": -20,
+        "dbtp": -2,
+        "lra": 11
+      },
+      "measured_loudness": {
+        "master_lufs": -15.87,
+        "master_dbtp": -4.12,
+        "runtime_lufs": -20.04,
+        "runtime_dbtp": -8.31
+      }
     },
     {
       "id": "tabletop-05",
@@ -315,9 +387,16 @@
       "master": {
         "format": "Opus stereo 48 kHz M4A",
         "bytes": 2747950,
-        "sha256": "33547b1dea1e472e10dd3ae29f04304fde98d42a03088b6006c6b20666be2576"
+        "sha256": "33547b1dea1e472e10dd3ae29f04304fde98d42a03088b6006c6b20666be2576",
+        "recovery_status": "private_drive_byte_identical_2026-12-01"
       },
-      "runtime": null,
+      "runtime": {
+        "filename": "tabletop_05.m4a",
+        "format": "AAC-LC stereo 48 kHz 128 kbps target",
+        "bytes": 2441048,
+        "sha256": "8c12b363aed8ef0376c841e556f9844a2c1d080242ae11974b3d39bd38db5eec",
+        "duration_seconds": 149.613
+      },
       "provenance": {
         "provider": "Suno",
         "generation_date": null,
@@ -326,7 +405,18 @@
       },
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
-      "selection": "owner_preferred_main_theme"
+      "selection": "owner_preferred_main_theme",
+      "normalization_targets": {
+        "lufs": -20,
+        "dbtp": -2,
+        "lra": 11
+      },
+      "measured_loudness": {
+        "master_lufs": -16.47,
+        "master_dbtp": -2.86,
+        "runtime_lufs": -20.05,
+        "runtime_dbtp": -6.16
+      }
     },
     {
       "id": "tabletop-06",
@@ -338,9 +428,16 @@
       "master": {
         "format": "Opus stereo 48 kHz M4A",
         "bytes": 2777607,
-        "sha256": "306dc181258966c8e39ad8761964cb42c0c61057f96d1d1ada38f68363924f40"
+        "sha256": "306dc181258966c8e39ad8761964cb42c0c61057f96d1d1ada38f68363924f40",
+        "recovery_status": "private_drive_byte_identical_2026-12-01"
       },
-      "runtime": null,
+      "runtime": {
+        "filename": "tabletop_06.m4a",
+        "format": "AAC-LC stereo 48 kHz 128 kbps target",
+        "bytes": 2425290,
+        "sha256": "ba3431e8329d321173b32b35335c8add59e8ce8509f83579383c45970b7902b2",
+        "duration_seconds": 148.813
+      },
       "provenance": {
         "provider": "Suno",
         "generation_date": null,
@@ -349,7 +446,18 @@
       },
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
-      "selection": "owner_submitted_for_audition"
+      "selection": "owner_submitted_for_audition",
+      "normalization_targets": {
+        "lufs": -20,
+        "dbtp": -2,
+        "lra": 11
+      },
+      "measured_loudness": {
+        "master_lufs": -15.92,
+        "master_dbtp": -2.83,
+        "runtime_lufs": -20.05,
+        "runtime_dbtp": -7.12
+      }
     }
   ],
   "effects": [
@@ -439,6 +547,13 @@
     },
     "effects": {
       "status": "desktop_export_zip_durable_private_archive_pending"
+    },
+    "tabletop_runtime_v01": {
+      "bytes": 13548650,
+      "sha256": "e8f5c886cedb81881d23a4a8075ed33aa803ff9be77ffa2d58bc276099875fcd",
+      "status": "private_drive_upload_recovered_sha256_crc_verified",
+      "recipe": "FFmpeg 7.1.5-0+deb13u1; two-pass loudnorm; AAC-LC stereo 48000 Hz 128k; metadata stripped; faststart",
+      "runtime_bytes": 13669399
     }
   }
 }
