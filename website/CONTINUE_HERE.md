@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M34B — Theme rollout verified (2026-11-30)
+
+Previous tool-call limit occurred after successful theme commit f0ec48d3836cfcfb799bff2ba32c216956dd12c6; exact head and CSS readback confirmed. Integrity run 46546254598 job 142297656073 success: 12 unit tests, 15 pages, 208 local references, zero errors. Browser run 46546254573 job 142297655842 success. Cloudflare exact production deployment c4d01168-fe1f-452f-b7ef-a88e64a83a70 completed success 2026-12-01 00:34:19 UTC. Seven scoped game themes deployed. Existing browser checks do not establish exact in-game palette match or complete contrast compliance; new owner screenshots and targeted theme verification still needed. Next M34C artwork/hero presentation, M34D mobile sizing/navigation, M34E collection/main page consistency, M34F targeted accessibility and embed regression. Preserve auto devlogs and existing embed configuration. No Codex review claimed.
+
 ## WEB-M34A — Seven game-page themes (2026-11-30)
 
 Owner requested each website page reflect actual game theme. First CSS-only visual pass based on existing page artwork descriptions, established game identity and owner screenshots of Taters/Phosphor/Sudoku: sudoku: Woodland puzzle table; word-search: Illustrated book library; grid-hunt: Coastal expedition map; crossroads: Wood-framed tabletop adventure; sector-rebound: Tactical arcade hangar; the-last-taters: Garden colony and amber soil; operation-phosphor: Dark green phosphor terminal. Add scoped game-page class and shared theme tokens; retain original content, artwork labels, game embeds, availability, links, and devlog markers. Phosphor shifts from blue/teal to readable green terminal palette; Sector retains blue/amber distinction. No new artwork or game-code changes. Exact asset color sampling and fresh visual screenshots for all pages not performed; colors are proposed first-pass interpretation, not verified in-game palette values. Next inspect CI, deployment, owner screenshots and narrower viewport contrast/layout; Codex review deferred due to owner quota. No preview branch required.
