@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M34F — Focused theme and embed regression (2026-11-30)
+
+Directory alignment de1cc0f passed integrity 46548060364 and browser 46548060401. Add browser_themes.py to existing browser CI: 10 pages x five width/root-font combinations, computed solid-background text contrast checks, no external requests before activation, expected official iframe destinations using local vendor response fixtures, accessible titles, close/reopen state and confirmation cancellation for playable games. Actual game rendering, real fullscreen, storage persistence and full WCAG audit are outside fixture scope. Existing 90-case site verification retained. New checks may expose styling regressions; inspect exact job output before acceptance. No public page changes in this checkpoint. Codex review remains deferred.
+
 ## WEB-M34D/E — Directory and landing visual alignment (2026-11-30)
 
 Prior hero refinement 3e12ce2 passed integrity run 46547585665 and browser run 46547585632. Apply game-specific directory palettes to Spudacus available games, GridMates collection and Sector Rebound; preserve original launcher assets and adaptive icon treatment. Clarify browser game CTA labels without changing destinations. Harmonize introductory panels and mobile stacking across landing and directories. No new images, game files, availability changes, scripts or devlog marker edits. Next verify exact-head regression and production, then targeted theme contrast and optional embed activation checks. Owner visual acceptance pending.

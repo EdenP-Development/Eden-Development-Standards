@@ -5,11 +5,13 @@ on:
     paths:
       - 'website/public/**'
       - 'website/qa/browser_public.py'
+      - 'website/qa/browser_themes.py'
       - '.github/workflows/public-website-browser.yml'
   pull_request:
     paths:
       - 'website/public/**'
       - 'website/qa/browser_public.py'
+      - 'website/qa/browser_themes.py'
       - '.github/workflows/public-website-browser.yml'
 permissions:
   contents: read
@@ -32,10 +34,16 @@ jobs:
         run: |
           set -o pipefail
           python website/qa/browser_public.py | tee "$RUNNER_TEMP/public-browser-results.json"
+      - name: Verify themes and optional embed controls
+        run: |
+          set -o pipefail
+          python website/qa/browser_themes.py | tee "$RUNNER_TEMP/theme-browser-results.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: public-browser-results
-          path: ${{ runner.temp }}/public-browser-results.json
+          path: |
+            ${{ runner.temp }}/public-browser-results.json
+            ${{ runner.temp }}/theme-browser-results.txt
           if-no-files-found: warn
           retention-days: 14
