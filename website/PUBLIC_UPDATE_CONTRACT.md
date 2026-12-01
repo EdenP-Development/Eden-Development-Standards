@@ -1,5 +1,9 @@
 # Public website maintenance contract
 
+## WEB-M41 — Current maintenance baseline (2026-11-30 ET)
+
+Technical closeout verified: 16 public pages, 151 browser cases, 32 live route/alias checks and two exact discovery-file checks passed; see CONTINUE_HERE.md for pinned receipts and remaining owner visual review. Routine product releases and supported devlogs do not require website edits. Change only for concrete public needs or corrections. Keep existing recovery history and tests; no new recurring audits, infrastructure or feature milestones. Preserve independent creator voice, separate About page and proportionate project-specific presentation. Search inclusion and product-level approval remain separate.
+
 ## WEB-M37 — Context-driven public presentation (2026-11-30 ET)
 
 Owner emphasizes METT-TC as an internal analogy: adapt execution to objective, circumstances, audience, risk and resources. Consistent values do not require identical treatments, layouts, documentation or testing depth. Choose what fits, when it fits and why; preserve mandatory safeguards. The public Ten Principles of Eden retain the approved names and motto, with concise personal wording and a flexible introduction. Present them on the dedicated About page (WEB-M39 owner-approved); keep the homepage concise and avoid uniform content requirements. Do not turn principles into corporate branding or a rigid checklist.
@@ -21,7 +25,7 @@ Use the existing hub, Cloudflare Pages and itch.io. Do not create a new website 
 | New game | Use existing game-page theme tokens and directory card conventions; choose colors and approved artwork appropriate to the actual game. Preserve accessibility and accurate availability. |
 | Product privacy/support change | Coordinate exact release evidence and approval under PRODUCT_PRIVACY_READINESS.md. |
 
-Keep external content optional and direct links available. Browser games are played directly on itch.io; do not reintroduce release-specific playable embeds without owner approval. Preserve DEVLOG-NEWS generated blocks and cache ownership. Use existing integrity and browser checks (140 browser cases at the accepted baseline); inspect exact revision and Cloudflare deployment. Minor reversible visual updates may go straight to main per owner preference; isolate substantial or risky changes as appropriate. No mandatory Codex review until quota returns; document missing review. A live route check does not establish search-engine indexing, accessibility certification or gameplay/save compatibility.
+Keep external content optional and direct links available. Browser games are played directly on itch.io; do not reintroduce release-specific playable embeds without owner approval. Preserve DEVLOG-NEWS generated blocks and cache ownership. Use existing integrity and browser checks (151 browser cases at WEB-M41 technical baseline); inspect exact revision and Cloudflare deployment. Minor reversible visual updates may go straight to main per owner preference; isolate substantial or risky changes as appropriate. No mandatory Codex review until quota returns; document missing review. A live route check does not establish search-engine indexing, accessibility certification or gameplay/save compatibility.
 
 ## PORT-WEB-26 — Search discovery checkpoint
 
@@ -39,13 +43,13 @@ Changed public availability, public URL, new platform, approved public artwork, 
 Record product name, public channel and exact URL, public release stage, supported platform, release receipt, date verified, approved artwork source and any changed privacy/support information in the product handoff. Send a concise update to the central portfolio registry. Verify actual storefront availability; do not infer it from a GitHub tag or signed QA artifact. Keep private source and unpublished details out of public records.
 
 ## Website maintenance
-Read website/CONTINUE_HERE.md and fresh main in EdenP-Development/Eden-Development-Standards. Edit website/public only. Keep unrelated concurrent changes; use current parent/tree and compare-and-swap ref update, retry by rereading on conflict. Preserve authorized index,follow on production public pages after PORT-WEB-26; keep review/draft pages out of deployment. Use stable URLs and broad labels, no internal build numbers. Verify changed local references and actual Cloudflare production revision after commit. Record evidence and limitations in website handoff. No app/storefront publication is authorized by this procedure.
+Read website/CONTINUE_HERE.md and fresh main in EdenP-Development/Eden-Development-Standards. Keep public output in website/public; update existing QA and handoff files when warranted. Keep unrelated concurrent changes; use current parent/tree and compare-and-swap ref update, retry by rereading on conflict. Preserve authorized index,follow on production public pages after PORT-WEB-26; keep review/draft pages out of deployment. Use stable URLs and broad labels, no internal build numbers. Verify changed local references and actual Cloudflare production revision after commit. Record evidence and limitations in website handoff. No app/storefront publication is authorized by this procedure.
 
 ## Curation
 Rovers of Fortune is explicitly excluded by owner direction. Public listing alone does not warrant inclusion. New projects need public suitability and owner direction; existing private repositories are not an obstacle to accurate coverage of already public games.
 
 ## Public integrity verification
-Before publication run `python -m unittest discover -s website/qa -p test_audit_public.py -v` and `python website/qa/audit_public.py`. Review exact-revision Public website integrity CI. This is detection only; automatic Cloudflare deployment is independent. Use the existing post-launch checks and dispatch the live route audit after production deployment.
+Before publication run `python -m unittest discover -s website/qa -p test_audit_public.py -v` and `python website/qa/audit_public.py`. Review exact-revision Public website integrity CI. This is detection only; automatic Cloudflare deployment is independent. Use the existing post-launch checks and run the live route audit after material route/discovery changes or when diagnosing a concrete issue; manual dispatch remains available.
 
 ## Privacy handoff
 Use [portfolio privacy readiness](PRODUCT_PRIVACY_READINESS.md) for public-safe release coordination and the existing project data-handling template for detailed evidence. Product notices require exact distributed-release verification and owner approval before publication.
