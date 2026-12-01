@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "version": "0.1",
+  "date": "2026-11-30",
+  "purpose": "Discovery index only; canonical guides and member manifests remain authoritative.",
+  "distribution_authorized": false,
+  "entries": [
+    {
+      "id": "brand-spudacus",
+      "revision": "1.0",
+      "scope": "creator",
+      "kind": "branding",
+      "guide": "branding/spudacus/v1.0/README.md",
+      "runtime": {
+        "path": "branding/spudacus/v1.0/full-transparent.png",
+        "bytes": 739499,
+        "sha256": "74773dbda822161f73a639f959e8bce5c6e0b333a94ebeb8ee27f620d4995d25"
+      },
+      "intended": "Spudacus products where creator attribution appropriate",
+      "evidence": "historical_runtime_transfer_verified",
+      "master_recovery": "historical_drive_archive_reported_current_retrieval_pending",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    },
+    {
+      "id": "brand-gridmates",
+      "revision": "1.0",
+      "scope": "family",
+      "kind": "branding",
+      "guide": "branding/gridmates/v1.0/README.md",
+      "runtime": {
+        "path": "branding/gridmates/v1.0/runtime-transparent.png",
+        "bytes": 69221,
+        "sha256": "eef6d631cac0b9523f7e0dbebac229f9a2458d36fe2e73e111d251704d9ff292"
+      },
+      "intended": "GridMates series only; follow current pilot/adoption gates",
+      "evidence": "historical_runtime_transfer_verified",
+      "master_recovery": "archive_reported_current_retrieval_pending",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    },
+    {
+      "id": "brand-eps",
+      "revision": "1.0",
+      "scope": "family",
+      "kind": "branding",
+      "guide": "branding/eps/v1.0/README.md",
+      "runtime": {
+        "path": "branding/eps/v1.0/runtime-transparent.png",
+        "bytes": 37832,
+        "sha256": "d144934346d77a6e04c1475dae361fc57cb28a95d7033a799bf6e2f256548516"
+      },
+      "intended": "Eden Comms pilot; wider EPS adoption separate",
+      "evidence": "historical_runtime_transfer_and_owner_splash_acceptance",
+      "master_recovery": "local_kit_reported_current_retrieval_pending",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    },
+    {
+      "id": "gridmates-launcher-recipe",
+      "revision": "1.0",
+      "scope": "family",
+      "kind": "design_recipe",
+      "guide": "branding/gridmates/app-icons/v1.0/README.md",
+      "intended": "GridMates family spacing and surround; unique mascot and motif",
+      "evidence": "reference_recipe_inspected_exact_frame_not_established",
+      "master_recovery": "sudoku_reference_archive_reported_not_freshly_verified",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    },
+    {
+      "id": "game-startup-recipe",
+      "revision": "1.0",
+      "scope": "optional",
+      "kind": "integration_recipe",
+      "guide": "branding/game-startup/v1.0/README.md",
+      "intended": "Appropriate games; adapt timing and platform behavior",
+      "evidence": "canonical_reference_available_consumer_acceptance_separate",
+      "master_recovery": "not_applicable_recipe",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    },
+    {
+      "id": "cozy-puzzle",
+      "revision": "0.1",
+      "scope": "family",
+      "kind": "music_collection",
+      "guide": "audio/gridmates/library/v0.1/README.md",
+      "manifest": "audio/gridmates/library/v0.1/manifest.json",
+      "member_ids": [
+        "cozy-01",
+        "cozy-02",
+        "cozy-03",
+        "cozy-04",
+        "cozy-05",
+        "cozy-06"
+      ],
+      "intended": "Sudoku pilot; Word Search candidate",
+      "evidence": "runtime_archive_reconstructed_6_of_6_verified",
+      "recovery_run": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46559659888",
+      "master_recovery": "original_master_archive_historical_verification_independent_retrieval_pending",
+      "independent_runtime_backup": "pending_fresh_verification",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    },
+    {
+      "id": "puzzle-feedback-effects",
+      "revision": "0.1",
+      "scope": "optional",
+      "kind": "effects_collection",
+      "guide": "audio/gridmates/library/v0.1/README.md",
+      "manifest": "audio/gridmates/library/v0.1/manifest.json",
+      "member_ids": [
+        "puzzle-select",
+        "puzzle-number",
+        "puzzle-note",
+        "puzzle-erase",
+        "puzzle-undo",
+        "puzzle-complete"
+      ],
+      "intended": "Puzzle feedback candidates; adapt semantics and listen-test",
+      "evidence": "desktop_exports_reported_android_equivalence_pending",
+      "master_recovery": "independent_wav_archive_pending",
+      "rights": "consult_exact_asset_rights_and_release_receipts",
+      "adoption": "explicit_consumer_selection_and_validation_required"
+    }
+  ],
+  "planned": [
+    {
+      "id": "tabletop-strategy",
+      "status": "proposed_no_tracks",
+      "guide": "audio/gridmates/library/v0.1/README.md"
+    }
+  ]
+}
