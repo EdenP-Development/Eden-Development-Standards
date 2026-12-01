@@ -554,3 +554,8 @@ Commit 351e965c0632d880bcb8302a3f5a29cb858604ae establishes architectural art bi
 ## Crossroads BETA-VIS-01 — owner handset refinement (2026-11-30)
 
 Signed build 3002 remains known-good baseline; owner screenshots show physical Solo completion and identify undersized board elements. [Draft PR #125](https://github.com/EdenP-Development/GridMates-Crossroads/pull/125) from frozen source f994093 begins visual-only refinement at fe20ba0: enlarged board elements and public short launcher label Crossroads, consistent with Sudoku and Word Search. Initial tuning unverified; camera/overlap/physical update tests pending. No feature expansion, signing identity change, merge or publication. [Active recovery](https://github.com/EdenP-Development/GridMates-Crossroads/blob/marketing/beta-1-media-kit/docs/BETA_1_CURRENT_RECOVERY.md). Stable Beta 1 then passive maintenance remains the owner goal.
+
+
+## Crossroads BETA-VIS-01.07 — signed visual refinement 3003
+
+[Signing run 46571545511](https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46571545511) passed for source ac7e78b009cc8f8038271b35fc4135e1ff904586, [draft PR #125](https://github.com/EdenP-Development/GridMates-Crossroads/pull/125). Existing permanent certificate matched, public package unchanged, version 0.1.0 code 3003, launcher Crossroads. APK SHA256 70b15d8e14f414247dac736ae5a01688ea0d5e0e32ac76e7b11bf1d1d910b865 independently matched receipt. [Artifact](https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46571545511/artifacts/15450703152). Visual refinement and native QA passed; owner install-over and physical acceptance pending. Build 3002 retained; no public release. See game recovery for full handoff. No key changes.
