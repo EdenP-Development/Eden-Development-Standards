@@ -187,3 +187,23 @@ main #help p{margin:.7rem 0}
 .game-page .devlog-list li a{align-items:flex-start}
 @media(min-width:800px){.game-page.sudoku-theme .hero .cover,.game-page.cr .hero .cover,.game-page.sr .hero .cover{max-width:900px}.game-page .ws-hero{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
 @media(max-width:600px){.game-page header{align-items:flex-start;gap:.25rem}.game-page header .brand{min-height:44px}.game-page nav{gap:.15rem .75rem}.game-page nav a{min-height:44px}.game-page .hero .cover img{border-radius:8px}.game-page .hero .actions{align-items:stretch}.game-page .ws-hero figure img{max-width:min(100%,220px)}.game-page .itch-play{padding:.85rem}.game-page .itch-play .actions{gap:.5rem}.game-page .cards,.game-page .devlog-list{grid-template-columns:1fr}}
+
+/* WEB-M34E — directory cards echo destination identities. */
+.directory-sudoku,.directory-series{--dir-bg:#fffdf6;--dir-panel:#e6e9d5;--dir-ink:#263a2a;--dir-muted:#4b5b4c;--dir-accent:#254f39;--dir-on:#fff;--dir-border:#c5cdb7}
+.directory-word{--dir-bg:#fffaf1;--dir-panel:#e8d7bd;--dir-ink:#3d3026;--dir-muted:#655548;--dir-accent:#765333;--dir-on:#fff;--dir-border:#d4bea2}
+.directory-hunt{--dir-bg:#f9fcf7;--dir-panel:#dceae3;--dir-ink:#243d3e;--dir-muted:#405b5e;--dir-accent:#365e67;--dir-on:#fff;--dir-border:#b9d0c8}
+.directory-crossroads{--dir-bg:#fffaf0;--dir-panel:#ead8b9;--dir-ink:#3b3022;--dir-muted:#625344;--dir-accent:#795632;--dir-on:#fff;--dir-border:#cfb58b}
+.directory-taters{--dir-bg:#fffaf0;--dir-panel:#e2e9d1;--dir-ink:#303925;--dir-muted:#526047;--dir-accent:#785633;--dir-on:#fff;--dir-border:#c6c5a5}
+.directory-phosphor{--dir-bg:#121f19;--dir-panel:#17291e;--dir-ink:#e1f4df;--dir-muted:#b6cdb8;--dir-accent:#a4e87d;--dir-on:#102013;--dir-border:#385b42}
+.directory-sector{--dir-bg:#1d303e;--dir-panel:#243b49;--dir-ink:#ecf1f4;--dir-muted:#c0cdd5;--dir-accent:#e8ad52;--dir-on:#15202a;--dir-border:#47606e}
+:is(.spudacus,.gridmates-hub) .cards>.card[class*="directory-"]{background:var(--dir-bg);color:var(--dir-ink);border-color:var(--dir-border);border-top:3px solid var(--dir-accent);gap:.4rem}
+:is(.spudacus,.gridmates-hub) .cards>.card[class*="directory-"] p{color:var(--dir-muted)}
+:is(.spudacus,.gridmates-hub) .cards>.card[class*="directory-"] .action{background:var(--dir-accent);color:var(--dir-on)}
+:is(.spudacus,.gridmates-hub) .cards>.card[class*="directory-"] .action:focus-visible{outline-color:var(--dir-ink)}
+.gridmates-hub .cards>.card[class*="directory-"] .product-icon-panel{background:var(--dir-panel)}
+.spudacus .directory-sector .sr-directory-art{background:var(--dir-panel)}
+:is(.landing,.spudacus,.gridmates-hub) .hero{padding:clamp(1rem,3vw,2rem);background:#f1eee2;border:1px solid #dedfd8;border-radius:16px;margin-bottom:1.5rem}
+:is(.landing,.spudacus,.gridmates-hub) .hero h1{font-size:clamp(1.85rem,4.5vw,3.25rem);text-wrap:balance}
+:is(.landing,.spudacus,.gridmates-hub) .hero .intro{margin-bottom:0}
+.landing .brand-door{border-top:3px solid #426c4d}.landing .software-door{border-top-color:#78550b}.landing .designs-door{border-top-color:#69427e}
+@media(max-width:600px){:is(.landing,.spudacus,.gridmates-hub) .cards{grid-template-columns:1fr}:is(.landing,.spudacus,.gridmates-hub) .hero{border-radius:12px}.landing .brand-copy{padding:1rem}}

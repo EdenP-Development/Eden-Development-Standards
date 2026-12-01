@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M34D/E — Directory and landing visual alignment (2026-11-30)
+
+Prior hero refinement 3e12ce2 passed integrity run 46547585665 and browser run 46547585632. Apply game-specific directory palettes to Spudacus available games, GridMates collection and Sector Rebound; preserve original launcher assets and adaptive icon treatment. Clarify browser game CTA labels without changing destinations. Harmonize introductory panels and mobile stacking across landing and directories. No new images, game files, availability changes, scripts or devlog marker edits. Next verify exact-head regression and production, then targeted theme contrast and optional embed activation checks. Owner visual acceptance pending.
+
 ## WEB-M34C — Hero and responsive presentation (2026-11-30)
 
 Scoped CSS refinement across seven game pages: preserve theme tokens, artwork aspect ratios and existing content; expand illustrated hero covers within page bounds, reduce Sudoku wordmark size, constrain hero heading scale, improve card spacing and mobile stacking, give Sudoku widget panel full available width while retaining 552px iframe cap. Keep actual game embeds, scripts, privacy and generated news blocks unchanged. No new artwork or claim of exact palette match. Next verify exact-head CI and production deployment, then collection pages and targeted contrast/activation regression. Owner screenshot review remains pending.
