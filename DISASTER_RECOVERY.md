@@ -47,3 +47,32 @@ Next PORT-10: unify release evidence and upgrade verification using existing rel
 
 ## Eden Comms recovery reconciliation — 2026-11-27
 For current triage supersede historical internal v10036 with frozen internal 10049 and same-signer predecessor 10048. See [EC-B07 exact archive inventory](https://github.com/EdenP-Development/Eden-Comms/blob/main/docs/DURABLE_RECOVERY_ARCHIVE.md) and [EC-B08 physical matrix](https://github.com/EdenP-Development/Eden-Comms/blob/main/docs/TWO_PHONE_ACCEPTANCE_MATRIX.md). Visual evidence expires Nov 28, Preview Nov 29, private APKs Dec 3 (UTC; exact timestamps in inventory). Metadata only verified; durable copies, byte verification, independent signer recovery and physical 0/54 remain open. No other product triage or signing identity changed.
+
+## PORT-22D — Durable artifact preservation standard (2026-11-30)
+
+This prospective procedure extends the recovery drill above. Historical PORT-09/14 entries remain historical, not current custody assessments. APP_REGISTRY.json is the current per-product evidence index.
+
+### Selection and retention
+- Preserve every accepted distributed build, the current signed release candidate, the prior compatible upgrade baseline, and selected consolidated QA/security/maintenance milestones with material recovery value. Do not retain every disposable iteration.
+- Record actual artifact expiry and prioritize irreplaceable accepted bytes before expiry. At candidate freeze, preserve immediately rather than waiting for publication; review outstanding expiry risks during normal project handoffs. Suggested operational warning threshold: seven days before expiry.
+- Use existing authorized private storage for unreleased builds and sensitive evidence; an approved durable public release location may supplement, but not replace, independent recovery of accepted bytes. Do not alter sharing or publish without authorization.
+- Check existing archives by SHA-256 before duplicating. Preserve historical distributed bytes; any later retirement of redundant internal archives requires owner approval and confirmation that no upgrade or incident evidence depends on them.
+
+### Preservation and verification
+1. Identify exact product/channel, source commit, version, package/signer if applicable, workflow/run/artifact, expiration and recorded provider digest. Label signed, unsigned, test-signed, browser or source-only accurately.
+2. Retrieve original complete artifact; calculate SHA-256 and byte count, compare provider digest when available, check archive integrity/CRC, and compare embedded binary/package hashes to independently recorded receipts. Missing comparisons remain unverified. Never relabel a rebuild as recovered original bytes.
+3. Preserve original archive, relevant QA/upgrade receipts, build instructions, dependency/toolchain references, and source revision. Preserve necessary original assets separately where appropriate. Do not include private keys, credentials, live player data or unnecessary personal information.
+4. Upload to approved independent storage, inspect size and access/sharing metadata, retrieve the complete stored bytes independently, recalculate SHA-256 and verify archive integrity. An upload receipt or equal size alone is insufficient for verified recovery.
+5. Record the result in APP_REGISTRY.json and the project handoff; verify registry readback. Use the receipt template at templates/ARTIFACT_RECOVERY_RECEIPT.md. Private locators remain outside public Git.
+6. For Android, distinguish recorded CI identity from a fresh trusted apksigner/aapt inspection. Archive recovery never proves private-key recovery, physical upgrade compatibility, security clearance, rights clearance or release authorization.
+7. If the artifact is unavailable or mismatched, record the failed check and preserve remaining source/evidence. Escalate accepted-build gaps to the owner; a newly built replacement is a distinct recovery point. Do not silently regenerate credentials or delete existing installs.
+
+### Status vocabulary
+- available: provider metadata only
+- retrieved: original bytes obtained; verification may be incomplete
+- stored: independent upload confirmed; recovery not yet verified
+- recovery_verified: complete independent retrieval and required byte/integrity checks passed
+- blocked: missing, inaccessible, mismatched or incomplete evidence; record reason
+- source_only: source preserved or available as specified; no claim of recovered executable
+
+Release approval and signer custody remain separately recorded gates under RELEASE_CHECKLIST.md and SIGNING_KEY_MANAGEMENT.md. The standard does not initiate uploads or recurring tasks by itself, and does not retrospectively certify historical archives.
