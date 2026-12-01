@@ -1099,7 +1099,15 @@
               }
             ],
             "rotation": "requested_slightly_snappier_not_implemented",
-            "audio": "six_context_tracks_proposed_not_generated"
+            "audio": "six_context_tracks_proposed_not_generated",
+            "audio_pilot": {
+              "status": "owner_designated_proposed_reference_not_implemented",
+              "scope": "standalone_context_aware_game_audio",
+              "hub_path": "audio/standalone-games/README.md",
+              "hub_source": "8ec9ab323dc8de6088f4c43434ae2e291f1ff2d3",
+              "project_source": "e0c6c9a6512ada1784153a893dab35375d990206",
+              "tracks_generated": 0
+            }
           }
         }
       },
