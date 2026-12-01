@@ -1,10 +1,10 @@
 """Disposable CI emulator only: real process stop/relaunch with exact saved bytes."""
-import os, subprocess, time, xml.etree.ElementTree as ET
+import os, subprocess, time, re, xml.etree.ElementTree as ET
 
 PACKAGE = "org.edenstarter.demo.debug"
 ACTIVITY = PACKAGE + "/org.edenstarter.demo.MainActivity"
 SERIAL = os.environ.get("ANDROID_SERIAL", "")
-if not SERIAL.startswith("emulator-"):
+if os.environ.get("EDEN_DISPOSABLE_CI") != "1" or not re.fullmatch(r"emulator-\d+", SERIAL):
     raise SystemExit("Explicit disposable emulator serial required")
 def adb(*args):
     return subprocess.check_output(["adb","-s",SERIAL,*args],timeout=30)
@@ -23,12 +23,17 @@ def launch():
     shell("am","start","-W","-n",ACTIVITY)
 def record():
     return adb("exec-out","run-as",PACKAGE,"cat","files/progress.record")
+# connectedDebugAndroidTest can uninstall the app after execution.
+# Require an explicitly installed fixture before any destructive action.
+if shell("getprop","ro.kernel.qemu") != "1":
+    raise SystemExit("Not an emulator")
+if not shell("pm","path",PACKAGE).startswith("package:"):
+    raise SystemExit("Demo APK not installed")
 try:
     if shell("pm","clear",PACKAGE)!="Success": raise RuntimeError("Fixture reset failed")
     launch()
     node("Progress ready.")
     node("Count: 0")
-    import re
     coords=list(map(int,re.findall(r"\d+",node("Add one").get("bounds",""))))
     if len(coords)!=4: raise RuntimeError("Missing button bounds")
     shell("input","tap",str((coords[0]+coords[2])//2),str((coords[1]+coords[3])//2))
@@ -46,6 +51,9 @@ try:
     if record()!=before: raise RuntimeError("Record changed on restart")
     print("COLD_RESTART PASS: process stopped, UI count restored, exact record unchanged",flush=True)
 finally:
-    shell("am","force-stop",PACKAGE)
-    shell("pm","clear",PACKAGE)
-    shell("rm","-f","/sdcard/eden-starter-window.xml")
+    # Preserve the primary error even if cleanup fails.
+    for args in [("am","force-stop",PACKAGE),("pm","clear",PACKAGE),("rm","-f","/sdcard/eden-starter-window.xml")]:
+        try:
+            shell(*args)
+        except (subprocess.SubprocessError, OSError) as exc:
+            print(f"Cleanup warning: {exc}",flush=True)
