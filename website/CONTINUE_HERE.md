@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M35D — Playable removal deployment verified (2026-11-30 ET)
+
+Cloudflare production deployment f7d4c13d-e829-4cdd-8824-69005f47371b succeeded for exact removal commit ad1ab7761d1bf8a2b863689b309e570de5d08f5e at 2026-12-01T02:12:02.363605Z. Both current game pages retain direct itch.io links and generated devlog markers; privacy and maintenance contract readback confirmed. Combined commit status empty and available workflow lookup filters to pull-request runs, so push CI results are not established by this lookup. Earlier 140-case baseline is historical, not acceptance of the removal revision. Next inspect exact push runs in Actions and owner live view; no further feature expansion warranted. Later unrelated hub commits showed idle deployments at inspection; no failure inferred. No product, public source or hosting changes in this verification checkpoint.
+
 ## WEB-M35C — Owner-directed evergreen browser game links (2026-11-30)
 
 Owner chose to remove playable embeds to eliminate release-specific upload ID maintenance. Both browser game pages retain their individual themes, descriptions, direct Play on itch.io primary CTA and generated devlog blocks. Remove public itch-play.js and embedded release labels, revise website privacy and targeted browser tests to verify direct links/no player controls; Sudoku optional project widget remains unchanged. Update PUBLIC_UPDATE_CONTRACT.md so routine releases at existing listings need no website edits. Historical playable implementation retained in Git history. Previous mobile menu acceptance is historical, not a current feature. Existing embedded-site saves may not transfer to itch.io; do not claim migration or delete visitor browser data. No game, itch.io, or hosting configuration changes. Next verify exact revision CI and deployment. Owner does not want additional embed infrastructure.
