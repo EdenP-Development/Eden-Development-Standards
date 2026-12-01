@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M30C — Owner mobile storefront visual acceptance (2026-11-30)
+
+Owner supplied two production screenshots of /sudoku with official itch.io widget expanded and collapsed. Confirmed production feature visible, activation renders correct GridMates: Sudoku art/title/Spudacus attribution/$0.00 USD or more/Download Now, closure removes iframe area, direct storefront fallback visible, no apparent horizontal clipping at tested viewport. Existing hero and feature cards remain intact. Actual download/checkout action, other viewport sizes and independent automated network behavior not verified by screenshots. Preserve implementation as reusable storefront pattern; no new production changes needed. Next obtain exact official playable embed codes for The Last Taters and Operation Phosphor, assess save/origin limitations and retain direct play links.
+
 ## WEB-M30B — Official Sudoku storefront widget (2026-11-30)
 
 Owner dashboard screenshot supplies exact itch.io iframe https://itch.io/embed/5384398, 552x167, free with optional donations. Integrate on production Sudoku page with explicit activation, no vendor JS in parent, local loader, responsive max-width, direct storefront fallback and matching website privacy disclosure. No game files changed. Actual iframe rendering and narrow internal widget layout require owner/browser verification; production deployment pending at commit. Keep direct link if iframe fails. Next verify CI and production, then obtain official playable embed codes separately for Taters/Phosphor.
