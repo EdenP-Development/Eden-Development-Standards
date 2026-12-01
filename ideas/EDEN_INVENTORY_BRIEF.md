@@ -50,3 +50,45 @@ Owner stocks household goods such as diapers, food, wipers, cleaning supplies an
 
 ## Portfolio relationship
 This brief is the idea-preservation source in the central hub. Product-specific code, decisions, CI results, signing identities and handoffs belong in a future Eden Inventory repository. Apply the Ten Principles of Eden and development standards proportionately. Public release, branding and commercial claims need separate verified acceptance.
+
+## Shopping-list and adaptability expansion — 2026-12-01
+Owner direction: useful for casual errands, household essentials, weekly/two-week meal preparation and later business stockrooms. Broad optional capability, not a mandatory configuration-heavy workflow. Keep inventory and shopping independently useful, with optional links between them.
+
+### Everyday flows
+1. **Quick errands:** create a list with milk, bread, eggs and immediately check items off; no stock catalog or account required.
+2. **Reusable essentials:** save a template of staples, copy selectively into this week's list, adjust units/amounts, optionally schedule a reminder; do not silently fill a live list or order goods.
+3. **Weekly/fortnightly meal prep:** initially create a named list and add ingredients manually. Later optional recipes, servings, 7/14-day meal plan and ingredient aggregation with explicit user review. Unknown pantry quantities remain unknown, not assumed available.
+4. **Inventory replenishment:** suggest low-stock or due-soon items for a list; show why suggested, avoid duplicates, permit dismissal. Checking off purchased does not automatically update inventory until the user chooses to restock and confirms quantity.
+5. **Business:** same basic list model can serve office purchasing; later roles, audit trail, approved local shared state and reporting without introducing these controls into household setup.
+
+### Proposed initial navigation
+Home (needs attention, quick shortcuts); Inventory (catalog, quantities and locations); Shopping (multiple lists and quick entry). Put optional Analytics/Reports under a secondary location/settings rather than an always-visible fourth main section. Provide first-use choice 'Make a shopping list' or 'Track items'; both paths converge naturally. No mandatory tutorial, splash delay, or scrolling-only access to primary actions.
+
+### Suggested minimal models (design, not implementation)
+- **Item:** stable ID, name, optional category/location/unit, on-hand quantity and threshold, price and purchase URL, optional image, replenishment schedule.
+- **ShoppingList:** stable ID, title, optional purpose/template/recurrence and completed/archived state.
+- **ShoppingEntry:** stable ID, list ID, description, requested amount/unit, checked status, optional price, optional item ID. Allow free-text entries with no Item relation.
+- **PurchaseRecord:** optional confirmed amount, price, date and destination item; do not confuse check-off with purchase/stock adjustment.
+- **Future Recipe/MealPlan:** separate optional domain rather than baked into inventory model. Link ingredients to catalog IDs only when explicitly matched. Consolidate repeated ingredients carefully by compatible units.
+
+### Settings and progressive disclosure
+Default simple view; optional controls reveal schedules, stock threshold, photos, purchase links, cost estimates, templates, barcode/QR, exports. Avoid global 'beginner vs pro' forks if contextual controls suffice. No surprise auto-sync or auto-deduct. Preserve manual correction, accessibility, clear errors and undo.
+
+### Eden hub reuse decision
+Reviewed templates/NEW_PROJECT_STARTER.md, DEVELOPMENT_TOOLKIT.md, starters/README.md, BRAND_IDENTITY.md on 2026-12-01. New-project starter is a briefing template, not runnable code. Web Starter v1.0 is tested/pinned but is browser-oriented, with localStorage suitable for non-sensitive single-tab data, not transactional shared business inventory. Do not copy it as a ready production Android database. Reuse documented safe persistence/backup and update/visual-QA patterns after reviewing original source and adapting for inventory. Native Android-first remains a tentative fit, not final technology approval. EPS branding remains separate from games, with existing standards and owner visual approval required.
+
+### Research snapshot (2026-12-01)
+- Grocy: https://grocy.info/ — self-hosted stock, shopping and recipes; optional feature visibility suggests progressive disclosure.
+- AnyList: https://www.anylist.com/meal-planning — recipes, meal calendar, ingredient-to-list transfer; lightweight flow inspiration.
+- KitchenPal: https://kitchenpalapp.com/en/ — pantry, barcode, shopping, meal planning; consider scanning as optional rather than required.
+These establish comparable functionality but not an exhaustive market assessment or validated business demand. Do not copy art, proprietary UI or code.
+
+### First prototype usability checks
+- From first launch to a three-item quick list without account, network or inventory setup.
+- Build a reusable essentials template; generate a current list and skip a staple without modifying template.
+- Add an inventory item with just a name; optionally set stock and purchase cycle; see a clearly justified suggestion.
+- Finish a shopping trip offline; confirm restock separately and verify quantity history/undo.
+- Validate list persistence and upgrade/restore, especially free-text entries, photos and repeated templates.
+- Test narrow/small phones, large fonts, accessible touch targets, screen reader labels and long shopping lists.
+
+No new product repository, code, build or publication established by this update.
