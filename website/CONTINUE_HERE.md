@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M40 — Final acceptance evidence and live discovery audit correction (2026-11-30 ET)
+
+Exact About revision 503b19dc905948ab8095cef44a40bb59608e8e6d deployed successfully (Cloudflare 6392beb3-31d5-401d-a742-e9374d231222, 2026-12-01T03:38:05.671946Z). Browser run 46569929332 job 142378254234 logs: 96 general + 55 focused cases, zero failures. Integrity run 46569929397 job 142378254520: 12 tests passed, 16 pages, 215 local references, zero errors. Scheduled devlog run 46562149500 job 142352047222: 23 tests passed, no failed feeds, no changed site files, snapshot unchanged (15-page pre-About revision). Earlier live audit 46557244810 job 142335304997 passed all 30 HTML route/alias requests but sitemap.xml and robots.txt returned HTTP 403; no current 32-route live pass claimed. Discovered discovery file requests used default Python user agent unlike HTML checks. Audit-only correction 2d791e0cf2370179b179d3898aa2207c6356ebd1 uses same explicit QA user agent and logs successful byte equality. This is a hypothesis, not confirmed root cause; inspect exact rerun before any hosting changes. No public source change. Owner visual review remains pending. Transition to maintenance after live evidence or explicitly documented unresolved limitation; no new features.
+
 ## WEB-M39 — Dedicated personal About page (2026-11-30 ET)
 
 Owner requested separate About route. Move existing personal introduction, wife playtesting credit and all ten principles to about.html, openly visible with existing styling and modest scoped readability rules. Homepage retains brief About link and legacy anchors; nav/footer target separate page. Public sitemap updated atomically; no new scripts or dependencies. Existing general browser and live audit discover pages dynamically, focused theme coverage expanded to About. WEB-M37 exact push CI confirmed success (integrity 46567756062, browser 46567756145) via GitHub REST workflow collection; latest About revision CI/deployment and visual acceptance pending. No product, storefront or hosting settings changed.
