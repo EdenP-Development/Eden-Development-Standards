@@ -2,7 +2,7 @@
 
 ## WEB-M37 — Context-driven public presentation (2026-11-30 ET)
 
-Owner emphasizes METT-TC as an internal analogy: adapt execution to objective, circumstances, audience, risk and resources. Consistent values do not require identical treatments, layouts, documentation or testing depth. Choose what fits, when it fits and why; preserve mandatory safeguards. The public Ten Principles of Eden retain the approved names and motto, with concise personal wording and a flexible introduction. Keep them optional within About rather than creating a new route or uniform content requirement. Do not turn principles into corporate branding or a rigid checklist.
+Owner emphasizes METT-TC as an internal analogy: adapt execution to objective, circumstances, audience, risk and resources. Consistent values do not require identical treatments, layouts, documentation or testing depth. Choose what fits, when it fits and why; preserve mandatory safeguards. The public Ten Principles of Eden retain the approved names and motto, with concise personal wording and a flexible introduction. Present them on the dedicated About page (WEB-M39 owner-approved); keep the homepage concise and avoid uniform content requirements. Do not turn principles into corporate branding or a rigid checklist.
 
 ## WEB-M36 — Independent creator voice (owner direction, 2026-11-30 ET)
 

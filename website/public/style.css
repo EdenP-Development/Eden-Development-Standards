@@ -207,3 +207,6 @@ main #help p{margin:.7rem 0}
 :is(.landing,.spudacus,.gridmates-hub) .hero .intro{margin-bottom:0}
 .landing .brand-door{border-top:3px solid #426c4d}.landing .software-door{border-top-color:#78550b}.landing .designs-door{border-top-color:#69427e}
 @media(max-width:600px){:is(.landing,.spudacus,.gridmates-hub) .cards{grid-template-columns:1fr}:is(.landing,.spudacus,.gridmates-hub) .hero{border-radius:12px}.landing .brand-copy{padding:1rem}}
+
+/* WEB-M39: readable personal philosophy, no additional layout dependencies. */
+.about-page main{max-width:850px}.about-page #principles ol{padding-inline-start:1.6rem}.about-page #principles li{padding-inline-start:.35rem;margin-block:0 1rem}.about-page #principles li strong{display:block}.about-page #principles>p:last-child{border-top:1px solid #dedfd8;padding-top:1rem}

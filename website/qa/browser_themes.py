@@ -6,7 +6,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1] / "public"
-PAGES = ("sudoku","word-search","grid-hunt","crossroads","sector-rebound","the-last-taters","operation-phosphor","spudacus","gridmates","index")
+PAGES = ("sudoku","word-search","grid-hunt","crossroads","sector-rebound","the-last-taters","operation-phosphor","spudacus","gridmates","index","about")
 EMBEDS = {
     "sudoku": ("itch-load","itch-widget","https://itch.io/embed/5384398"),
 }
