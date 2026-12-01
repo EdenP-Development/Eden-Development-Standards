@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M31B — Owner mobile embed visual acceptance and player polish (2026-11-30)
+
+Owner supplied four production screenshots showing Taters Alpha 0.12 and Phosphor v1.5 expanded with rendered main menus and collapsed views. Both embed visuals accepted at observed viewport; fullscreen control visible, actual fullscreen, touch gameplay, save persistence and other viewports unverified. Screenshot reveals low contrast Phosphor notices. Refine both player sections with themed surfaces, readable notice text, shorter heading/instructions and frame borders; retain explicit load, direct fallback, original aspect ratios, save warning and existing embed IDs. No changes to game files or devlog markers. Owner reported Codex review quota exhausted; normal CI remains required and no Codex review claimed. Next verify production and automated tests, then assess broader website mobile layout and visual consistency.
+
 ## WEB-M31A — Owner-provided playable game embeds (2026-11-30)
 
 Owner dashboard screenshots confirm The Last Taters Alpha 0.12 upload 20890575 (1280x740, color d8d2b8) and Operation Phosphor v1.5 upload 19296585 (1024x560, color 0a0a0a); Phosphor project widget 4944868 also supplied but redundant storefront widget deferred. Publish official playable frames on existing production game pages with shared local loader, explicit activation, responsive aspect ratio, fullscreen where supported, close confirmation, direct itch.io fallback, save/storage caveat and privacy update. Preserve existing devlog markers and game files. Upload IDs are release-specific: check after future itch.io uploads and update website configuration when necessary. Production deployment, actual gameplay, fullscreen and cross-site save persistence not yet verified. No claim of shared save compatibility. Next owner test both live game pages and inspect CI; record observations. No separate preview deployment.

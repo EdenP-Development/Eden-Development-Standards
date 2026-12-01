@@ -131,3 +131,7 @@ main #help p{margin:.7rem 0}
 
 /* Optional playable itch.io frames */
 .itch-play{min-width:0;max-width:100%}.itch-play .action{border:0;font:inherit;font-weight:700;cursor:pointer}.itch-play .action[hidden]{display:none}.itch-play .action:focus-visible{outline:3px solid #8350aa;outline-offset:4px}.game-frame iframe{display:block;width:100%;height:auto;border:0;margin-top:1rem}.game-frame iframe:fullscreen{width:100%;height:100%;margin:0}
+
+/* WEB-M31B: themed player surfaces and readable notices. */
+.itch-play{padding:clamp(.85rem,2vw,1.5rem);border:1px solid var(--player-border);border-radius:14px;background:var(--player-surface);scroll-margin-top:1rem}
+.itch-play h2{margin-top:0;margin-bottom:.5rem}.itch-play p{margin:.55rem 0}.itch-play .player-release{font-weight:700;font-size:.875rem}.itch-play .actions{gap:.65rem;margin-top:1rem}.itch-play .notice{font-size:.9rem;color:var(--player-muted)}.itch-play #game-status:empty{display:none}.game-frame iframe{border:1px solid var(--player-border);border-radius:8px}.game-frame iframe:fullscreen{border:0;border-radius:0}.taters{--player-border:#d8c4a8;--player-surface:#fffaf0;--player-muted:#545d56}.phosphor{--player-border:#465b6a;--player-surface:#172633;--player-muted:#bdcbd5}.phosphor .notice{color:#bdcbd5}.phosphor .itch-play .action:focus-visible{outline-color:#9de2da}
