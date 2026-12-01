@@ -47,3 +47,8 @@ Owner explicitly confirmed all six final Cozy Puzzle library v0.1 tracks were ge
 
 ## Standalone game audio counterpart — 2026-11-30
 Sector Rebound is the designated first standalone context-aware soundtrack pilot. See [standalone game audio](../standalone-games/README.md). Reuse engineering lessons across pilots; do not require the shared puzzle library or Music Corner in standalone games. Proposed only; no change to GridMates acceptance or approved track scope.
+
+
+## Tabletop Strategy candidate intake — 2026-12-01
+
+First owner-retained audition candidate tabletop-01, Whimsy in the Woods, original Opus stereo 48 kHz M4A, 89.12 seconds, 1590559 bytes, SHA-256 df536c92c27ec5209003e584f75fb0b5b1131a102dafd6002496a2f365bc5684 independently computed from uploaded original. Manifest intake commit 8e8ed8def47cba3f7d336f6e73063a5764276c0f. Private owner-only Drive master folder established under existing Eden Practical archive; original uploaded and readback size/permissions matched, remote byte rehash pending. Private locators remain outside public hub. Suno generation/download dates, track-specific paid-plan entitlement, rights review and runtime derivative pending. Candidate rotation, not final approved theme or authorized distribution. Six-track Cozy Puzzle collection unchanged. Both Crossroads and Grid Hunt should reference shared manifest, not duplicate masters. Continue auditioning distinct complementary tracks.
