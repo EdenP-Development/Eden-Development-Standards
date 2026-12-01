@@ -549,3 +549,8 @@ Inspected APP_REGISTRY.json and open PR listings for eight active product repos.
 
 ## TAT-ART-MAT-01 — architectural art direction (2026-11-30)
 Commit 351e965c0632d880bcb8302a3f5a29cb858604ae establishes architectural art bible and original isolated woven shelter SVG study. Six technique families share existing camera/anchor/scale; visual approval and native-scale/Garden checks pending. All eleven latest technical CI runs failed without retrievable logs, suspected usage/billing restriction unconfirmed. Last verified 9fa8bc9; no runtime/save/public change. Next refine material silhouettes and UI wireframes independently of CI.
+
+
+## Crossroads BETA-VIS-01 — owner handset refinement (2026-11-30)
+
+Signed build 3002 remains known-good baseline; owner screenshots show physical Solo completion and identify undersized board elements. [Draft PR #125](https://github.com/EdenP-Development/GridMates-Crossroads/pull/125) from frozen source f994093 begins visual-only refinement at fe20ba0: enlarged board elements and public short launcher label Crossroads, consistent with Sudoku and Word Search. Initial tuning unverified; camera/overlap/physical update tests pending. No feature expansion, signing identity change, merge or publication. [Active recovery](https://github.com/EdenP-Development/GridMates-Crossroads/blob/marketing/beta-1-media-kit/docs/BETA_1_CURRENT_RECOVERY.md). Stable Beta 1 then passive maintenance remains the owner goal.
