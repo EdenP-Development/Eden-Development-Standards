@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M30B — Official Sudoku storefront widget (2026-11-30)
+
+Owner dashboard screenshot supplies exact itch.io iframe https://itch.io/embed/5384398, 552x167, free with optional donations. Integrate on production Sudoku page with explicit activation, no vendor JS in parent, local loader, responsive max-width, direct storefront fallback and matching website privacy disclosure. No game files changed. Actual iframe rendering and narrow internal widget layout require owner/browser verification; production deployment pending at commit. Keep direct link if iframe fails. Next verify CI and production, then obtain official playable embed codes separately for Taters/Phosphor.
+
 ## WEB-M30A — Sudoku storefront entry (2026-11-30)
 
 Owner accepted link-only Redbubble outcome. Verified official itch.io widget documentation https://itch.io/docs/creators/widget and public Sudoku storefront https://sir-spudacus.itch.io/gridmates-sudoku lists Beta 3 ZIP, Android 8.0+, free with optional donations. Production Sudoku hero CTA clarified Android download and storefront-managed release instructions at a5afb835970d956daefdec9de57489733f36e3c5, exact readback verified. Existing devlog markers preserved. Actual numeric widget ID/generated iframe URL not yet retrieved; do not guess or confuse project ID with upload/devlog ID. Owner may provide official code using public Embed link or creator dashboard Widgets. Then integrate optional responsive iframe with direct fallback and update website privacy scope; test on existing production site per owner preference. Taters/Phosphor playable embeds are separate and require exact official generated URLs and storage compatibility review. No game file changes.

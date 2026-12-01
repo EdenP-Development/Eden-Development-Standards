@@ -125,3 +125,6 @@ main #help p{margin:.7rem 0}
 
 /* Designs storefront: preserve readable CTA contrast against the brand background. */
 .epd .action{background:#69427e;color:#fff}
+
+/* Optional itch.io storefront */
+.itch-download{max-width:65ch}.itch-download .action{border:0;font:inherit;font-weight:700;cursor:pointer}.itch-download .action:focus-visible{outline:3px solid #8350aa;outline-offset:4px}.itch-download iframe{display:block;width:100%;max-width:552px;height:167px;border:0;margin-top:1rem}
