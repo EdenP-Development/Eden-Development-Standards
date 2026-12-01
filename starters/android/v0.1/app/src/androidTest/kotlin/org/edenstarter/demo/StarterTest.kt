@@ -75,21 +75,60 @@ class StarterTest {
         waitText("Progress ready.")
         waitText("Foreground active.")
         val scenario = compose.activityRule.scenario
+        // Observe the actual activity lifecycle callbacks on the main thread.
+        // Avoid ActivityScenario's synthetic STARTED transition (a transient
+        // activity-monitor state on some emulator runs). Home is a real interruption.
+        val instrumentation = InstrumentationRegistry.getInstrumentation()
+        lateinit var activity: MainActivity
         var first = 0L
-        scenario.onActivity { first = requireNotNull(it.foregroundLease()) }
-        scenario.moveToState(Lifecycle.State.STARTED)
-        // Compose semantics are only exposed to this test runner when resumed.
-        // Inspect the actual gate on the Android main thread while paused.
         scenario.onActivity {
-            assertNull(it.foregroundLease())
-            assertFalse(it.acceptsForegroundLease(first))
+            activity = it
+            first = requireNotNull(it.foregroundLease())
         }
-        scenario.moveToState(Lifecycle.State.RESUMED)
-        scenario.onActivity {
-            val second = requireNotNull(it.foregroundLease())
-            assertNotEquals(first, second)
-            assertFalse(it.acceptsForegroundLease(first))
-            assertTrue(it.acceptsForegroundLease(second))
+        val paused = java.util.concurrent.CountDownLatch(1)
+        val resumed = java.util.concurrent.CountDownLatch(1)
+        val callbackFailure = java.util.concurrent.atomic.AtomicReference<Throwable?>()
+        var armed = false // main-thread only
+        val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
+            // Lifecycle ON_PAUSE is dispatched before Activity.onPause; post to
+            // the main queue to observe the gate after the callback completes.
+            if (armed && (event == Lifecycle.Event.ON_PAUSE || event == Lifecycle.Event.ON_RESUME)) {
+                android.os.Handler(android.os.Looper.getMainLooper()).post {
+                    try {
+                        if (event == Lifecycle.Event.ON_PAUSE) {
+                            assertNull(activity.foregroundLease())
+                            assertFalse(activity.acceptsForegroundLease(first))
+                        } else {
+                            val second = requireNotNull(activity.foregroundLease())
+                            assertNotEquals(first, second)
+                            assertFalse(activity.acceptsForegroundLease(first))
+                            assertTrue(activity.acceptsForegroundLease(second))
+                        }
+                    } catch (failure: Throwable) {
+                        callbackFailure.compareAndSet(null, failure)
+                    } finally {
+                        if (event == Lifecycle.Event.ON_PAUSE) paused.countDown() else resumed.countDown()
+                    }
+                }
+            }
+        }
+        // Add observer while resumed; ignore its initial synchronous catch-up.
+        instrumentation.runOnMainSync {
+            activity.lifecycle.addObserver(observer)
+            armed = true
+        }
+        instrumentation.waitForIdleSync()
+        try {
+            assertTrue(instrumentation.uiAutomation.performGlobalAction(
+                android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_HOME))
+            assertTrue("Activity did not pause", paused.await(15, java.util.concurrent.TimeUnit.SECONDS))
+            val intent = android.content.Intent(activity, MainActivity::class.java)
+                .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK or android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP)
+            instrumentation.targetContext.startActivity(intent)
+            assertTrue("Activity did not resume", resumed.await(15, java.util.concurrent.TimeUnit.SECONDS))
+            callbackFailure.get()?.let { throw AssertionError("Lifecycle gate assertion failed", it) }
+        } finally {
+            instrumentation.runOnMainSync { activity.lifecycle.removeObserver(observer) }
         }
         waitText("Foreground active.")
         compose.onNodeWithText("Add one").assertIsEnabled()
