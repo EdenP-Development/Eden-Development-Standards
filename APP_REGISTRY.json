@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths.",
   "apps": [
     {
@@ -1551,7 +1551,7 @@
         "previous_repository": "PlayerEden/Operation-Phosphor",
         "active_branch": "feature/mobile-menu-ux",
         "handoff_commit": "6e16ce9cdadc1865fe3eb065a746be7c54da310b",
-        "scope": "ownership, connector access, branches, historical Actions and artifact metadata verified; new CI and durable archive pending"
+        "scope": "Ownership, connector access, branches and historical Actions verified; new organization-context workflows started at 0a0bed5860b05fa2480d8dbad4e214c951958cef; results pending. Preview 32 durable recovery verified."
       },
       "current_development_preview": {
         "source": "d295004d6dbfc744ec7c6e5c254bfa03a01cd6ed",
@@ -1561,7 +1561,16 @@
         "archive_size_bytes": 3171419,
         "provider_archive_sha256": "3a671dd5617975cd1fa24180ababeecec5309000e70c5d062a52289a4df94e62",
         "apk_sha256": "b8a04e524a85d26ad0a71bc75a260f1ef0949e9544fa8e75648588eabc0268e1",
-        "scope": "product handoff APK hash; artifact metadata rechecked, independent durable archive pending; current runtime branding and upgrade tests incomplete"
+        "scope": "Original artifact independently preserved and recovered; runtime branding and current upgrade verification pending.",
+        "recovery": {
+          "status": "recovery_verified",
+          "date": "2026-12-01",
+          "archive_sha256": "3a671dd5617975cd1fa24180ababeecec5309000e70c5d062a52289a4df94e62",
+          "archive_size_bytes": 3171419,
+          "embedded_apk_sha256": "b8a04e524a85d26ad0a71bc75a260f1ef0949e9544fa8e75648588eabc0268e1",
+          "checks": "Original ZIP preserved in owner-private independent storage; complete retrieval, SHA256, ZIP CRC and embedded APK SHA256 matched. Private locator retained in owner conversation.",
+          "scope": "Archive recovery only; shared Preview signer, physical review and current save-update acceptance remain separate."
+        }
       }
     }
   ]
