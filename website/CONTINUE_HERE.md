@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M36 — Independent creator editorial pass (2026-11-30 ET)
+
+Reviewed visible copy on all 15 public pages. Owner wants a concise, natural, confident independent hobby developer voice; wife credited for playtesting and feedback, no corporate/team impression, no filler or AI-centric branding. Homepage c674fff89fa94154f92ceb173b65a77118e17822, support 1d6b5bc0773907d6c7213e4f744c5f9150e2d30c, privacy c2cf6c7a92520a58cddc4bfbf4a344df5e9ca658 and designs eec50901eee775037da6ec5c0433697cae09c357 updated. Other eleven pages retained because existing product-focused copy is already appropriate. No changes to links, feature claims, generated devlogs, game code, styles or hosting configuration. PUBLIC_UPDATE_CONTRACT.md records future voice guidance. No AI statement added to homepage; optional process wording only when relevant. Next verify exact revision CI/production and owner visual review; WEB-M35D push CI remains unverified. No final acceptance claimed.
+
 ## WEB-M35D — Playable removal deployment verified (2026-11-30 ET)
 
 Cloudflare production deployment f7d4c13d-e829-4cdd-8824-69005f47371b succeeded for exact removal commit ad1ab7761d1bf8a2b863689b309e570de5d08f5e at 2026-12-01T02:12:02.363605Z. Both current game pages retain direct itch.io links and generated devlog markers; privacy and maintenance contract readback confirmed. Combined commit status empty and available workflow lookup filters to pull-request runs, so push CI results are not established by this lookup. Earlier 140-case baseline is historical, not acceptance of the removal revision. Next inspect exact push runs in Actions and owner live view; no further feature expansion warranted. Later unrelated hub commits showed idle deployments at inspection; no failure inferred. No product, public source or hosting changes in this verification checkpoint.
