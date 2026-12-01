@@ -1,5 +1,20 @@
 # Public website maintenance contract
 
+## WEB-M35B — Maintaining the verified website baseline (2026-11-30 ET)
+
+Use the existing hub, Cloudflare Pages and itch.io. Do not create a new website repository or duplicate game downloads.
+
+| Public change | Required website action |
+|---|---|
+| New itch.io devlog | Existing six-hour synchronization handles the supported feeds; inspect failures only when needed. |
+| Sudoku update | Verify the same project storefront remains valid; review platform requirements and copy only if changed. |
+| New Taters or Phosphor playable release | Obtain the official Embed game code for the actual public upload; verify upload ID, dimensions and color. Update website/public/itch-play.js, matching release label in the game HTML and expected fixture URL in website/qa/browser_themes.py together. |
+| New merchandise | Existing Redbubble shop link needs no catalog edits. |
+| New game | Use existing game-page theme tokens and directory card conventions; choose colors and approved artwork appropriate to the actual game. Preserve accessibility and accurate availability. |
+| Product privacy/support change | Coordinate exact release evidence and approval under PRODUCT_PRIVACY_READINESS.md. |
+
+Keep external content optional and direct links available. Never assume embedded and direct itch.io saves are interchangeable. Preserve DEVLOG-NEWS generated blocks and cache ownership. Use existing integrity and browser checks (140 browser cases at the accepted baseline); inspect exact revision and Cloudflare deployment. Minor reversible visual updates may go straight to main per owner preference; isolate substantial or risky changes as appropriate. No mandatory Codex review until quota returns; document missing review. A live route check does not establish search-engine indexing, accessibility certification or gameplay/save compatibility.
+
 ## PORT-WEB-26 — Search discovery checkpoint
 
 PORT-WEB-26 (2026-11-28): Owner continued explicit search-discovery milestone. Atomic public commit e516472d3865db9e7f84108397d99c631eec9ed2 changes 15 page robots directives to index,follow, publishes exact staged sitemap and robots.txt in website/public, updates existing offline and live audits and makes live audit dispatch-only to avoid racing Cloudflare deployment. Commit diff and key-file readbacks verified. Integrity 46208831163 and browser 46208831182 in progress at inspection; production deployment, HTTP headers, live sitemap/routes and actual search inclusion remain unverified. Next verify existing CI and actual deployment, run live audit after deployment, then normal maintenance. No design, game, store, paid service or product privacy approval changes.

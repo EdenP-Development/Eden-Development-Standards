@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M35B — Release maintenance and final route check (2026-11-30)
+
+Added concise ongoing maintenance rules to PUBLIC_UPDATE_CONTRACT.md, including coordinated playable upload ID, release label and fixture updates, automatic devlogs, theme conventions and owner-directed proportionate staging. Existing live route audit was dispatch-only and connector has no dispatch action. Add a narrowly scoped push trigger for changes to the live audit workflow itself, retain manual dispatch, and run existing read-only checks against already deployed production. No public page, game, hosting configuration or storefront changes. Final owner visual review remains open. Check run logs; no live result claimed yet.
+
 ## WEB-M35A — Website automated acceptance baseline (2026-11-30 ET)
 
 Exact tested commit 625f9dda7d4a478747a53b528af89848de45a4ac: browser run 46549636178 job 142309325045 completed success, 90 general cases / zero failures and 50 focused theme/embed cases / zero failures, all seven games plus homepage and two directories covered by targeted tests. Integrity run 46549636109 success. Cloudflare confirms successful exact production deployments for hero refinement 3e12ce2 (7d5594e1-d95c-4046-a9ea-f085a7c68916) and directory refinement de1cc0f (e234fb93-b57b-442a-8d74-f272ff090f3a). Latest QA/docs and concurrent portfolio commits were queued at inspection; do not equate queued with deployed. Owner previously confirmed Sudoku widget and both playable menus on mobile, Redbubble link-only accepted. Baseline technically accepted within tested scope, not full WCAG conformance or game release approval. Final post-theme visual owner review, actual touch gameplay/fullscreen/save persistence remain open. No Codex review claimed. Maintenance: preserve theme and layout conventions, direct fallback links, explicit external activation, product-specific privacy separation and automatic devlog blocks. For new browser releases confirm official embed upload IDs; never assume a new upload is reflected automatically. No public content changed in this checkpoint.

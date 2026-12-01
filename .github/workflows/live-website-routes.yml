@@ -1,6 +1,11 @@
 name: Live website route verification
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/live-website-routes.yml'
+      - 'website/qa/audit_live.py'
 permissions:
   contents: read
 jobs:
