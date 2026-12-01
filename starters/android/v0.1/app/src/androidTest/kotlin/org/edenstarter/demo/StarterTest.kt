@@ -1,6 +1,10 @@
 package org.edenstarter.demo
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.assertIsOn
+import androidx.compose.ui.test.assertIsOff
+import androidx.lifecycle.Lifecycle
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
@@ -17,9 +21,10 @@ import org.junit.rules.RuleChain
 
 class StarterTest {
     private val file get() = File(InstrumentationRegistry.getInstrumentation().targetContext.filesDir,"progress.record")
+    private val prefsFile get() = File(file.parentFile,"preferences.record")
     private val clean = object : ExternalResource() {
-        override fun before() { AtomicFile(file).delete() }
-        override fun after() { AtomicFile(file).delete() }
+        override fun before() { AtomicFile(file).delete(); AtomicFile(prefsFile).delete() }
+        override fun after() { AtomicFile(file).delete(); AtomicFile(prefsFile).delete() }
     }
     private val compose = createAndroidComposeRule<MainActivity>()
     @get:Rule val rules = RuleChain.outerRule(clean).around(compose)
@@ -44,5 +49,41 @@ class StarterTest {
         waitText("Progress unavailable or not saved. Restart to retry; existing record was not reset.")
         compose.onNodeWithText("Add one").assertIsNotEnabled()
         assertArrayEquals(bytes,file.readBytes())
+    }
+    @Test fun preferencesPersistIndependentlyAcrossRecreation() {
+        waitText("Progress ready.")
+        waitText("Preferences ready.")
+        val toggle = compose.onNodeWithContentDescription("Reduce motion")
+        toggle.assertIsOff().performClick()
+        waitText("Preferences saved.")
+        toggle.assertIsOn()
+        compose.onNodeWithText("Count: 0").assertIsDisplayed()
+        compose.activityRule.scenario.recreate()
+        waitText("Preferences ready.")
+        toggle.assertIsOn()
+        compose.onNodeWithText("Count: 0").assertIsDisplayed()
+    }
+    @Test fun pauseAndResumeGate() {
+        waitText("Progress ready.")
+        waitText("Foreground active.")
+        compose.activityRule.scenario.moveToState(Lifecycle.State.STARTED)
+        waitText("Foreground paused.")
+        compose.onNodeWithText("Add one").assertIsNotEnabled()
+        compose.activityRule.scenario.moveToState(Lifecycle.State.RESUMED)
+        waitText("Foreground active.")
+        compose.onNodeWithText("Add one").assertIsEnabled()
+        compose.onNodeWithText("Count: 0").assertIsDisplayed()
+    }
+    @Test fun invalidPreferencesDoNotBlockProgress() {
+        waitText("Preferences ready.")
+        val raw = "bad preference record".toByteArray()
+        prefsFile.writeBytes(raw)
+        compose.activityRule.scenario.recreate()
+        waitText("Preferences unavailable or not saved.")
+        compose.onNodeWithContentDescription("Reduce motion").assertIsNotEnabled()
+        waitText("Progress ready.")
+        compose.onNodeWithText("Add one").assertIsEnabled().performClick()
+        waitText("Saved locally.")
+        assertArrayEquals(raw,prefsFile.readBytes())
     }
 }

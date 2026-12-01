@@ -28,7 +28,7 @@ jobs:
       - run: sdkmanager 'platforms;android-36' 'build-tools;35.0.0'
       - run: gradle --no-daemon :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug
       - name: Verify executed core tests
-        run: python scripts/verify_tests.py core/build/test-results/test 10
+        run: python scripts/verify_tests.py core/build/test-results/test 17
   emulator:
     needs: build
     runs-on: ubuntu-24.04
@@ -60,5 +60,5 @@ jobs:
           emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none
           disable-animations: true
           script: |
-            cd starters/android/v0.1 && gradle --no-daemon :app:connectedDebugAndroidTest && python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug 3
+            cd starters/android/v0.1 && gradle --no-daemon :app:connectedDebugAndroidTest && python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug 6
             cd "$GITHUB_WORKSPACE/starters/android/v0.1" && adb -s "$ANDROID_SERIAL" install -r app/build/outputs/apk/debug/app-debug.apk && EDEN_DISPOSABLE_CI=1 python scripts/cold_restart.py
