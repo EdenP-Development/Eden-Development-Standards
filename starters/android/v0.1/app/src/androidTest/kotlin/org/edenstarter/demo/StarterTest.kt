@@ -1,6 +1,10 @@
 package org.edenstarter.demo
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.assertHeightIsAtLeast
+import androidx.compose.ui.test.assertWidthIsAtLeast
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertIsOff
@@ -102,5 +106,11 @@ class StarterTest {
         compose.onNodeWithText("Add one").assertIsEnabled().performClick()
         waitText("Saved locally.")
         assertArrayEquals(raw,prefsFile.readBytes())
+    }
+    @Test fun nativeControlsHaveMinimumTargets() {
+        waitText("Progress ready.")
+        waitText("Preferences ready.")
+        compose.onNodeWithTag("progress-action").assertHeightIsAtLeast(48.dp)
+        compose.onNodeWithContentDescription("Reduce motion").assertHeightIsAtLeast(48.dp).assertWidthIsAtLeast(48.dp)
     }
 }

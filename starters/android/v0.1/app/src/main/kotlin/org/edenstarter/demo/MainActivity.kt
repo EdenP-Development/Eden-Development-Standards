@@ -4,16 +4,20 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import androidx.activity.ComponentActivity
+import androidx.activity.enableEdgeToEdge
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import org.edenstarter.core.*
 import java.io.File
@@ -133,27 +137,29 @@ class MainActivity : ComponentActivity() {
     }
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         load()
         loadPreferences()
         setContent {
             MaterialTheme {
                 Scaffold { padding ->
-                    Column(Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(24.dp),
-                        verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                        Text(stringResource(R.string.title), style = MaterialTheme.typography.headlineSmall)
+                    ResponsiveContent(Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding)) {
+                        Text(stringResource(R.string.title), modifier = Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineSmall)
                         if (!busy || writable) Text(stringResource(R.string.count, count))
-                        Button(onClick = ::increment, enabled = active && !busy && writable) {
+                        Button(onClick = ::increment, enabled = active && !busy && writable,
+                            modifier = Modifier.heightIn(min = 48.dp).testTag("progress-action")) {
                             Text(stringResource(R.string.increment))
                         }
-                        Text(stringResource(message))
+                        Text(stringResource(message), Modifier.semantics { liveRegion = LiveRegionMode.Polite })
                         HorizontalDivider()
-                        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        val motionLabel = stringResource(R.string.reduce_motion)
+                        Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
                             Text(stringResource(R.string.reduce_motion), Modifier.weight(1f))
                             Switch(checked = reduceMotion, onCheckedChange = ::changeMotion,
                                 enabled = active && !prefsBusy && prefsWritable,
-                                modifier = Modifier.semantics { contentDescription = "Reduce motion" })
+                                modifier = Modifier.sizeIn(minWidth = 48.dp, minHeight = 48.dp).semantics { contentDescription = motionLabel })
                         }
-                        Text(stringResource(prefsMessage))
+                        Text(stringResource(prefsMessage), Modifier.semantics { liveRegion = LiveRegionMode.Polite })
                         Text(stringResource(if (active) R.string.foreground_active else R.string.foreground_paused))
                     }
                 }
