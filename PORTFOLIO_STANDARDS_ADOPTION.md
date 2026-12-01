@@ -128,3 +128,19 @@ Supersedes the earlier Comms row: internal 10049 and isolated Preview 200038 ver
 
 ## The Last Taters — TAT-PORT-02B (2026-11-27)
 Standalone Spudacus browser game transferred to EdenP; seven branch heads, private visibility, repository ID and unchanged p8l/v16 game blob verified. [Project adoption mapping](https://github.com/EdenP-Development/the-last-taters/blob/dev/0.12-visual-prototype/docs/EDENP_INTEGRATION_ROADMAP.md). Shared release, save, branding, rights, privacy, support and recovery standards mapped, not fully implemented. EDT-08 baseline verification relevant now; EDT-01/02/03/09 subject to consumer review. Native PC and Play builds planned, not configured; no package ID, signing keys, physical acceptance or release. Historical P8n pending.
+
+## PORT-22E — Durable archive adoption matrix (2026-11-30)
+PORT-22D is the canonical prospective safeguard for all current and future products. The following is a central registry reconciliation, not a new byte verification or a claim that every product repository has adopted the handoff template. Existing product work remains authoritative.
+
+| Product | Recorded recovery point | Next normal adoption trigger / gap |
+| --- | --- | --- |
+| Sudoku | Beta 2 and Beta 3 original archives | Beta 4 candidate freeze; preserve accepted predecessor and candidate; confirm independent signer custody |
+| Word Search | Signed build 126 and QA evidence | On owner-directed resumption / next release freeze; retain original signed baseline |
+| Grid Hunt | QA596 development baseline | Next consolidated candidate; permanent-signed historical proof archive unresolved |
+| Crossroads | Signed build 3002 | Next accepted release or update; physical acceptance and original key recovery separate |
+| Sector Rebound | SR-HUB-17A disposable review | Consolidated signed beta freeze; debug preview is not production continuity |
+| The Last Taters | Alpha 0.12.1 maintenance review | Next browser release freeze; preserve exact distributed package and source/build refs; hosted bytes separate |
+| Eden Comms | Internal 10100 and 10119, selected identity evidence | Next security acceptance freeze; full acceptance evidence, physical and independent review remain separate; NO-SHIP |
+| Operation Phosphor | RC8 source accessible in GitHub, independent archive pending | Owner-directed resumption; preserve source, investigate historical executable, repair QA separately |
+
+The Town Was Fine remains an inventory placeholder outside this eight-product active preservation scope. Future projects inherit the safeguard when initialized. Adoption is central guidance available to each project when it reads the hub; individual repository integration is not automatically established. Track acknowledgment and actual recovery independently in existing handoffs/APP_REGISTRY.json; no additional tracker, forced release sequence or recurring audit. Independent original signing-key recovery remains an owner-controlled requirement. No changes to product source, keys, release approval, storage or storefronts in this checkpoint.
