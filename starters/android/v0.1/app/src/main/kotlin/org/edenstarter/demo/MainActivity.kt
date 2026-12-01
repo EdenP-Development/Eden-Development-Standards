@@ -42,6 +42,9 @@ class MainActivity : ComponentActivity() {
     private val main = Handler(Looper.getMainLooper())
     private val foreground = ForegroundGate()
     private var active by mutableStateOf(false)
+    // UI-thread observation of the real lifecycle gate, including while Compose is paused.
+    internal fun foregroundLease(): Long? = foreground.current()
+    internal fun acceptsForegroundLease(lease: Long): Boolean = foreground.accepts(lease)
     private var reduceMotion by mutableStateOf(false)
     private var prefsBusy by mutableStateOf(true)
     private var prefsWritable by mutableStateOf(false)

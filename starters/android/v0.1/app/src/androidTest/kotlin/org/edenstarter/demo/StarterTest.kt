@@ -16,6 +16,10 @@ import java.io.File
 import org.junit.Rule
 import org.junit.Test
 import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Assert.assertNotEquals
 import org.junit.rules.ExternalResource
 import org.junit.rules.RuleChain
 
@@ -66,10 +70,23 @@ class StarterTest {
     @Test fun pauseAndResumeGate() {
         waitText("Progress ready.")
         waitText("Foreground active.")
-        compose.activityRule.scenario.moveToState(Lifecycle.State.STARTED)
-        waitText("Foreground paused.")
-        compose.onNodeWithText("Add one").assertIsNotEnabled()
-        compose.activityRule.scenario.moveToState(Lifecycle.State.RESUMED)
+        val scenario = compose.activityRule.scenario
+        var first = 0L
+        scenario.onActivity { first = requireNotNull(it.foregroundLease()) }
+        scenario.moveToState(Lifecycle.State.STARTED)
+        // Compose semantics are only exposed to this test runner when resumed.
+        // Inspect the actual gate on the Android main thread while paused.
+        scenario.onActivity {
+            assertNull(it.foregroundLease())
+            assertFalse(it.acceptsForegroundLease(first))
+        }
+        scenario.moveToState(Lifecycle.State.RESUMED)
+        scenario.onActivity {
+            val second = requireNotNull(it.foregroundLease())
+            assertNotEquals(first, second)
+            assertFalse(it.acceptsForegroundLease(first))
+            assertTrue(it.acceptsForegroundLease(second))
+        }
         waitText("Foreground active.")
         compose.onNodeWithText("Add one").assertIsEnabled()
         compose.onNodeWithText("Count: 0").assertIsDisplayed()
