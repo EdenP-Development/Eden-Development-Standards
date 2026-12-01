@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M34C — Hero and responsive presentation (2026-11-30)
+
+Scoped CSS refinement across seven game pages: preserve theme tokens, artwork aspect ratios and existing content; expand illustrated hero covers within page bounds, reduce Sudoku wordmark size, constrain hero heading scale, improve card spacing and mobile stacking, give Sudoku widget panel full available width while retaining 552px iframe cap. Keep actual game embeds, scripts, privacy and generated news blocks unchanged. No new artwork or claim of exact palette match. Next verify exact-head CI and production deployment, then collection pages and targeted contrast/activation regression. Owner screenshot review remains pending.
+
 ## WEB-M34B — Theme rollout verified (2026-11-30)
 
 Previous tool-call limit occurred after successful theme commit f0ec48d3836cfcfb799bff2ba32c216956dd12c6; exact head and CSS readback confirmed. Integrity run 46546254598 job 142297656073 success: 12 unit tests, 15 pages, 208 local references, zero errors. Browser run 46546254573 job 142297655842 success. Cloudflare exact production deployment c4d01168-fe1f-452f-b7ef-a88e64a83a70 completed success 2026-12-01 00:34:19 UTC. Seven scoped game themes deployed. Existing browser checks do not establish exact in-game palette match or complete contrast compliance; new owner screenshots and targeted theme verification still needed. Next M34C artwork/hero presentation, M34D mobile sizing/navigation, M34E collection/main page consistency, M34F targeted accessibility and embed regression. Preserve auto devlogs and existing embed configuration. No Codex review claimed.

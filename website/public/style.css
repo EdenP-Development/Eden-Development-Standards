@@ -162,3 +162,28 @@ main #help p{margin:.7rem 0}
 .game-page.phosphor .hero{border-top:3px solid var(--game-accent)}
 .game-page.sr .hero{border-top:3px solid var(--game-accent)}
 @media(max-width:600px){.game-page .hero,.game-page .ws-hero,.game-page .gh-hero{border-radius:12px}.game-page .actions{gap:.5rem}.game-page nav{max-width:100%}}
+
+/* WEB-M34C: compact artwork-led game introductions; preserve original art ratios. */
+.game-page main{padding-block:clamp(1rem,2.5vw,2rem)}
+.game-page .hero{padding-block:clamp(1rem,2.5vw,1.75rem)}
+.game-page .hero h1,.game-page .ws-hero h1,.game-page .gh-hero h1{font-size:clamp(1.85rem,4.5vw,3.25rem);line-height:1.12;text-wrap:balance}
+.game-page .hero .intro{margin:.65rem 0}
+.game-page .hero .cover{max-width:none;margin:1rem 0}
+.game-page .hero .cover img{border:1px solid var(--game-border);border-radius:12px}
+.game-page.sudoku-theme .wordmark{width:min(100%,250px)}
+.game-page .hero .actions{margin-top:1rem}
+.game-page .hero .notice{margin-bottom:0}
+.game-page .itch-download{max-width:100%}
+.game-page .itch-download p{max-width:70ch}
+.game-page .itch-download h2{margin-top:0}
+.game-page .ws-hero>*,.game-page .gh-hero>*{min-width:0}
+.game-page .ws-hero figure{margin:0}
+.game-page .gh-hero img{object-fit:contain}
+.game-page .cards{gap:clamp(.75rem,1.5vw,1rem)}
+.game-page .card{padding:clamp(.85rem,2vw,1.2rem)}
+.game-page .card p:last-child{margin-bottom:0}
+.game-page .devlog-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.game-page .devlog-list li{padding:.85rem}
+.game-page .devlog-list li a{align-items:flex-start}
+@media(min-width:800px){.game-page.sudoku-theme .hero .cover,.game-page.cr .hero .cover,.game-page.sr .hero .cover{max-width:900px}.game-page .ws-hero{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+@media(max-width:600px){.game-page header{align-items:flex-start;gap:.25rem}.game-page header .brand{min-height:44px}.game-page nav{gap:.15rem .75rem}.game-page nav a{min-height:44px}.game-page .hero .cover img{border-radius:8px}.game-page .hero .actions{align-items:stretch}.game-page .ws-hero figure img{max-width:min(100%,220px)}.game-page .itch-play{padding:.85rem}.game-page .itch-play .actions{gap:.5rem}.game-page .cards,.game-page .devlog-list{grid-template-columns:1fr}}
