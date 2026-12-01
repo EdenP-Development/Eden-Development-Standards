@@ -1,0 +1,23 @@
+# Eden Web Starter v1.0 — stable CI baseline
+
+PORT-29. Stable adoption label for the exact tested v0.1 implementation; no duplicate source tree, runtime rewrite, schema migration or automatic upgrade. Generated manifests intentionally retain implementation ID eden-web/0.1.
+
+**Pinned source:** [9ac0807](https://github.com/EdenP-Development/Eden-Development-Standards/tree/9ac08079cf8dd76f67fcf2185fd81d8d6ab762ee/starters/web/v0.1). [CI evidence](https://github.com/EdenP-Development/Eden-Development-Standards/actions/runs/46588483718): 40 Node tests and 12 Chromium tests passed. [Baseline receipt](web-v1.0.json) records Git blob identities for every starter file and workflow at the tested revision. Current main matched that scoped tree at promotion.
+
+## Start a project
+1. Complete the new-project brief; choose web only if appropriate.
+2. Clone the hub or obtain the pinned source. In the pinned starter directory with Node 22 run:
+   ```sh
+   node init.mjs "My Game" my-game ../my-game viewport input
+   ```
+   Destination must not exist. Select optional save-transfer, viewport, input, audio as needed.
+3. In the generated directory run `node --test tests/*.test.mjs` and `python -m http.server 8000 --bind 127.0.0.1`; open http://localhost:8000. Replace the demonstration with the product's design.
+4. Record the pinned source commit and baseline label in the product handoff. Retain initial fingerprints, establish actual product tests, review rights and choose assets separately from the creative catalog.
+
+Core storage/settings/lifecycle; optional portable-save codec, viewport, input and audio. The proving ground stays in the hub. No accounts, runtime dependencies, automatic asset import, repo creation, signing or publication.
+
+## Acceptance and limits
+Node tests include independent generated-project subprocess runs (minimal 7, full 36). Chromium tests cover the original shell (5), integrated proving ground (4), and independent generated shells (3). Optional modules are not activated automatically in generated shells. Actual browser media playback uses a synthetic tone; no listening-quality or physical device claim. Same-origin namespaces prevent accidental collisions, not malicious access. Local storage is for non-sensitive single-tab data; no transaction, authenticated backup or universal migration guarantees. Consumer-specific validation, interruption handling, accessibility, rights and release checks remain required. Windows local execution and physical devices remain untested.
+
+## Maintenance
+Keep this receipt immutable; later releases reference new exact tested commits. Fix reproducible defects and add capabilities when a named consumer requires them. No forced adoption across existing products. Loading/restoring state must not itself award progression (PORT-27A regression). No new product created here.

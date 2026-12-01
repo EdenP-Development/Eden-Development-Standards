@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "release": "eden-web-starter/1.0",
+  "implementation": "eden-web/0.1",
+  "status": "stable_ci_baseline",
+  "source_commit": "9ac08079cf8dd76f67fcf2185fd81d8d6ab762ee",
+  "workflow_run": 46588483718,
+  "engineering": {
+    "tests": 40,
+    "passed": 40
+  },
+  "browser": {
+    "tests": 12,
+    "passed": 12
+  },
+  "files": [
+    {
+      "path": ".github/workflows/eden-web-starter.yml",
+      "sha": "1c72742aaf4482686b35e92bd03644708b62e2bc"
+    },
+    {
+      "path": "starters/web/v0.1/README.md",
+      "sha": "cb0367085f0bb65f88f047c3dead90f74a874b9c"
+    },
+    {
+      "path": "starters/web/v0.1/assets/README.md",
+      "sha": "55d54a87b80a00a6fec1f691441f991991f18dc5"
+    },
+    {
+      "path": "starters/web/v0.1/index.html",
+      "sha": "75cea2c74fb214181d28b7f625b7a6d00acd7965"
+    },
+    {
+      "path": "starters/web/v0.1/init.mjs",
+      "sha": "e1adcda790435105731ce3806ad51a079cc1867a"
+    },
+    {
+      "path": "starters/web/v0.1/proving/index.html",
+      "sha": "9d133e98370d3b9ae26813f1ca8b51f2896b3bfb"
+    },
+    {
+      "path": "starters/web/v0.1/proving/main.mjs",
+      "sha": "bd4a455ffd1aa972e8a97946366b00d75b0a8a3e"
+    },
+    {
+      "path": "starters/web/v0.1/src/audio.mjs",
+      "sha": "0a96866200bb1c20a4d21fdaf0674dfae40039d6"
+    },
+    {
+      "path": "starters/web/v0.1/src/input.mjs",
+      "sha": "07375847d18198f2928ffb6c370dc540ee21cb81"
+    },
+    {
+      "path": "starters/web/v0.1/src/lifecycle.mjs",
+      "sha": "9e88767e31f3e32da74ba0541b3447292ab4b4d6"
+    },
+    {
+      "path": "starters/web/v0.1/src/main.mjs",
+      "sha": "bb3801b2411aa3592e505183774726c0ca33f5f9"
+    },
+    {
+      "path": "starters/web/v0.1/src/save-transfer.mjs",
+      "sha": "3f6d392a276e8d5f7ea0c5954033c2d29b4786b5"
+    },
+    {
+      "path": "starters/web/v0.1/src/settings.mjs",
+      "sha": "6dea1b72dc15244d12c87521356f1866cb632f8c"
+    },
+    {
+      "path": "starters/web/v0.1/src/storage.mjs",
+      "sha": "2dd3c61f35eb6666df8d8f50e3ccc6554d2a5e07"
+    },
+    {
+      "path": "starters/web/v0.1/src/viewport.mjs",
+      "sha": "6edee36ce8d45b95d0250b635b6ccb76a9ed8138"
+    },
+    {
+      "path": "starters/web/v0.1/styles/main.css",
+      "sha": "b8e631534e5dce00fb5cf75ad0b9d747538ba82a"
+    },
+    {
+      "path": "starters/web/v0.1/tests/audio.test.mjs",
+      "sha": "515aebf3611d59ec0c562f998e7c471dbed8692f"
+    },
+    {
+      "path": "starters/web/v0.1/tests/browser_test.py",
+      "sha": "66c74b71b9bde8f6f66c44b2dd3f036823d3b653"
+    },
+    {
+      "path": "starters/web/v0.1/tests/foundation.test.mjs",
+      "sha": "b505828e48540192d09186cba5fa38a092f60a60"
+    },
+    {
+      "path": "starters/web/v0.1/tests/generated_browser_test.py",
+      "sha": "0e8c6acd2d3d97fac0fceef5f263baeb675efc75"
+    },
+    {
+      "path": "starters/web/v0.1/tests/initializer.test.mjs",
+      "sha": "d08bda4bdd2b0d9441d55864a87deec0054ddfe3"
+    },
+    {
+      "path": "starters/web/v0.1/tests/input.test.mjs",
+      "sha": "2fbff8be2f3feb6459b52bf9f48d4e79fb94f2ef"
+    },
+    {
+      "path": "starters/web/v0.1/tests/proving_test.py",
+      "sha": "783182a7f94f5a657e354c8f27e9c38b380c5106"
+    },
+    {
+      "path": "starters/web/v0.1/tests/save-transfer.test.mjs",
+      "sha": "4d906da920163911ab8fa8e79b405b65bb138d02"
+    },
+    {
+      "path": "starters/web/v0.1/tests/viewport.test.mjs",
+      "sha": "200b5e79779520878bc599ab588fc5e08683ad29"
+    }
+  ],
+  "limitations": [
+    "Physical devices and Windows local acceptance not executed",
+    "Optional modules selected but not automatically connected",
+    "Non-sensitive local storage, single-tab assumption",
+    "No production release or security certification"
+  ]
+}

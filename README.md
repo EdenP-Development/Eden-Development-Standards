@@ -126,3 +126,6 @@ Owner direction: standardize the groundwork, not the experience. Use [New-projec
 
 ## PORT-25B — Creative resource catalog (2026-11-30)
 [Creative Resource Library v0.1](creative/README.md) and [machine-readable catalog](creative/catalog.v0.1.json) index seven existing resource groups and twelve audio member IDs. New projects select appropriate resources instead of inheriting entire libraries. Canonical guides, rights, independent recovery and consumer acceptance remain authoritative. No new creative binaries or distribution authorized.
+
+## PORT-29 — Web Starter v1.0
+[Stable web starter adoption guide](starters/README.md) and [baseline receipt](starters/web-v1.0.json): 52/52 CI cases passed at the pinned implementation. Standalone local initialization, seven foundation modules and independent browser acceptance. Physical/Windows and product-specific checks remain separate. Future Android/Godot starters are not yet implemented.
