@@ -18,3 +18,6 @@ Executed work and verified evidence:
 Blockers / limitations / owner decisions needed:
 Next concrete action and deferred scope:
 For major releases or incidents, append an AAR: intended versus actual outcome; what worked; what did not; corrective action, owner and reusable lesson. Avoid duplicate reports; existing release receipts and handoffs suffice. Use the flexible one-third planning/two-thirds execution heuristic; mandatory gates remain binding.
+
+## Durable recovery checkpoint (PORT-22D)
+At candidate freeze, before distribution, or when an important artifact is nearing expiry, consult [Disaster recovery](../DISASTER_RECOVERY.md), [Release checklist](../RELEASE_CHECKLIST.md) and [Artifact recovery receipt](ARTIFACT_RECOVERY_RECEIPT.md). Review existing backups before duplicating work. Record only material changes: exact artifact/source/version/channel, actual expiration, archive SHA-256, independent storage and retrieval status, evidence link, unresolved gap and next action. Use the recommended seven-day expiry warning during normal handoffs; no recurring service implied. Keep private locators and keys out of public Git and chat. Signer recovery, physical upgrade and release approval remain separate. For routine iterations, reference the existing recovery receipt rather than create another report. No forced rebuild of paused projects.
