@@ -59,14 +59,14 @@ class BrowserTests(unittest.TestCase):
         self.page.evaluate("(raw) => localStorage.setItem('eden.web.demo.progress', raw)", raw)
         self.page.reload()
         self.page.get_by_role("button", name="Add one").click()
-        expect(self.page.get_by_role("status")).to_contain_text("Not saved")
+        expect(self.page.locator("#status")).to_contain_text("Not saved")
         self.assertEqual(self.page.evaluate("localStorage.getItem('eden.web.demo.progress')"), raw)
 
     def test_malformed_save_preserved(self):
         self.page.evaluate("localStorage.setItem('eden.web.demo.progress', 'broken')")
         self.page.reload()
         self.page.get_by_role("button", name="Add one").click()
-        expect(self.page.get_by_role("status")).to_contain_text("Not saved")
+        expect(self.page.locator("#status")).to_contain_text("Not saved")
         self.assertEqual(self.page.evaluate("localStorage.getItem('eden.web.demo.progress')"), "broken")
 
     def test_keyboard(self):
