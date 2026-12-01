@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## WEB-M38 — Consolidated production/source acceptance (2026-11-30 ET)
+
+Cloudflare production deployment 30d0af04-20b2-4c1f-b6a2-7875f05a7686 succeeded for exact homepage revision 128ab98a43359f0ee1eba5bf3749f2a5b2912ad8 at 2026-12-01T03:20:21.633958Z. All four WEB-M36 editorial revisions also show successful production deployments. Exact homepage readback confirms wife playtest credit and ten native disclosure list items. Current source checks confirm direct Taters/Phosphor itch links, their generated devlog markers, Sudoku widget and devlog markers, and singular support/privacy/design wording. No new public source or infrastructure changes. Push-triggered CI cannot be enumerated by available PR-only workflow lookup; combined status empty. Do not claim latest browser/integrity pass or actual live interactive rendering from source/deployment evidence. Remaining: inspect exact push CI and owner visual acceptance; otherwise ordinary maintenance only, no further features warranted. Historical 140-case baseline remains separate. Concurrent unrelated deployments idle at inspection, not failures.
+
 ## WEB-M37 — Public principles and context-driven presentation (2026-11-30 ET)
 
 Owner approved continuing with public-facing Ten Principles of Eden and emphasized METT-TC/context-dependent treatment. Homepage commit 128ab98a43359f0ee1eba5bf3749f2a5b2912ad8 adds native expandable How I work content inside existing About section, retaining all ten approved names and operating motto. Chose inline optional disclosure instead of separate page to avoid another route, sitemap and navigation maintenance. No scripts, assets, game changes or external requests added. Maintenance contract records proportional application, not uniform formatting or mandatory extra process. Source-level count verified before commit; exact production and automated browser/integrity verification still open for WEB-M36/M37 and prior push CI gap. Next inspect deployment and test results; owner visual review before closeout.
