@@ -123,4 +123,4 @@ Ship the simple inventory + shopping list vertical slice first. Implement generi
 First-use template is optional and reversible; initial views default to core functionality, with advanced controls progressively disclosed. Avoid proliferation of new apps or duplicating templates as separate codebases.
 
 ### Repository transfer
-Owner created a new personal Inventory repository but has not yet provided/verified its exact name or completed transfer. Do not assume transfer complete. Current hub document remains canonical discovery record until repository ownership and handoff are verified.
+GitHub repository search identified personal repo `PlayerEden/Eden-Inventory` on 2026-12-01. Transfer to `EdenP-Development` is not yet verified; no edits made to the personal repository. Current hub document remains canonical discovery record until repository ownership and handoff are verified. Current hub document remains canonical discovery record until repository ownership and handoff are verified.
