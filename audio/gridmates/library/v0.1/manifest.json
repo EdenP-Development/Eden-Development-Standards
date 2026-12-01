@@ -281,6 +281,29 @@
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
       "selection": "owner_submitted_for_audition"
+    },
+    {
+      "id": "tabletop-04",
+      "revision": "0.1",
+      "family": "tabletop-strategy",
+      "title": "Cozy Woodland Path",
+      "role": "rotation_candidate",
+      "duration_seconds": 149.92,
+      "master": {
+        "format": "Opus stereo 48 kHz M4A",
+        "bytes": 2841107,
+        "sha256": "7886d13ca7acf5b610ea6ed0b6430ed0c085ea860e98c8feb8c0b5045d24034d"
+      },
+      "runtime": null,
+      "provenance": {
+        "provider": "Suno",
+        "generation_date": null,
+        "download_date": null,
+        "track_specific_entitlement": "owner_confirmed_suno_pro_2026-12-01"
+      },
+      "rights": "owner_attested_pending_publication_review",
+      "distribution_authorized": false,
+      "selection": "owner_submitted_for_audition"
     }
   ],
   "effects": [
