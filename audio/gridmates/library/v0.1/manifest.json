@@ -258,6 +258,29 @@
       "rights": "owner_attested_pending_publication_review",
       "distribution_authorized": false,
       "selection": "owner_submitted_for_audition"
+    },
+    {
+      "id": "tabletop-03",
+      "revision": "0.1",
+      "family": "tabletop-strategy",
+      "title": "Race Across the Map",
+      "role": "rotation_candidate",
+      "duration_seconds": 150.6,
+      "master": {
+        "format": "Opus stereo 48 kHz M4A",
+        "bytes": 2831919,
+        "sha256": "2fecf24ce80ccc3aabff869dddc66f347ca8f12eb0fc6fdbf8ccd927e4012089"
+      },
+      "runtime": null,
+      "provenance": {
+        "provider": "Suno",
+        "generation_date": null,
+        "download_date": null,
+        "track_specific_entitlement": "owner_confirmed_suno_pro_2026-12-01"
+      },
+      "rights": "owner_attested_pending_publication_review",
+      "distribution_authorized": false,
+      "selection": "owner_submitted_for_audition"
     }
   ],
   "effects": [
