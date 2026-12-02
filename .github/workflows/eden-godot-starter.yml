@@ -37,5 +37,7 @@ jobs:
           godot --headless --path . --import 2>&1 | tee "$RUNNER_TEMP/godot-import.log"
           godot --headless --path . --script tests/foundation_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-tests.log"
           grep -Fx 'EDEN_GODOT_TESTS passed=7 failed=0' "$RUNNER_TEMP/godot-tests.log"
+          EDEN_DISPOSABLE_CI=1 godot --headless --path . --script tests/storage_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-storage.log"
+          grep -Fx 'EDEN_GODOT_STORAGE passed=10 failed=0' "$RUNNER_TEMP/godot-storage.log"
           godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/godot-launch.log"
-          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,launch}.log; then exit 1; fi
+          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,launch}.log; then exit 1; fi
