@@ -1,4 +1,6 @@
-# Eden Web Starter v1.0 — stable CI baseline
+# Eden project starters
+
+## Web Starter v1.0 — stable CI baseline
 
 PORT-29. Stable adoption label for the exact tested v0.1 implementation; no duplicate source tree, runtime rewrite, schema migration or automatic upgrade. Generated manifests intentionally retain implementation ID eden-web/0.1.
 
@@ -21,3 +23,23 @@ Node tests include independent generated-project subprocess runs (minimal 7, ful
 
 ## Maintenance
 Keep this receipt immutable; later releases reference new exact tested commits. Fix reproducible defects and add capabilities when a named consumer requires them. No forced adoption across existing products. Loading/restoring state must not itself award progression (PORT-27A regression). No new product created here.
+
+## Android Starter v1.0 — stable CI baseline (PORT-33)
+
+Stable adoption label for the exact tested v0.1 implementation; generated manifests intentionally retain eden-android/0.1. No source duplication, automatic upgrade or forced adoption.
+
+[Pinned source](https://github.com/EdenP-Development/Eden-Development-Standards/tree/7325ef229eb002d0e883fd01aead3a758c24109b/starters/android/v0.1) · [CI evidence](https://github.com/EdenP-Development/Eden-Development-Standards/actions/runs/46773905764) · [Baseline receipt](android-v1.0.json). All 35 scoped source/workflow blobs matched current main at promotion. 108 verification cases passed across original foundation, initializer and two independent generated applications (including three cold restarts); counts include repeated suites in independent configurations, not 108 unique test methods.
+
+### Start a native project
+Use Node 22 in the pinned Android starter directory:
+```sh
+node init.mjs "My App" org.example.myapp ../my-app
+node init.mjs "My Game" org.example.mygame ../my-game audio
+```
+Examples only; select a unique product-owned package and a nonexistent destination. Generated source is independent; no hub runtime dependency. Use installed Gradle 8.11.1, JDK 17, SDK 36 and build-tools 35.0.0; follow generated README and handoff. Record pinned source and baseline label. Choose product design, assets and signing separately. Tests reset disposable debug records; never run against valued data.
+
+### Scope and limits
+Core local persistence, preferences, foreground leases, responsive form/menu content; optional local audio controller and adapter. Separate progress/preferences, strict bounded records, actual force-stop persistence, verified native media with a test-only synthetic tone. Generated APK identity/label and fixture isolation checked. Audio not automatically wired; consumer owns focus, resource lifecycle and persistence. No bundled wrapper, generated CI workflow, credentials, imported creative assets or publication. Single-owner non-sensitive records; no encryption, migration, power-loss or signed-upgrade guarantee. Linux CI and API 36 emulator only; Windows, physical devices, tablet/TalkBack and product release acceptance separate. Stable does not mean store-ready or certified secure.
+
+Maintain pinned receipt unchanged; new revisions require new evidence. Fix concrete defects and adopt modules according to product need.
+

@@ -132,3 +132,6 @@ Owner direction: standardize the groundwork, not the experience. Use [New-projec
 
 ## PORT-29 — Web Starter v1.0
 [Stable web starter adoption guide](starters/README.md) and [baseline receipt](starters/web-v1.0.json): 52/52 CI cases passed at the pinned implementation. Standalone local initialization, seven foundation modules and independent browser acceptance. Physical/Windows and product-specific checks remain separate. Future Android/Godot starters are not yet implemented.
+
+## PORT-33 — Stable Android project starter
+[Android Starter v1.0 adoption guide](starters/README.md#android-starter-v10--stable-ci-baseline-port-33) and [baseline receipt](starters/android-v1.0.json) pin exact v0.1 source 7325ef229eb002d0e883fd01aead3a758c24109b; CI run 46773905764 passed all 108 verification cases, including independent minimal/full generation and native execution. Optional audio; no forced adoption. Windows, physical devices, release signing and consumer acceptance remain separate. Web and Android starters now stable within their documented CI scope; next platform work only as warranted.

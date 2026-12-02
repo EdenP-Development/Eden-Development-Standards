@@ -39,3 +39,5 @@ A new project is ready to develop when its product brief, technology choice, min
 Use the [creative resource catalog](../creative/README.md) for optional resource discovery. Record selected IDs/revisions and local mapping; consult canonical manifests, verify rights and bytes, and retain distinct product identity. No automatic library import.
 
 For appropriate browser products, use the [stable Web Starter v1.0 adoption guide](../starters/README.md) and record its pinned source in the project handoff. Select only needed optional modules; replace the demo and validate the actual product. No engine mandate.
+
+For appropriate native Kotlin/Compose products, use the [Android Starter v1.0 adoption guide](../starters/README.md#android-starter-v10--stable-ci-baseline-port-33) and [pinned baseline receipt](../starters/android-v1.0.json). Select optional audio only when needed. Record the source revision; generated tests are for disposable debug fixtures. No automatic adoption or release readiness.

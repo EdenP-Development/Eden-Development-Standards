@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "release": "eden-android-starter/1.0",
+  "implementation": "eden-android/0.1",
+  "status": "stable_ci_baseline",
+  "source_commit": "7325ef229eb002d0e883fd01aead3a758c24109b",
+  "workflow_run": 46773905764,
+  "verification": {
+    "core": 25,
+    "instrumentation": 12,
+    "initializer": 5,
+    "cold_restart": 1,
+    "generated_minimal": {
+      "core": 17,
+      "instrumentation": 9,
+      "cold_restart": 1
+    },
+    "generated_full": {
+      "core": 25,
+      "instrumentation": 12,
+      "cold_restart": 1
+    },
+    "total": 108,
+    "passed": 108
+  },
+  "jobs": [
+    143094248216,
+    143095144270,
+    143095144343,
+    143095144397
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/eden-android-starter.yml",
+      "sha": "f31de3488d3924589f308522f5394be100bddcf4"
+    },
+    {
+      "path": "starters/android/v0.1/.gitignore",
+      "sha": "1e57cc220bc9ab601a47211d8952b13550ec8eec"
+    },
+    {
+      "path": "starters/android/v0.1/README.md",
+      "sha": "1a348dd31c40cddd03aea2bd2ac95e62d2642d7a"
+    },
+    {
+      "path": "starters/android/v0.1/app/build.gradle.kts",
+      "sha": "61bb5ecf1d4d07ed9f6596fe1dcd811f7e079ddd"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/androidTest/kotlin/org/edenstarter/demo/AtomicRecordTest.kt",
+      "sha": "3ee337b2f95d2efc054eb3023378be3e17f95fe7"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/androidTest/kotlin/org/edenstarter/demo/LocalAudioFactoryTest.kt",
+      "sha": "bb3442966565e226483059bbbbdd164a0fc5daf6"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/androidTest/kotlin/org/edenstarter/demo/NativePlaybackTest.kt",
+      "sha": "bcf4084dfb677587baf8d392570ed70236d3ecab"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/androidTest/kotlin/org/edenstarter/demo/ResponsiveContentTest.kt",
+      "sha": "245aef8be8300ee1c3b14bb461de5404f040b112"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/androidTest/kotlin/org/edenstarter/demo/StarterTest.kt",
+      "sha": "6c6d9d5e683b945461734053f21e1884c5e6a3df"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/androidTest/res/raw/starter_test_tone.wav",
+      "sha": "b3771f9b5be46f78ec9177907187ae2dcf8a3e8b"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/main/AndroidManifest.xml",
+      "sha": "7437cb1b62616275e2d832eb5bea70d835480297"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/main/kotlin/org/edenstarter/demo/AtomicRecordBackend.kt",
+      "sha": "3e913375001b3426a2dd509c0a039d9a608803c2"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/main/kotlin/org/edenstarter/demo/LocalAudioFactory.kt",
+      "sha": "6f37d31a8a772ec5dae3bfe051509d9bc9ddf79a"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/main/kotlin/org/edenstarter/demo/MainActivity.kt",
+      "sha": "f470513aa83fdbb6ea9eccabc6477cf19d173597"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/main/kotlin/org/edenstarter/demo/ResponsiveContent.kt",
+      "sha": "2038dcac5a78603e2e18cea2d30c15229eab2be6"
+    },
+    {
+      "path": "starters/android/v0.1/app/src/main/res/values/strings.xml",
+      "sha": "310ef5299d5aaa2b47d5b15804c6d6b62ddf65ad"
+    },
+    {
+      "path": "starters/android/v0.1/build.gradle.kts",
+      "sha": "0dc1874585f735c5e1b309de8f41ab07a9b0ae79"
+    },
+    {
+      "path": "starters/android/v0.1/core/build.gradle.kts",
+      "sha": "3bffed6f06e9f0ddf32b5835923da204f8704804"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/main/kotlin/org/edenstarter/core/AudioController.kt",
+      "sha": "10660c6883f6af342cf1b170078111ad7f6cf242"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/main/kotlin/org/edenstarter/core/Counter.kt",
+      "sha": "f93647614f5f006458a80bb91a30916e349f731e"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/main/kotlin/org/edenstarter/core/ForegroundGate.kt",
+      "sha": "4dccd47cbefff6d8ee8e9f01dd0532a8fa484ce0"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/main/kotlin/org/edenstarter/core/LocalStore.kt",
+      "sha": "31cb97466ccd91c2cc94d80f98bec615e06aa091"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/main/kotlin/org/edenstarter/core/Preferences.kt",
+      "sha": "eed707f5bddf8380989d34a3244ace0f450cd648"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/test/kotlin/org/edenstarter/core/AudioControllerTest.kt",
+      "sha": "ac1fde50c68e83588a23fb441145764ffbb98ebb"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/test/kotlin/org/edenstarter/core/CounterTest.kt",
+      "sha": "e168e6e5ecad01ec290074ce3a81b20446ca16f7"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/test/kotlin/org/edenstarter/core/ForegroundGateTest.kt",
+      "sha": "733157f29cef4ac313f5528e135689116766fa1a"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/test/kotlin/org/edenstarter/core/LocalStoreTest.kt",
+      "sha": "223f945b96c9f9d5314d9370ed8416725bf701be"
+    },
+    {
+      "path": "starters/android/v0.1/core/src/test/kotlin/org/edenstarter/core/PreferencesTest.kt",
+      "sha": "e86411166e10cf8712f4534068230df27393628e"
+    },
+    {
+      "path": "starters/android/v0.1/gradle.properties",
+      "sha": "ea76c66cfaa93a0681e87e4efd62e1befc60df27"
+    },
+    {
+      "path": "starters/android/v0.1/init.mjs",
+      "sha": "1a15e5803da98fb5bd1788797368cccb258b547e"
+    },
+    {
+      "path": "starters/android/v0.1/scripts/cold_restart.py",
+      "sha": "3af176d9e1430c97593f1e39bb3b267dfb12a1de"
+    },
+    {
+      "path": "starters/android/v0.1/scripts/verify_tests.py",
+      "sha": "a78d04df0456259db1945124374b28b7f40fd887"
+    },
+    {
+      "path": "starters/android/v0.1/settings.gradle.kts",
+      "sha": "801f770cf54617bdb4ea4405c6d824e50bd1dcbc"
+    },
+    {
+      "path": "starters/android/v0.1/tests/generated_acceptance.py",
+      "sha": "236b23030cb91648386fae3fc11203693dbfde3f"
+    },
+    {
+      "path": "starters/android/v0.1/tests/initializer.test.mjs",
+      "sha": "9c2391d064fc59e93a808cb2ef8258ba26165b8a"
+    }
+  ],
+  "limitations": [
+    "Linux CI and API 36 emulator only; Windows and physical-device acceptance not executed",
+    "Installed Gradle 8.11.1, JDK17, SDK36 and Node22; no bundled wrapper",
+    "Non-sensitive single-owner storage; no power-loss, upgrade, encryption or migration guarantee",
+    "Audio optional; caller owns focus, lifecycle integration and persistence",
+    "No production signing, release, security or store compliance certification"
+  ]
+}

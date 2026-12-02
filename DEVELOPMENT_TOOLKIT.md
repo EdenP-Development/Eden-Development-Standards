@@ -183,3 +183,6 @@ Use [PORT-22D disaster recovery](DISASTER_RECOVERY.md), [release checklist](RELE
 
 ## PORT-29 — Stable web project starter
 [Web Starter v1.0 adoption guide](starters/README.md) pins the exact v0.1 implementation at 9ac08079cf8dd76f67fcf2185fd81d8d6ab762ee; CI run 46588483718 passed 40 Node and 12 Chromium tests. Seven modules, independent project generator, integrated proving ground and standalone browser acceptance. No automatic adoption; physical/Windows and consumer-specific acceptance separate.
+
+## PORT-33 — Stable Android project starter
+[Android Starter v1.0 adoption guide](starters/README.md#android-starter-v10--stable-ci-baseline-port-33) and [baseline receipt](starters/android-v1.0.json) pin exact v0.1 source 7325ef229eb002d0e883fd01aead3a758c24109b; CI run 46773905764 passed all 108 verification cases, including independent minimal/full generation and native execution. Optional audio; no forced adoption. Windows, physical devices, release signing and consumer acceptance remain separate. Web and Android starters now stable within their documented CI scope; next platform work only as warranted.
