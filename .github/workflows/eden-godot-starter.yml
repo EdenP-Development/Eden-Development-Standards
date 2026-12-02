@@ -1,0 +1,41 @@
+name: Eden Godot Starter foundation
+on:
+  push:
+    paths: ['starters/godot/**', '.github/workflows/eden-godot-starter.yml']
+  pull_request:
+    paths: ['starters/godot/**', '.github/workflows/eden-godot-starter.yml']
+permissions:
+  contents: read
+jobs:
+  headless:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: starters/godot/v0.1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned Godot
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o godot.zip https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_linux.x86_64.zip
+          echo '02ec53d1cc7dbb9cc6355393c61b9ab43d1244751a124f10248a4802830788cd  godot.zip' | sha256sum -c -
+          unzip -q godot.zip
+          mkdir -p "$RUNNER_TEMP/eden-godot-bin"
+          mv Godot_v4.5.1-stable_linux.x86_64 "$RUNNER_TEMP/eden-godot-bin/godot"
+          chmod +x "$RUNNER_TEMP/eden-godot-bin/godot"
+          echo "$RUNNER_TEMP/eden-godot-bin" >> "$GITHUB_PATH"
+      - name: Import and execute actual engine tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot --version
+          export XDG_DATA_HOME="$RUNNER_TEMP/eden-godot-user-data"
+          godot --headless --path . --import 2>&1 | tee "$RUNNER_TEMP/godot-import.log"
+          godot --headless --path . --script tests/foundation_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-tests.log"
+          grep -Fx 'EDEN_GODOT_TESTS passed=7 failed=0' "$RUNNER_TEMP/godot-tests.log"
+          godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/godot-launch.log"
+          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,launch}.log; then exit 1; fi

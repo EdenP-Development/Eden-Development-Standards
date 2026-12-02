@@ -1,0 +1,7 @@
+.godot/
+build/
+exports/
+*.keystore
+*.jks
+.env
+export_presets.cfg
