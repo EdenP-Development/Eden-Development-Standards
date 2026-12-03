@@ -43,3 +43,17 @@ Core local persistence, preferences, foreground leases, responsive form/menu con
 
 Maintain pinned receipt unchanged; new revisions require new evidence. Fix concrete defects and adopt modules according to product need.
 
+## Godot Starter v1.0 — stable CI baseline (PORT-42)
+
+Stable adoption label for exact tested eden-godot/0.1 source; no duplicate tree or automatic upgrade. [Pinned source](https://github.com/EdenP-Development/Eden-Development-Standards/tree/64279d09ccafb04e4d85921bbc0c810c69839bb1/starters/godot/v0.1) · [CI evidence](https://github.com/EdenP-Development/Eden-Development-Standards/actions/runs/47203218935) · [Baseline receipt](godot-v1.0.json). All 27 scoped source/workflow blobs matched main at promotion. All 187 configured cases passed (77 hub, 48 minimal, 62 audio-enabled); repeated suites count separately by configuration. Source integrity and actual engine identity checks additional. Three independent-process restart gates passed.
+
+### Start an engine-native project
+Use Node 22 in the pinned starter directory:
+```sh
+node init.mjs "My Game" my-game ../my-game
+node init.mjs "My Audio Game" my-audio-game ../my-audio-game audio
+```
+Choose a unique project ID and nonexistent destination. Open generated project.godot with pinned Godot 4.5.1 stable (GDScript, Compatibility renderer), F5 to run. Record baseline/source revision in product handoff. Replace demonstration with distinct gameplay, presentation and assets. Follow generated README and pinned CI test procedure using fresh disposable user-data directory and explicit opt-in. No hub runtime dependency.
+
+### Scope and limits
+Core counter reference, bounded versioned local records, separate reduced-motion preferences, foreground leases, native action edges and optional-use viewport geometry; selectable native audio module. Generated minimal/full source trees have 19/21 files, respectively. Hub-only proving ground, generator and acceptance probes not copied. Audio not automatically connected; caller owns lifecycle, streams and preferences. No forced engine choice, exports, signing, external dependencies, creative import, repository creation or publication. Headless Linux acceptance does not establish graphical, Windows, physical input/audio, OS interruption or export readiness. Small non-sensitive single-owner records only; no concurrent writer, migration, encryption or power-loss guarantee. Product-specific gameplay, accessibility, rights and release acceptance remain separate. Maintain pinned receipt; new versions require fresh evidence.

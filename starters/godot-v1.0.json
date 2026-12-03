@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "release": "eden-godot-starter/1.0",
+  "implementation": "eden-godot/0.1",
+  "status": "stable_ci_baseline",
+  "source_commit": "64279d09ccafb04e4d85921bbc0c810c69839bb1",
+  "engine": "4.5.1-stable",
+  "engine_linux_x86_64_zip_sha256": "02ec53d1cc7dbb9cc6355393c61b9ab43d1244751a124f10248a4802830788cd",
+  "workflow_run": 47203218935,
+  "verification": {
+    "hub": {
+      "foundation": 7,
+      "storage": 10,
+      "persistence_integration": 2,
+      "lifecycle": 15,
+      "input_viewport": 14,
+      "audio": 14,
+      "proving": 10,
+      "initializer": 5,
+      "total": 77
+    },
+    "generated_minimal": {
+      "files": 19,
+      "cases": 48
+    },
+    "generated_full": {
+      "files": 21,
+      "cases": 62
+    },
+    "total": 187,
+    "passed": 187,
+    "cold_restarts": 3
+  },
+  "jobs": [
+    144600241145,
+    144600439535,
+    144600439610
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/eden-godot-starter.yml",
+      "sha": "a4aaefdde45ade2adf55ad9178783c499e4fffff"
+    },
+    {
+      "path": "starters/godot/v0.1/.gitignore",
+      "sha": "b0e568672dc38282a0f85eb445b0cf477639f324"
+    },
+    {
+      "path": "starters/godot/v0.1/README.md",
+      "sha": "a0a90a698f35b471b98948716abe489a64aa00ab"
+    },
+    {
+      "path": "starters/godot/v0.1/assets/README.md",
+      "sha": "2ff385166f239d48e96f3d4a37f078997c7be588"
+    },
+    {
+      "path": "starters/godot/v0.1/init.mjs",
+      "sha": "5e308da12e40a5da2b07eedc388259ab8185f089"
+    },
+    {
+      "path": "starters/godot/v0.1/project.godot",
+      "sha": "8afc0142bffb07f0932f6f691339600abab543fb"
+    },
+    {
+      "path": "starters/godot/v0.1/proving/proving.gd",
+      "sha": "946552d85af0a98754c4bf45b4dd9dad44972076"
+    },
+    {
+      "path": "starters/godot/v0.1/proving/proving.tscn",
+      "sha": "19f4cc9b6b3ce3652ef3c997e69555714069022c"
+    },
+    {
+      "path": "starters/godot/v0.1/scenes/main.gd",
+      "sha": "d2e593d54f708e73104bfca61af05e7e988e175e"
+    },
+    {
+      "path": "starters/godot/v0.1/scenes/main.tscn",
+      "sha": "903615e7a269aa284eab54d55a58c3e96df24a30"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/action_edges.gd",
+      "sha": "82771ffa6be31992a87302bc90f045cbfb9756c1"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/counter.gd",
+      "sha": "f05d1a853e87d7e5faccd07b1099a7bf0b383d5f"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/foreground_gate.gd",
+      "sha": "260ee9589031db8fd5c910d4bfffce60a1d86b20"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/local_audio.gd",
+      "sha": "b47670703556ded2739ca41cda873a36ea890e23"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/local_store.gd",
+      "sha": "58b68c4cf79133adb0f69f7515baa53e230271a9"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/preferences.gd",
+      "sha": "b9ac60b63fbeeba1089467db4edd29ca35dd155a"
+    },
+    {
+      "path": "starters/godot/v0.1/systems/viewport_fit.gd",
+      "sha": "8fc8452206f42d9da19d2a022ee84f22dff9a364"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/audio_test.gd",
+      "sha": "dabacd1e73ddd637af7714fad67ee3f5fa79d87c"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/foundation_test.gd",
+      "sha": "26b5edd0708b9ecfb157c50aff59d601061d9d53"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/generated_acceptance.py",
+      "sha": "938533168d177f0403e7248026476f5a6a4b9244"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/generated_identity.gd",
+      "sha": "f33dd939ef4a9563958ea525fbe6dc777cb521b7"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/initializer.test.mjs",
+      "sha": "fae92252039758047033d69756f6d305628ff1cb"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/input_test.gd",
+      "sha": "b80fe31db13d16274efd26c39f9ea02c00f9be9d"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/lifecycle_test.gd",
+      "sha": "8f0fcb839cc6b3a7e0804257e43e27c4335ea77b"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/proving_test.gd",
+      "sha": "429a02b0dd6174d596b8b9eab2d56a82e95a73c5"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/restart_test.gd",
+      "sha": "c6e65b6ba3dcbdb8d6974dd8a044501014d780e6"
+    },
+    {
+      "path": "starters/godot/v0.1/tests/storage_test.gd",
+      "sha": "1473271ec5f883b9965710589097af8c10585153"
+    }
+  ],
+  "limitations": [
+    "Linux headless engine only; Windows, graphical rendering, physical input/audio and exports unverified",
+    "Counts include repeated suites across configurations; source and identity gates additional",
+    "Small single-owner non-sensitive records; no concurrent writes, encryption, migrations or power-loss guarantee",
+    "Focus/pause tests use explicit notifications; no physical OS interruption claim",
+    "Optional audio not automatically integrated in generated demo; system accessibility detection and audio preference persistence absent",
+    "No production release, store, signing or security certification"
+  ]
+}

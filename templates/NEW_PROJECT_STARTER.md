@@ -41,3 +41,5 @@ Use the [creative resource catalog](../creative/README.md) for optional resource
 For appropriate browser products, use the [stable Web Starter v1.0 adoption guide](../starters/README.md) and record its pinned source in the project handoff. Select only needed optional modules; replace the demo and validate the actual product. No engine mandate.
 
 For appropriate native Kotlin/Compose products, use the [Android Starter v1.0 adoption guide](../starters/README.md#android-starter-v10--stable-ci-baseline-port-33) and [pinned baseline receipt](../starters/android-v1.0.json). Select optional audio only when needed. Record the source revision; generated tests are for disposable debug fixtures. No automatic adoption or release readiness.
+
+For suitable engine-native games, use the [Godot Starter v1.0 adoption guide](../starters/README.md#godot-starter-v10--stable-ci-baseline-port-42) and [pinned baseline receipt](../starters/godot-v1.0.json). Choose unique identity, select audio only when needed, retain exact source revision, and validate actual product behavior. No automatic migration or export readiness.
