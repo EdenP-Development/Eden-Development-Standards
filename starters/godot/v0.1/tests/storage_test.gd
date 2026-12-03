@@ -20,7 +20,7 @@ func validate(value: Variant) -> bool:
 	# JSON uses numbers; use a canonical decimal string for exact integer data.
 	if not value is String or not value.is_valid_int():
 		return false
-	var n := value.to_int()
+	var n: int = int(value)
 	return n >= 0 and n <= 2147483647 and str(n) == value
 
 func put(path: String, bytes: PackedByteArray) -> void:
