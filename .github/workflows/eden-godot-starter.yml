@@ -67,3 +67,97 @@ jobs:
           grep -Fx 'EDEN_GODOT_PROVING passed=10 failed=0' "$RUNNER_TEMP/godot-proving.log"
           godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/godot-launch.log"
           if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,write,read,invalid,lifecycle,input,audio,proving,launch}.log; then exit 1; fi
+  generated:
+    needs: headless
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: minimal
+            title: 'Independent Puzzles & Play'
+            project_id: independent-puzzles
+            modules: ''
+          - variant: full
+            title: 'Independent Audio Game'
+            project_id: independent-audio
+            modules: audio
+    defaults:
+      run:
+        working-directory: starters/godot/v0.1
+    env:
+      VARIANT: ${{ matrix.variant }}
+      PROJECT_TITLE: ${{ matrix.title }}
+      PROJECT_ID: ${{ matrix.project_id }}
+      MODULES: ${{ matrix.modules }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned Godot
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o godot.zip https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_linux.x86_64.zip
+          echo '02ec53d1cc7dbb9cc6355393c61b9ab43d1244751a124f10248a4802830788cd  godot.zip' | sha256sum -c -
+          unzip -q godot.zip
+          mkdir -p "$RUNNER_TEMP/eden-godot-bin"
+          mv Godot_v4.5.1-stable_linux.x86_64 "$RUNNER_TEMP/eden-godot-bin/godot"
+          chmod +x "$RUNNER_TEMP/eden-godot-bin/godot"
+          echo "$RUNNER_TEMP/eden-godot-bin" >> "$GITHUB_PATH"
+      - name: Generate and verify independent source
+        shell: bash
+        run: |
+          set -euo pipefail
+          generated="$RUNNER_TEMP/eden-generated-$VARIANT"
+          args=()
+          if [[ "$MODULES" == audio ]]; then args+=(audio); fi
+          node init.mjs "$PROJECT_TITLE" "$PROJECT_ID" "$generated" "${args[@]}"
+          python3 tests/generated_acceptance.py "$generated" "$VARIANT" "$PROJECT_TITLE" "$PROJECT_ID"
+          cp tests/generated_identity.gd "$RUNNER_TEMP/generated_identity.gd"
+          echo "GENERATED_DIR=$generated" >> "$GITHUB_ENV"
+      - name: Execute generated project outside hub
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GENERATED_DIR"
+          export XDG_DATA_HOME="$RUNNER_TEMP/generated-user-data"
+          export EDEN_DISPOSABLE_CI=1
+          godot --headless --path . --import 2>&1 | tee "$RUNNER_TEMP/generated-import.log"
+          godot --headless --path . --script "$RUNNER_TEMP/generated_identity.gd" -- "$PROJECT_TITLE" "eden-project-$PROJECT_ID" 2>&1 | tee "$RUNNER_TEMP/generated-identity.log"
+          grep -Fx "GENERATED_ENGINE_IDENTITY PASS: eden-project-$PROJECT_ID" "$RUNNER_TEMP/generated-identity.log"
+          run_suite() {
+            godot --headless --path . --script "tests/$1_test.gd" 2>&1 | tee "$RUNNER_TEMP/generated-$1.log"
+            grep -Fx "$2" "$RUNNER_TEMP/generated-$1.log"
+          }
+          run_suite foundation 'EDEN_GODOT_TESTS passed=7 failed=0'
+          run_suite storage 'EDEN_GODOT_STORAGE passed=10 failed=0'
+          godot --headless --path . --script tests/restart_test.gd -- write 2>&1 | tee "$RUNNER_TEMP/generated-write.log"
+          grep -Fx 'EDEN_GODOT_RESTART write PASS' "$RUNNER_TEMP/generated-write.log"
+          record="$XDG_DATA_HOME/eden-project-$PROJECT_ID/restart-test.record"
+          test -f "$record"
+          cp "$record" "$RUNNER_TEMP/generated-before.record"
+          godot --headless --path . --script tests/restart_test.gd -- read 2>&1 | tee "$RUNNER_TEMP/generated-read.log"
+          grep -Fx 'EDEN_GODOT_RESTART read PASS' "$RUNNER_TEMP/generated-read.log"
+          cmp "$record" "$RUNNER_TEMP/generated-before.record"
+          echo 'GENERATED_COLD_RESTART PASS: exact record unchanged'
+          rm -- "$record"
+          godot --headless --path . --script tests/restart_test.gd -- invalid 2>&1 | tee "$RUNNER_TEMP/generated-invalid.log"
+          grep -Fx 'EDEN_GODOT_RESTART invalid PASS' "$RUNNER_TEMP/generated-invalid.log"
+          run_suite lifecycle 'EDEN_GODOT_LIFECYCLE passed=15 failed=0'
+          run_suite input 'EDEN_GODOT_INPUT passed=14 failed=0'
+          if [[ "$MODULES" == audio ]]; then
+            run_suite audio 'EDEN_GODOT_AUDIO passed=14 failed=0'
+          fi
+          godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/generated-launch.log"
+          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/generated-*.log; then exit 1; fi
+          test ! -e "$XDG_DATA_HOME/eden-starter-demo"
+          if [[ "$MODULES" == audio ]]; then
+            echo 'GENERATED_ACCEPTANCE PASS: full 62/62'
+          else
+            echo 'GENERATED_ACCEPTANCE PASS: minimal 48/48'
+          fi
