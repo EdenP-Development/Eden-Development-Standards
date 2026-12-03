@@ -43,3 +43,13 @@ text = "Add one"
 layout_mode = 2
 horizontal_alignment = 1
 text = "Loading progress..."
+
+[node name="ReduceMotion" type="CheckButton" parent="Center/Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 48)
+text = "Reduce motion"
+
+[node name="PreferenceStatus" type="Label" parent="Center/Content"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Loading preferences..."

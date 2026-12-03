@@ -52,5 +52,7 @@ jobs:
           rm -- "$record"
           godot --headless --path . --script tests/restart_test.gd -- invalid 2>&1 | tee "$RUNNER_TEMP/godot-invalid.log"
           grep -Fx 'EDEN_GODOT_RESTART invalid PASS' "$RUNNER_TEMP/godot-invalid.log"
+          godot --headless --path . --script tests/lifecycle_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-lifecycle.log"
+          grep -Fx 'EDEN_GODOT_LIFECYCLE passed=15 failed=0' "$RUNNER_TEMP/godot-lifecycle.log"
           godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/godot-launch.log"
-          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,write,read,invalid,launch}.log; then exit 1; fi
+          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,write,read,invalid,lifecycle,launch}.log; then exit 1; fi
