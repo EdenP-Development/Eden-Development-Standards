@@ -58,5 +58,7 @@ jobs:
           grep -Fx 'EDEN_GODOT_INPUT passed=14 failed=0' "$RUNNER_TEMP/godot-input.log"
           godot --headless --path . --script tests/audio_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-audio.log"
           grep -Fx 'EDEN_GODOT_AUDIO passed=14 failed=0' "$RUNNER_TEMP/godot-audio.log"
+          godot --headless --path . --script tests/proving_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-proving.log"
+          grep -Fx 'EDEN_GODOT_PROVING passed=10 failed=0' "$RUNNER_TEMP/godot-proving.log"
           godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/godot-launch.log"
-          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,write,read,invalid,lifecycle,input,audio,launch}.log; then exit 1; fi
+          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,write,read,invalid,lifecycle,input,audio,proving,launch}.log; then exit 1; fi
