@@ -8,6 +8,8 @@ var counter := Counter.new()
 var preferences_path := "user://preferences.record"
 var preferences: RefCounted
 var gate := ForegroundGate.new()
+const ActionEdges = preload("res://systems/action_edges.gd")
+var action_edges := ActionEdges.new()
 var _focused := true
 var _resumed := true
 # Tests may select a separate fixture before adding the scene to the tree.
@@ -32,6 +34,7 @@ func _ready() -> void:
 	preferences = Preferences.new(preferences_path)
 	motion_toggle.toggled.connect(_set_motion)
 	gate.set_active(_focused and _resumed)
+	action_edges.set_active(gate.current() >= 0)
 	store = Store.new(record_path, 1, _validate)
 	increment_button.pressed.connect(_increment)
 	var result: Dictionary = store.read()
@@ -94,8 +97,21 @@ func _notification(what: int) -> void:
 		_:
 			return
 	gate.set_active(_focused and _resumed)
+	action_edges.set_active(gate.current() >= 0)
 	if is_node_ready():
 		_refresh()
 
+func _input(event: InputEvent) -> void:
+	# Observe releases even when controls consume the event. Only the dedicated
+	# demo key is handled here; ordinary native buttons keep their own semantics.
+	if event is InputEventKey and event.physical_keycode == KEY_I:
+		var source: String = "keyboard:i"
+		action_edges.feed(event, &"eden_demo_increment", source)
+		if action_edges.consume(&"eden_demo_increment") and is_node_ready():
+			_increment()
+			get_viewport().set_input_as_handled()
+
 func _exit_tree() -> void:
+	action_edges.set_active(false)
+	action_edges.reset()
 	gate.close()
