@@ -35,9 +35,22 @@ jobs:
           godot --version
           export XDG_DATA_HOME="$RUNNER_TEMP/eden-godot-user-data"
           godot --headless --path . --import 2>&1 | tee "$RUNNER_TEMP/godot-import.log"
-          godot --headless --path . --script tests/foundation_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-tests.log"
+          EDEN_DISPOSABLE_CI=1 godot --headless --path . --script tests/foundation_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-tests.log"
           grep -Fx 'EDEN_GODOT_TESTS passed=7 failed=0' "$RUNNER_TEMP/godot-tests.log"
           EDEN_DISPOSABLE_CI=1 godot --headless --path . --script tests/storage_test.gd 2>&1 | tee "$RUNNER_TEMP/godot-storage.log"
           grep -Fx 'EDEN_GODOT_STORAGE passed=10 failed=0' "$RUNNER_TEMP/godot-storage.log"
+          export EDEN_DISPOSABLE_CI=1
+          godot --headless --path . --script tests/restart_test.gd -- write 2>&1 | tee "$RUNNER_TEMP/godot-write.log"
+          grep -Fx 'EDEN_GODOT_RESTART write PASS' "$RUNNER_TEMP/godot-write.log"
+          record="$XDG_DATA_HOME/eden-starter-demo/restart-test.record"
+          test -f "$record"
+          cp "$record" "$RUNNER_TEMP/restart-before.record"
+          godot --headless --path . --script tests/restart_test.gd -- read 2>&1 | tee "$RUNNER_TEMP/godot-read.log"
+          grep -Fx 'EDEN_GODOT_RESTART read PASS' "$RUNNER_TEMP/godot-read.log"
+          cmp "$record" "$RUNNER_TEMP/restart-before.record"
+          echo 'COLD_RESTART PASS: independent process restored exact bytes'
+          rm -- "$record"
+          godot --headless --path . --script tests/restart_test.gd -- invalid 2>&1 | tee "$RUNNER_TEMP/godot-invalid.log"
+          grep -Fx 'EDEN_GODOT_RESTART invalid PASS' "$RUNNER_TEMP/godot-invalid.log"
           godot --headless --path . --quit-after 5 2>&1 | tee "$RUNNER_TEMP/godot-launch.log"
-          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,launch}.log; then exit 1; fi
+          if grep -E '(^|[[:space:]])(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP"/godot-{import,tests,storage,write,read,invalid,launch}.log; then exit 1; fi
