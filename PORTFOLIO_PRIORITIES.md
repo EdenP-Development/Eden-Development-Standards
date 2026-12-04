@@ -87,3 +87,22 @@ Central management returns to event-driven maintenance. Next useful central deli
 
 ## PORT-44 — Foundation closeout
 [Foundation closeout](FOUNDATION_CLOSEOUT.md): Web, Android, Godot and unified launcher stable within recorded CI scope (355 passed cases across configurations). Shared development returns to event-driven maintenance. Product-specific milestones, physical acceptance, recovery and owner-local signing custody remain separate; no automatic adoption or new speculative infrastructure.
+
+
+## PORT-47A — Release coordination checkpoint (2026-12-04 ET)
+
+PORT-45 technical closeout complete (website handoff commit 5acf5aa); PORT-46 support integration remains independent. Authenticated Actions history checked across 11 product repositories; six handoff/README samples inspected. Some handoffs predate current CI, so exact candidate nomination must come from product chat and current receipts, not a workflow title. No new release order, release authorization, signing changes or product work imposed.
+
+| Public product | Current observation | Next release-specific action |
+| --- | --- | --- |
+| Sudoku | [Signed rehearsal 47295175276](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47295175276) passed; earlier integrated QA 47283185094 passed on different head. | Reconcile exact nominated Beta4 candidate and matching evidence; protect installed saves, physical phone/Fire review, archive, storefront-specific gates. |
+| Word Search | Signed build 126 receipt and emulator install-over 125 documented; [45577040557](https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557) remains observed signed workflow. | Product chat reconciles startup/album scope and selects consolidated physical review build. Do not rebuild merely for central audit. |
+| Grid Hunt | Artwork 47295385910 passed; native QA 47295385918 running after earlier failed/cancelled runs. | Resolve actual native regression and nominate coherent QA candidate. |
+| Crossroads | Current soundtrack-head Android and rules runs 47295767838/47295767825 pending; design QA passed. | Finish integrated soundtrack checks and select exact physical candidate; no release based on design QA alone. |
+| Sector Rebound | Isolated owner QA 47252834244 passed; later soundtrack policy 47296060709 passed on separate branch. | Review isolated candidate, then integrate soundtrack only with appropriate gameplay and two-device acceptance; permanent beta signing remains distinct. |
+| Eden Comms | Exact internal 10159 QA 47289904195 and identity instrumentation 47289911177 passed; inspected main handoff still nominates older 10143. | Reconcile current authorized candidate in product chat before installation. NO-SHIP, physical and independent security gates remain. |
+| Eden Inventory | Foundation checks 47295721023/47295514676 pending; earlier main failure and successful checks on other heads. | Resolve exact upgrade evidence, manual backup/restore and practical phone usability. |
+
+Private products: current ECC Windows acceptance unsuccessful; job logs unavailable, cause not established. Prioritize product-owned Windows acceptance and practical packaging only after safety/data-handling and actual runtime checks. Other private product readiness remains in authorized project contexts; no private source details added here. Space Buddies hosted Actions history empty at inspection, not evidence of failed local tests.
+
+Central effort: coordinate one coherent owner-review candidate per ready product, preserve exact signed/accepted artifacts at freeze, use existing release and privacy gates. No duplicate product CI or new common infrastructure. Next useful central task is candidate custody/physical review coordination for products whose actual handoffs nominate a build, not another generic inventory audit. Existing owner-controlled independent signing-key recovery remains separate and mandatory before relevant distribution. Existing PORT-24 capacity policy and PORT-44 foundation closeout remain applicable. No fixed publication order or dates.
