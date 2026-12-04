@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths.",
   "apps": [
     {
@@ -389,7 +389,7 @@
     {
       "name": "Sector Rebound",
       "repository": "EdenP-Development/Ricochet-Rumble",
-      "status": "beta1_R10_automated_QA_pass_owner_and_release_gates_pending",
+      "status": "beta1_consolidated_owner_QA_built_physical_and_release_gates_pending",
       "channels": [
         {
           "name": "owner internal preview",
@@ -436,6 +436,18 @@
           "source": "9e52730485c1b9455f5796a2b318e227fbdb456d",
           "evidence": "https://github.com/PlayerEden/Ricochet-Rumble/actions/runs/42293103785",
           "status": "android_and_browser_qa_pass_phone_acceptance_pending_artifact_expired"
+        },
+        {
+          "name": "Beta 1 consolidated disposable owner QA",
+          "package_id": "com.playereden.ricochetrumble.beta1ownerqa",
+          "certificate_sha256": "189df3d5c3da1ace48d696653d6c3e1598ed1de4d95947e82b43c5cea575a9f1",
+          "key_custody": "ephemeral_debug_not_upgrade_safe",
+          "version_code": 50,
+          "version_name": "0.9.54-lan-timeout-test",
+          "source": "0756d58747491c4311740db4461c68c0d2fc1c05",
+          "apk_sha256": "11b005dac2ba1950a2961c5b9bd43a012d891bfe3a6b9850e2a490f2543fc7fd",
+          "evidence": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/47252834244",
+          "status": "automated_packaging_pass_physical_pending"
         }
       ],
       "migration": {
@@ -1127,6 +1139,19 @@
             ],
             "audio_plan_source": "1aea10cd04eb364b9e9fea0830254e7b55e11fcf"
           }
+        },
+        "consolidated_owner_qa": {
+          "gameplay_source": "0756d58747491c4311740db4461c68c0d2fc1c05",
+          "packaging_source": "c89d0a968c0a3e987770de1a2a7fca8566d2d766",
+          "branch": "qa/beta1-owner-consolidated-2026-12-03",
+          "regression": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/47250454616",
+          "artifact": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/47252834244/artifacts/15802918170",
+          "artifact_zip_sha256": "a2a39610eee4b891ac5f58be3c52ac99f92d163f93cf207831290ec6b69e1267",
+          "artifact_expiry": "2026-12-18T02:37:12Z",
+          "physical_accepted": false,
+          "approved_soundtrack_tracks": 0,
+          "release_signed": false,
+          "published": false
         }
       },
       "audit_current_review": {
