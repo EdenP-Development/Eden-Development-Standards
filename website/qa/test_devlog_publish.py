@@ -20,13 +20,18 @@ class PublishTests(unittest.TestCase):
             (site / name).write_text('<main>' + ('<section id="help">Help</section>' if game else '') + '</main>')
         (site / "style.css").write_text("body{}")
         self.audit = patch("devlog_publish.audit", return_value=([], 15, 196))
-        self.audit.start()
+        self.audit_mock = self.audit.start()
         self.addCleanup(self.audit.stop)
 
     def test_first_publish_and_restart(self):
         self.assertEqual(prepare(self.root, fixture)[:3], (5, True, []))
         self.assertTrue((self.root / CACHE).is_file())
         self.assertEqual(prepare(self.root, fixture)[:3], (0, False, []))
+
+    def test_uses_production_sitemap(self):
+        prepare(self.root, fixture)
+        site = self.root / "public"
+        self.audit_mock.assert_called_once_with(site, site / "sitemap.xml", launched=True)
 
     def test_incomplete_first_fetch(self):
         def fetch(game):
