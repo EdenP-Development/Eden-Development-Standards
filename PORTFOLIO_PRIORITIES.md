@@ -84,3 +84,6 @@ Supersedes PORT-20D's historical archive-pending wording, not product release ga
 | Website | Existing website workstream owns material storefront updates and live verification; no duplicate redesign. |
 
 Central management returns to event-driven maintenance. Next useful central deliverable only when needed: exact release evidence reconciliation, approved publishing copy/policy, or a concrete shared capability requested by a product. Local recovery may proceed in parallel; mandatory custody and release gates remain binding. No fixed publication order or new recurring infrastructure. No product code, storage, credentials or storefront changes in this checkpoint.
+
+## PORT-44 — Foundation closeout
+[Foundation closeout](FOUNDATION_CLOSEOUT.md): Web, Android, Godot and unified launcher stable within recorded CI scope (355 passed cases across configurations). Shared development returns to event-driven maintenance. Product-specific milestones, physical acceptance, recovery and owner-local signing custody remain separate; no automatic adoption or new speculative infrastructure.

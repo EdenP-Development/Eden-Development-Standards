@@ -139,5 +139,8 @@ Owner direction: standardize the groundwork, not the experience. Use [New-projec
 ## PORT-42 — Stable Godot project starter
 [Godot Starter v1.0 adoption guide](starters/README.md#godot-starter-v10--stable-ci-baseline-port-42) and [baseline receipt](starters/godot-v1.0.json) pin exact v0.1 source 64279d09ccafb04e4d85921bbc0c810c69839bb1; CI run 47203218935 passed 187 configured cases across original foundation, initializer and independent minimal/full projects. Web, Android and Godot now have stable CI baselines. No forced adoption or migration; physical, graphical, Windows and export acceptance remain separate. Prefer product work; evaluate only lightweight launch convenience as needed.
 
-## PORT-43 — Unified launcher candidate
-Use [starter catalog and launcher instructions](starters/README.md#port-43--unified-project-launcher-candidate). Root `eden-init.mjs` verifies the chosen stable receipt scope and delegates to the existing initializer; eight Node tests configured, CI pending. No changes to pinned implementations or products. Prefer ordinary maintenance after verification.
+## PORT-43 — Unified launcher
+Use [starter catalog and launcher instructions](starters/README.md#port-43--unified-project-launcher-v10-stable-ci-baseline). Root `eden-init.mjs` verifies the chosen stable receipt scope and delegates to the existing initializer; eight Node tests passed in CI run 47206630310. No changes to pinned implementations or products. 
+
+## PORT-44 — Foundation closeout
+[Foundation closeout](FOUNDATION_CLOSEOUT.md) and [launcher v1.0 receipt](starters/launcher-v1.0.json): 355 passed configured cases across three stable starters and launcher. Event-driven maintenance; prioritize actual product milestones. No automatic migration or release readiness.

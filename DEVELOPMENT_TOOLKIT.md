@@ -189,3 +189,6 @@ Use [PORT-22D disaster recovery](DISASTER_RECOVERY.md), [release checklist](RELE
 
 ## PORT-42 — Stable Godot project starter
 [Godot Starter v1.0 adoption guide](starters/README.md#godot-starter-v10--stable-ci-baseline-port-42) and [baseline receipt](starters/godot-v1.0.json) pin exact v0.1 source 64279d09ccafb04e4d85921bbc0c810c69839bb1; CI run 47203218935 passed 187 configured cases across original foundation, initializer and independent minimal/full projects. Web, Android and Godot now have stable CI baselines. No forced adoption or migration; physical, graphical, Windows and export acceptance remain separate. Prefer product work; evaluate only lightweight launch convenience as needed.
+
+## PORT-44 — Foundation closeout
+[Foundation closeout](FOUNDATION_CLOSEOUT.md): Web, Android, Godot and unified launcher stable within recorded CI scope (355 passed cases across configurations). Shared development returns to event-driven maintenance. Product-specific milestones, physical acceptance, recovery and owner-local signing custody remain separate; no automatic adoption or new speculative infrastructure.

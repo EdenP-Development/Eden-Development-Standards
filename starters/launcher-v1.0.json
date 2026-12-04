@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "release": "eden-project-launcher/1.0",
+  "status": "stable_ci_baseline",
+  "source_commit": "dc21f20516445f4585a2e1e0e859781ac638e0cb",
+  "node": "22",
+  "workflow_run": 47206630310,
+  "job_id": 144612477966,
+  "verification": {
+    "passed": 8,
+    "failed": 0,
+    "platform_scoped_files": 87
+  },
+  "files": [
+    {
+      "path": "eden-init.mjs",
+      "sha": "dbbcef141ccae9169dfb97a14e934b54a19391d2"
+    },
+    {
+      "path": "tests/eden-init.test.mjs",
+      "sha": "cbcf3b30a67608eb25702a08674da9e9a6c9ffc2"
+    },
+    {
+      "path": ".github/workflows/eden-launcher.yml",
+      "sha": "84fe03a538d1922aae9d45c0432f7d81ee549eca"
+    },
+    {
+      "path": "starters/web-v1.0.json",
+      "sha": "3131ec0b2e4c5b22659851730d2690c9736948f8"
+    },
+    {
+      "path": "starters/android-v1.0.json",
+      "sha": "cfad944889c63f557df05a69f69b9b56396d785e"
+    },
+    {
+      "path": "starters/godot-v1.0.json",
+      "sha": "8df88eb803bb68819e207627cb4f7c54ccbdc8f9"
+    }
+  ],
+  "platform_baselines": [
+    {
+      "platform": "web",
+      "source_commit": "9ac08079cf8dd76f67fcf2185fd81d8d6ab762ee",
+      "cases": 52
+    },
+    {
+      "platform": "android",
+      "source_commit": "7325ef229eb002d0e883fd01aead3a758c24109b",
+      "cases": 108
+    },
+    {
+      "platform": "godot",
+      "source_commit": "64279d09ccafb04e4d85921bbc0c810c69839bb1",
+      "cases": 187
+    }
+  ],
+  "combined_configured_cases": 355,
+  "limitations": [
+    "Linux Node 22 launcher acceptance; Windows local execution not independently verified",
+    "Trusted hub checkout required; receipt integrity is not independent authentication",
+    "Platform receipts and implementation scope must match; no automatic source retrieval or upgrade",
+    "Generated products require independent product-specific testing, assets, signing and release gates"
+  ]
+}
