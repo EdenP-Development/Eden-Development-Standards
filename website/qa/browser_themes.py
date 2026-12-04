@@ -10,6 +10,7 @@ PAGES = ("sudoku","word-search","grid-hunt","crossroads","sector-rebound","the-l
 SUPPORT_PAGES = ("designs","solutions","eden-comms","support","privacy")
 SUPPORT_URL = "https://ko-fi.com/edenpractical_spudacus"
 PAGES = PAGES + SUPPORT_PAGES
+KOFI_EMBED = "https://ko-fi.com/edenpractical_spudacus/?hidefeed=true&widget=true&embed=true&preview=true"
 EMBEDS = {
     "sudoku": ("itch-load","itch-widget","https://itch.io/embed/5384398"),
 }
@@ -52,6 +53,8 @@ def main():
                     def route(r):
                         if r.request.url.startswith(origin): return r.continue_()
                         requests.append(r.request.url)
+                        if name == "about" and r.request.url == KOFI_EMBED:
+                            return r.fulfill(status=200,content_type="text/html",body="<title>Ko-fi embed fixture</title><p id='kofi-fixture'>Local tip panel fixture</p>")
                         if r.request.url==EMBEDS.get(name,("","",""))[2]:
                             return r.fulfill(status=200,content_type="text/html",body="<title>Fixture</title><p id='fixture'>Local vendor fixture</p>")
                         return r.abort()
@@ -62,27 +65,38 @@ def main():
                     try:
                         page.goto(origin+name+".html",wait_until="load")
                         page.evaluate("(n)=>document.documentElement.style.fontSize=n+'px'",font)
-                        assert not requests, "External request before activation"
-                        assert not page.locator("iframe").count(),"Unexpected initial iframe"
+                        expected_initial = [KOFI_EMBED] if name == "about" else []
+                        assert requests == expected_initial, requests
+                        assert page.locator("iframe").count() == (1 if name == "about" else 0)
+                        if name == "about":
+                            frame = page.locator("#kofi-panel")
+                            assert frame.get_attribute("src") == KOFI_EMBED
+                            assert frame.get_attribute("title")
+                            assert frame.get_attribute("referrerpolicy") == "no-referrer"
+                            assert frame.is_visible()
+                            assert frame.bounding_box()["width"] <= width
+                            page.frame_locator("#kofi-panel").locator("#kofi-fixture").wait_for()
+                            assert page.locator("a[href='privacy.html#voluntary-support-privacy']").count() == 1
                         assert page.evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1")
                         contrast=page.evaluate(CONTRAST)
                         assert not contrast, f"Text contrast: {contrast}"
                         if name in ('the-last-taters','operation-phosphor'):
                             assert page.locator('main .hero a.action[href="https://sir-spudacus.itch.io/'+name+'"]').count()==1
                             assert not page.locator('#game-load, #game-frame, script[src="itch-play.js"]').count()
-                        # PORT-46: ordinary navigation only; never load a provider on arrival.
+                        # PORT-46: About-only automatic frame; direct navigation everywhere.
                         support = page.locator("main .voluntary-support")
                         link = support.locator("a.support-link")
                         assert support.count() == 1 and link.count() == 1
                         assert link.get_attribute("href") == SUPPORT_URL
                         assert "Ko-fi" in link.inner_text()
-                        assert not support.locator("script, iframe, img, form").count()
+                        assert not support.locator("script, img, form").count()
+                        assert support.locator("iframe").count() == (1 if name == "about" else 0)
                         assert link.is_visible()
                         assert link.bounding_box()["height"] >= 48
                         link.focus()
                         assert link.evaluate("(e) => document.activeElement === e")
                         assert link.evaluate("(e) => getComputedStyle(e).outlineStyle !== 'none'")
-                        assert not requests, "External request before voluntary navigation"
+                        assert requests == expected_initial, requests
                         if name == "support":
                             assert "not required to receive help" in support.inner_text()
                         # Block all real provider requests; verify keyboard activation
@@ -90,7 +104,7 @@ def main():
                         ctx.route(SUPPORT_URL, lambda r: (requests.append(r.request.url), r.fulfill(status=200, content_type="text/html", body="<title>Ko-fi navigation fixture</title>"))[-1])
                         link.press("Enter")
                         page.wait_for_url(SUPPORT_URL)
-                        assert requests == [SUPPORT_URL], requests
+                        assert requests == expected_initial + [SUPPORT_URL], requests
                         assert page.title() == "Ko-fi navigation fixture"
                         page.goto(origin+name+".html",wait_until="load")
                         requests.clear()

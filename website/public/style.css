@@ -222,3 +222,6 @@ main #help p{margin:.7rem 0}
 .game-page .support-inline{padding-inline-start:.85rem;border-inline-start:2px solid currentColor}
 .game-page .support-inline .support-link{margin-inline-start:.3rem}
 @media(max-width:600px){.game-page .support-inline .support-link{margin-inline-start:0;display:flex;width:fit-content;margin-block:.4rem}.landing .support-panel{padding:1rem}}
+
+/* PORT-46D.2: directly visible About-only provider frame, no vendor script. */
+.kofi-panel{display:block;width:100%;max-width:100%;height:712px;border:0;border-radius:8px;background:#f9f9f9;margin-block:1rem}
