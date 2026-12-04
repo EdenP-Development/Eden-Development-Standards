@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## PORT-45D — Software directory expansion (2026-12-03 ET)
+
+Public Solutions directory commit ab2f81ed40a1701103a75c5ae3884dfc21809144 adds text-only development entries for Eden Inventory (Android) and Eden Command Center (Windows), with no download or private repository links. Exact remote page comparison passed. Integrity run 47253675026 completed success; browser run 47253675127 in progress at inspection. Existing Eden Comms copy and artwork, CSS, routes, sitemap and publishing configuration unchanged. No approved Inventory/ECC product artwork identified in the public asset directory; defer imagery and standalone pages until justified. Actual production deployment and owner visual acceptance remain unverified. Next PORT-45E: public-safe Space Buddies development entry, no release claim or private source link; PORT-45F consolidated acceptance.
+
 ## PORT-45C — Devlog sitemap authority correction (2026-12-03 ET)
 
 Production sitemap contained 16 routes including About; historical draft contained 15. devlog_publish.py passed the draft to launched audit, which compares canonical routes and exact public sitemap bytes. Corrected publisher bc7dc084d2afd16c9e3ddf926f02405cc3df00ee uses production sitemap, retains actual HTML-route validation and existing publication allowlist. Push validation run 47252680912 completed success. Regression test commit 0eca9d46c93c7cd7ca363b9baa30b3c788b1b4f1 explicitly checks production sitemap argument; run 47252704280 success. Draft synchronized a4d4677ff900ee94fa14b6764220500453b89ac2; all three changed files retrieved and compared exactly. No public HTML, production sitemap, feed configuration, workflow permissions or hosting settings changed. Scheduled publication and live site not independently reverified; inspect next normal run, no new automation. PORT-45D/E public catalog additions remain separate; preserve owner voice, approved assets and honest development-only labels.
