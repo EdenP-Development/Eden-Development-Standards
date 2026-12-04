@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## PORT-45E — Spudacus catalog expansion (2026-12-03 ET)
+
+Public Spudacus directory commit e7fdec410f11478daceffbfa08ea747f48575b53 adds Space Buddies as a text-only PC development entry in Game collection, explicitly not available to play. Exact page readback passed; generated DEVLOG-NEWS block unchanged. No private repository link, internal implementation detail, unapproved artwork, new route, CSS, sitemap or feed configuration change. Integrity run 47268333885 passed; browser run 47268333788 running at inspection. Previous PORT-45D browser run 47253675127 now confirmed successful. Next PORT-45F: verify consolidated exact revision browser/integrity, actual Cloudflare deployment and public directories, normal scheduled publisher recovery when evidence exists; owner visual acceptance remains separate. No product or storefront publication.
+
 ## PORT-45D — Software directory expansion (2026-12-03 ET)
 
 Public Solutions directory commit ab2f81ed40a1701103a75c5ae3884dfc21809144 adds text-only development entries for Eden Inventory (Android) and Eden Command Center (Windows), with no download or private repository links. Exact remote page comparison passed. Integrity run 47253675026 completed success; browser run 47253675127 in progress at inspection. Existing Eden Comms copy and artwork, CSS, routes, sitemap and publishing configuration unchanged. No approved Inventory/ECC product artwork identified in the public asset directory; defer imagery and standalone pages until justified. Actual production deployment and owner visual acceptance remain unverified. Next PORT-45E: public-safe Space Buddies development entry, no release claim or private source link; PORT-45F consolidated acceptance.
