@@ -21,7 +21,7 @@ def prepare(root, fetch=None):
     site = root / "public"
     changed = integrate(site, snapshot)
     cached = write_changed(cache, encode(snapshot))
-    errors, pages, refs = audit(site, root / "drafts/sitemap.xml", launched=True)
+    errors, pages, refs = audit(site, site / "sitemap.xml", launched=True)
     if errors:
         raise ValueError("Site integrity failed: " + "; ".join(errors))
     return changed, cached, failures, pages, refs
