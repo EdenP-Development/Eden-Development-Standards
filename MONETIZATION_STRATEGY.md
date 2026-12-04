@@ -51,3 +51,74 @@ Reviewed recovered summary of Spudacus Weekly Analytics #01, report Nov30, basel
 
 ## GROW-08 — Commercial transition and initial growth closeout (2026-11-30)
 Use existing COMMERCIAL_READINESS.md seven gates and release receipts, not a duplicate scorecard. Itch remains free beta/demo/browser discovery; Amazon free Sudoku Fire publishing pilot; Google Play potential paid Android distribution, Steam optional later desktop evaluation, website shared discovery/support/privacy. No mandatory paid release for any title. Preserve existing installations, promised access, saves and compatible updates; free itch beta does not automatically grant paid Play entitlement. Do not remotely disable beta, damage progress or force migration to drive purchases. Decide Play pricing before first offering, including testing-track implications; official pricing guidance https://support.google.com/googleplay/android-developer/answer/6334373 rechecked Nov30, free-to-paid generally unavailable same listing. Service-fee guidance https://support.google.com/googleplay/android-developer/answer/112622 and updated regional/program guidance https://support.google.com/googleplay/android-developer/answer/16954621 rechecked; no universal 15% assumption. Illustrative proceeds formula gross price times paid units less assumed storefront fee, excluding refunds/taxes/FX/costs; not forecast. Existing provisional prices unchanged, no final approvals. Record actual financial results privately; reinvest only actual available proceeds after obligations/reserves, no fixed allocation or household reliance. GROW-01–08 initial strategy complete within planning scope; execution now product-driven: Sudoku Beta4/Amazon pilot, Crossroads and Word Search public beta acceptance, existing website synchronization and Monday analytics, revisit Play/business formation when real need. No new infrastructure, account, paid release, application/store changes or automation. Outstanding privacy, signed artifact, hardware, rights and platform requirements remain release-specific gates. Owner controls resumption of Word Search and Phosphor after temporary Work hold. 
+
+
+## PORT-46 — Voluntary development support (owner direction, 2026-12-04 ET)
+
+Owner established a portfolio-wide Ko-fi account, display name Spudacus // EPS, profile https://ko-fi.com/edenpractical_spudacus, generated support destination https://ko-fi.com/T1B62BSQCS. Owner supplied both links and embed examples; independently verify destination equivalence, payment readiness and current provider terms before activation. Profile artwork selected by owner: stencil-style potato developer with EPS cap, mug and laptop. Owner wants reusable casual mascot art, not repeated heavy branding or glossy AI-looking graphics; exact master asset transfer/approval for website reuse remains separate. No new umbrella EP logo approved; existing EPS identity preferred. Ko-fi setup discussed: Coffee, suggested $3, minimum $1, Tip wording, monthly optional not default, Standard; screenshots are setup evidence, not payment verification. No credentials or private payment data belong in GitHub.
+
+### Intent and scope
+
+Make voluntary support easy to find across every website page, not only the footer. Use METT-TC: vary wording, location, format and visual treatment by project, audience and context. Personal first-person hobby developer voice, light coffee humor, no corporate fundraising or guilt. Support is always appreciated, never expected. No feature entitlement, forced payment, advertising, intrusive prompts, recurring default or promise of tax-deductibility. ECC is a strong candidate for free software plus optional support; this does not authorize a release or fix a permanent price for every product. Existing commercial and release gates remain intact.
+
+### Supplied integration examples (reference only, not activated)
+
+Direct Markdown badge:
+```markdown
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T1B62BSQCS)
+```
+
+Floating widget:
+```html
+<script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js'></script>
+<script>
+  kofiWidgetOverlay.draw('edenpractical_spudacus', {
+    'type': 'floating-chat',
+    'floating-chat.donateButton.text': 'Tip Me',
+    'floating-chat.donateButton.background-color': '#794bc4',
+    'floating-chat.donateButton.text-color': '#fff'
+  });
+</script>
+```
+
+Tip panel:
+```html
+<iframe id='kofiframe' src='https://ko-fi.com/edenpractical_spudacus/?hidefeed=true&widget=true&embed=true&preview=true' style='border:none;width:100%;padding:4px;background:#f9f9f9;' height='712' title='edenpractical_spudacus'></iframe>
+```
+
+Owner also supplied screenshot of image badge linking to generated destination, with image https://storage.ko-fi.com/cdn/kofi3.png?v=6. Prefer local HTML/CSS button and direct link for default; remote badge image also makes third-party requests. Raw snippets above are examples, not production-approved code. Verify actual embed endpoint, preview parameter, accessibility, CSP/security, mobile sizing and provider behavior before use. Any iframe or floating third-party script must be deliberately activated, not loaded automatically; assess script access to page context and prefer isolated iframe or direct link if safer. Preserve direct fallback. No payment SDK, tracking or automatic network calls in installed software.
+
+### Website coverage and proposed copy
+
+| Page | Suggested placement | Draft message |
+| --- | --- | --- |
+| Home | Visible support section or locally rendered floating link | A lot of little ideas, a lot of late nights, and probably too much coffee. |
+| Spudacus | Visible directory support link / optional floating treatment | Help fuel the next game, questionable idea, or late-night bug fix. |
+| Solutions | Visible directory support link / optional floating treatment | Practical software, powered by curiosity and caffeine. |
+| Designs | Near merchandise links | Help fuel the next creative experiment. |
+| About | Personal support section, optional activated tip panel | Between work, family and late-night development, coffee has become a pretty reliable teammate. |
+| GridMates | Themed directory button | Good puzzles. Good company. Good coffee. |
+| Sudoku | Near itch.io action | Solving bugs takes a little more than filling in the missing numbers. |
+| Word Search | Themed button | I can always find the word COFFEE. |
+| Grid Hunt | Themed button | Every expedition needs supplies. Mine usually include caffeine. |
+| Crossroads | Themed button | Every journey needs a rest stop. Mine has coffee. |
+| Sector Rebound | Themed button | Keep the ricochets bouncing and the coffee flowing. |
+| Operation Phosphor | Near Play on itch.io | The light trails run on energy. The developer runs on coffee. |
+| The Last Taters | Near Play on itch.io | The taters have their garden. I have my coffee pot. |
+| Eden Comms | Modest link away from safety/communications | Keeping the connection alive, one cup at a time. |
+| Support | Separate optional tip panel or link, never tied to help | Helping me squash bugs and refill my coffee is always appreciated. |
+| Privacy | Simple unobtrusive link | Optional support; prioritize clear privacy information over jokes. |
+
+Future dedicated pages: Eden Inventory — Coffee is one item I can't afford to run out of. ECC — My computer diagnostics are running fine. My caffeine levels could use some maintenance. Space Buddies — Every spaceship needs fuel. So does its developer. These are proposed copy, not required verbatim. Keep page-specific colors, readable focus/contrast, clear external destination, no obstruction of primary actions. All 16 existing pages should have an appropriate support affordance. Optional universal line: Always appreciated, never expected. No new product pages solely for tipping.
+
+### Application adoption
+
+ECC About/Home first candidate; Eden Inventory About/Settings; Eden Comms About only and isolated from communications; Taters and Space Buddies menu/credits; Phosphor menu; Sector Rebound menu/About; GridMates About/Settings where appropriate. These are proposals, not automatic rollout. Use explicit external browser link with optional support label, no payment SDK, no WebView dependency, no diagnostics, personal data, saves, credentials or communications attached. Offline use must remain unaffected. Assess audience, child-directed commercial restrictions, platform-specific Google Play/Amazon/itch/PC rules and exact product privacy notices at each distribution gate. No change to existing app code or store submissions in this handoff.
+
+### Privacy and acceptance
+
+Existing website privacy policy says no direct payments/ads/analytics and optional external widgets deliberately activated. Draft addition: This website provides optional links and support features through Ko-fi. Contributions are entirely voluntary and not required to access projects. When you choose to open Ko-fi or activate an embedded support feature, Ko-fi and its service providers may process browsing information, cookies and information you provide. Payments are handled externally. Ko-fi's own privacy policy applies. Verify current provider policy, actual network behavior, any creator access to supporter details and retention/support procedures before publishing exact wording. Preserve existing itch behavior, generated DEVLOG-NEWS blocks, routes and sitemap; no new tracking, recurring automation or hosting infrastructure.
+
+PORT-46A shared direction documented; B verify destination and payment readiness; C implement local themed support links; D selectively evaluate opt-in widgets; E update privacy and run existing integrity/browser checks plus link/activation/no-request/mobile/keyboard regression checks and actual deployment verification; F document reusable app guidance, adopt individually only after appropriate review. Use exact-head evidence and owner visual acceptance. Keep financial records private. Do not process a real test payment without owner authorization.
+
+Owner requested a separate chat for implementation. This checkpoint records the entire agreed direction and supplied public integration references; it does not implement live buttons or authorize release, payment/account changes, new policies, or product modifications. Return current central workstream to PORT-45F consolidated website/organization acceptance independently.
