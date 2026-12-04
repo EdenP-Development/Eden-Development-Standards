@@ -59,7 +59,7 @@ jobs:
           sys.path.insert(0, 'website/qa')
           from audit_public import audit
           root = Path(os.environ['RUNNER_TEMP']) / 'news-site/site'
-          errors, pages, refs = audit(root, Path('website/drafts/sitemap.xml'), launched=True)
+          errors, pages, refs = audit(root, Path('website/public/sitemap.xml'), launched=True)
           print(f'Integrated pages: {pages}; local references: {refs}; errors: {len(errors)}')
           if errors: raise SystemExit('\n'.join(errors))
           PY
