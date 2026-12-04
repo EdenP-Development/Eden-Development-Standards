@@ -1,6 +1,10 @@
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## PORT-46 — Separate voluntary support workstream (2026-12-04 ET)
+
+Owner approved portfolio-wide tailored Ko-fi support, visible near primary actions where suitable, with context-dependent placement and optional widgets. Complete direction, all 16 page copy/placement proposals, supplied public URLs and snippets, privacy draft, application adoption candidates and acceptance gates are recorded in [MONETIZATION_STRATEGY.md — PORT-46](../MONETIZATION_STRATEGY.md#port-46--voluntary-development-support-owner-direction-2026-12-04-et). Source checkpoint 2ca2718cf311c4a7e55057ade452114173aee620 verified by exact remote readback. Resume PORT-46 in its own chat; check provider destination/payment readiness, current privacy terms and actual product/store constraints before implementation. No public website buttons, scripts, payment/account changes or app changes made. Selected stencil mascot is not yet archived or approved for wider website reuse. Central portfolio chat resumes PORT-45F (consolidated website and organization acceptance); do not conflate the two workstreams.
+
 ## PORT-45E — Spudacus catalog expansion (2026-12-03 ET)
 
 Public Spudacus directory commit e7fdec410f11478daceffbfa08ea747f48575b53 adds Space Buddies as a text-only PC development entry in Game collection, explicitly not available to play. Exact page readback passed; generated DEVLOG-NEWS block unchanged. No private repository link, internal implementation detail, unapproved artwork, new route, CSS, sitemap or feed configuration change. Integrity run 47268333885 passed; browser run 47268333788 running at inspection. Previous PORT-45D browser run 47253675127 now confirmed successful. Next PORT-45F: verify consolidated exact revision browser/integrity, actual Cloudflare deployment and public directories, normal scheduled publisher recovery when evidence exists; owner visual acceptance remains separate. No product or storefront publication.
