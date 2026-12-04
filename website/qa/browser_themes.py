@@ -7,6 +7,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1] / "public"
 PAGES = ("sudoku","word-search","grid-hunt","crossroads","sector-rebound","the-last-taters","operation-phosphor","spudacus","gridmates","index","about")
+SUPPORT_PAGES = ("designs","solutions","eden-comms","support","privacy")
+SUPPORT_URL = "https://ko-fi.com/edenpractical_spudacus"
+PAGES = PAGES + SUPPORT_PAGES
 EMBEDS = {
     "sudoku": ("itch-load","itch-widget","https://itch.io/embed/5384398"),
 }
@@ -67,6 +70,30 @@ def main():
                         if name in ('the-last-taters','operation-phosphor'):
                             assert page.locator('main .hero a.action[href="https://sir-spudacus.itch.io/'+name+'"]').count()==1
                             assert not page.locator('#game-load, #game-frame, script[src="itch-play.js"]').count()
+                        # PORT-46: ordinary navigation only; never load a provider on arrival.
+                        support = page.locator("main .voluntary-support")
+                        link = support.locator("a.support-link")
+                        assert support.count() == 1 and link.count() == 1
+                        assert link.get_attribute("href") == SUPPORT_URL
+                        assert "Ko-fi" in link.inner_text()
+                        assert not support.locator("script, iframe, img, form").count()
+                        assert link.is_visible()
+                        assert link.bounding_box()["height"] >= 48
+                        link.focus()
+                        assert link.evaluate("(e) => document.activeElement === e")
+                        assert link.evaluate("(e) => getComputedStyle(e).outlineStyle !== 'none'")
+                        assert not requests, "External request before voluntary navigation"
+                        if name == "support":
+                            assert "not required to receive help" in support.inner_text()
+                        # Block all real provider requests; verify keyboard activation
+                        # by fulfilling a local fixture at the exact destination.
+                        ctx.route(SUPPORT_URL, lambda r: (requests.append(r.request.url), r.fulfill(status=200, content_type="text/html", body="<title>Ko-fi navigation fixture</title>"))[-1])
+                        link.press("Enter")
+                        page.wait_for_url(SUPPORT_URL)
+                        assert requests == [SUPPORT_URL], requests
+                        assert page.title() == "Ko-fi navigation fixture"
+                        page.goto(origin+name+".html",wait_until="load")
+                        requests.clear()
                         if name in EMBEDS:
                             button_id,host_id,url=EMBEDS[name]
                             button=page.locator("#"+button_id)
