@@ -1,5 +1,9 @@
 # PORT-WEB-15 — Portfolio privacy readiness register
 
+## Minimum necessary public identity disclosure — owner direction (2026-12-05)
+Eden Practical is the umbrella brand of an independent operator; Spudacus is the game development/publishing identity under it. Use brand-first attribution where sufficient, distinguish trade/brand names from registered legal entities, and disclose personal legal identity and contact particulars only when required by applicable law or platform rules. Private verification records remain separate from public-facing documentation. Never omit required controller/operator identity, invent business status or publish personal residential/contact details without specific confirmation. Prefer genuine monitored business contact channels; verify sufficiency for the intended territories and audience. No claim that brand attribution alone satisfies GDPR or COPPA. For Sudoku Beta4 worldwide all-age pilot, confirm applicability and required particulars before public policy promotion; no personal name authorized unless necessary. Official references: https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/ ; https://www.ftc.gov/business-guidance/resources/childrens-online-privacy-protection-rule-six-step-compliance-plan-your-business ; https://developer.amazon.com/docs/policy-center/user-data-privacy .
+
+
 ## Sudoku Beta 4 policy publication pilot (2026-12-05)
 
 - Policy source: [Beta 4 privacy draft](drafts/sudoku-beta4-privacy.md) at [08d76b1](https://github.com/EdenP-Development/Eden-Development-Standards/commit/08d76b1cc5b6ac3e21f811f38554c22f43b27ec2). [Structured webpage draft](drafts/sudoku-beta4-privacy-preview.html) follows the [product privacy policy template](../templates/PRODUCT_PRIVACY_POLICY.md). Retain the earlier release drafts and the original Beta 4 evidence.
