@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths.",
   "apps": [
     {
@@ -1597,6 +1597,53 @@
           "checks": "Original ZIP preserved in owner-private independent storage; complete retrieval, SHA256, ZIP CRC and embedded APK SHA256 matched. Private locator retained in owner conversation.",
           "scope": "Archive recovery only; shared Preview signer, physical review and current save-update acceptance remain separate."
         }
+      }
+    },
+    {
+      "name": "Eden Inventory",
+      "repository": "EdenP-Development/Eden-Inventory",
+      "status": "pre_beta_internal_acceptance_pending",
+      "channels": [
+        {
+          "name": "ordinary CI debug",
+          "package_id": "com.edenpractical.inventory",
+          "certificate_sha256": null,
+          "key_custody": "ephemeral runner debug keys; no cross-run signing continuity established",
+          "last_accepted_version_code": null,
+          "last_accepted_apk_sha256": null
+        },
+        {
+          "name": "stable internal test",
+          "package_id": "com.edenpractical.inventory",
+          "certificate_sha256": null,
+          "key_custody": "owner setup and independent backup pending",
+          "secret_names": [
+            "EDEN_INTERNAL_KEYSTORE_BASE64",
+            "EDEN_INTERNAL_KEYSTORE_PASSWORD",
+            "EDEN_INTERNAL_KEY_ALIAS",
+            "EDEN_INTERNAL_KEY_PASSWORD",
+            "EDEN_INTERNAL_SIGNER_SHA256"
+          ],
+          "last_accepted_version_code": null,
+          "last_accepted_source": null,
+          "last_accepted_apk_sha256": null,
+          "physical_acceptance": "pending"
+        },
+        {
+          "name": "future public Beta 1",
+          "package_id": null,
+          "certificate_sha256": null,
+          "key_custody": "not established",
+          "status": "not approved"
+        }
+      ],
+      "development_checkpoint": {
+        "date": "2026-12-05",
+        "milestone": "PR 18 candidate and installed APK identity preflight merged",
+        "source": "87357069390375296943e16532ba9cdbcb7ad1e9",
+        "verification": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/47495983132",
+        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/blob/main/docs/CONTINUE_HERE.md",
+        "limitations": "Ordinary Android CI passed; stable internal signing, cross-run APK builds, physical in-place upgrade and document-picker JSON recovery remain pending. No public release approved."
       }
     }
   ]
