@@ -1,5 +1,7 @@
 # Release checklist
 
+Before first persistent test distribution, complete the new-project signing gate in SIGNING_KEY_MANAGEMENT.md: record channel identity, verify dedicated Android internal signer and independent encrypted recovery, confirm selected-repository secret scope, and retain the signed artifact and receipt. Disposable CI fixtures remain distinct from persistent testing. Production approval remains separate.
+
 - [ ] Identify channel, previous accepted APK, package, signer and version.
 - [ ] Verify private custody and independent recovery copy.
 - [ ] Pin exact reviewed source commit and run original signer preflight.
