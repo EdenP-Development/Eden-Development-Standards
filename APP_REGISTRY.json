@@ -274,7 +274,7 @@
           45573661331,
           45573661287
         ],
-        "status": "Startup verified on Android 35. Illustrated public catalog and signed handset candidate pending. Cozy Puzzle soundtrack integration planned. Owner decision on Together launch scope pending.",
+        "status": "Woodland opening restore and opt-in Cozy Puzzle packaging verified. Full illustrated public catalog, signed handset candidate and Together scope pending.",
         "startup_draft": "https://github.com/EdenP-Development/GridMates-Word-Search/pull/200",
         "startup_verified_source": "0f66be0a5e28784d5e8d92293f934252a2149201",
         "startup_qa_run": 47551774205,
@@ -284,9 +284,13 @@
           47551232334,
           47551232339
         ],
-        "readiness": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/00a5fce059049d037a7ada0cb8ad4a6ea0756536/docs/BETA1_ITCH_READINESS.md",
+        "readiness": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/b44fad4347c131086ea566f0079ee4e0c53068c4/docs/BETA1_ITCH_READINESS.md",
         "record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/c5936de60a60fe4e867063d3268671c798d8b26e/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_HUB_ALIGNMENT.md",
-        "scope_review": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/00a5fce059049d037a7ada0cb8ad4a6ea0756536/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_SOUNDTRACK_SCOPE_AUDIT.md"
+        "scope_review": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/00a5fce059049d037a7ada0cb8ad4a6ea0756536/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_SOUNDTRACK_SCOPE_AUDIT.md",
+        "opening_restore_source": "95641a566306d5bedce95f5960e8b0ed66e574db",
+        "opening_restore_run": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47572088544",
+        "opening_restore_report": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47572088544/artifacts/15954249093",
+        "opening_restore_and_music_record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/b44fad4347c131086ea566f0079ee4e0c53068c4/docs/devlog/2026-12-05_WORD_SEARCH_WOODLAND_OPENING_AND_MUSIC.md"
       }
     },
     {
