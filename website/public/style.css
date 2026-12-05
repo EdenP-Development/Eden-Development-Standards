@@ -210,3 +210,18 @@ main #help p{margin:.7rem 0}
 
 /* WEB-M39: readable personal philosophy, no additional layout dependencies. */
 .about-page main{max-width:850px}.about-page #principles ol{padding-inline-start:1.6rem}.about-page #principles li{padding-inline-start:.35rem;margin-block:0 1rem}.about-page #principles li strong{display:block}.about-page #principles>p:last-child{border-top:1px solid #dedfd8;padding-top:1rem}
+
+/* PORT-46C: optional, local-only support; inherits each page's link and text palette. */
+.voluntary-support{margin-block:1.25rem 2rem;max-width:70ch}.support-panel{border-block-start:1px solid currentColor;padding-block-start:1rem}.support-panel h2{margin-block:.25rem .5rem}.voluntary-support p{margin-block:.35rem}.support-link{display:inline-flex;align-items:center;min-height:48px;max-width:100%;font-weight:650;text-decoration:underline;text-underline-offset:4px}.support-note{font-size:.875rem}.game-page .support-inline{margin-block-start:.5rem}.landing .support-panel{border:1px solid #dedfd8;border-radius:12px;padding:1rem 1.25rem}.about-page .support-panel{padding-block-start:1.25rem}.support-page .support-panel{margin-block-start:2.5rem}.eps .support-inline{font-size:.95rem}
+
+/* PORT-46C.4: secondary outlined actions, never compete with primary play/download. */
+:is(.landing,.about-page,.spudacus,.gridmates-hub,.epd,.game-page) .support-link{border:1px solid currentColor;border-radius:8px;padding:.45rem .8rem;text-decoration:none;justify-content:center;text-align:center;white-space:normal}
+:is(.landing,.about-page,.spudacus,.gridmates-hub,.epd,.game-page) .support-link:hover{text-decoration:underline}
+.landing .support-panel{background:#f1eee2;border-inline-start:4px solid #426c4d}
+.about-page .support-panel{border-block-start:1px solid #dedfd8}
+.game-page .support-inline{padding-inline-start:.85rem;border-inline-start:2px solid currentColor}
+.game-page .support-inline .support-link{margin-inline-start:.3rem}
+@media(max-width:600px){.game-page .support-inline .support-link{margin-inline-start:0;display:flex;width:fit-content;margin-block:.4rem}.landing .support-panel{padding:1rem}}
+
+/* PORT-46D.2: directly visible About-only provider frame, no vendor script. */
+.kofi-panel{display:block;width:100%;max-width:100%;height:712px;border:0;border-radius:8px;background:#f9f9f9;margin-block:1rem}
