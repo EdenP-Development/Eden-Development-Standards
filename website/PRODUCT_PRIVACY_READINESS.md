@@ -1,5 +1,9 @@
 # PORT-WEB-15 — Portfolio privacy readiness register
 
+## B4-AMZ-03B — Owner live policy verification (2026-12-05)
+Owner opened the production Beta4 privacy policy at https://eden-practical.pages.dev/sudoku-privacy, confirmed it looks good and intends to enter the URL in Amazon. Production source commit 9ac008067156c442885e392996049033dc02b47a. This is owner-reported successful live viewing and visual acceptance; independent HTTP/alias, exact Cloudflare revision and CI checks not established by this receipt. No claim Amazon form has been saved, APK uploaded, legal compliance certified or store release approved. Next: Amazon Release Tracks / Fire tablet candidate upload and required testing; use existing accepted Build35 and retain accurate provisional declarations until resolved. Established contact/brand and distribution decisions remain standing.
+
+
 ## B4-AMZ-03 — Authorized policy publication (2026-12-05)
 Owner authorized production publication of the version-specific factual notice, independent of store submission. Promoted structured Beta4 notice to website/public/sudoku-privacy.html, linked from product and website privacy pages, added canonical sitemap route. Effective date December 5, 2026 (publication attempt; verify deployment before claiming live). Brand-first attribution and owner-confirmed monitored support route retained. No personal legal details published. Worldwide all-age storefront release remains subject to applicable operator identification, children's privacy and Amazon declarations; this publication is not a determination of compliance or an Amazon release. Exact deployed revision and live route checks pending. No APK or store mutations.
 
