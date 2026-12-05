@@ -1,5 +1,8 @@
 # Eden Development Standards
 
+## New-project signing foundation
+At project initiation use the [new-project starter](templates/NEW_PROJECT_STARTER.md) to plan identity and signing channels. Before distributing a persistent Android test APK, establish the dedicated internal signer, selected-repository organization Actions secrets, independently verified encrypted recovery and exact signed artifact receipt. Disposable CI remains separate; existing identities are preserved and production authorization remains independent. See [signing management](SIGNING_KEY_MANAGEMENT.md).
+
 ## Eden Practical — Idea backlog and Inventory discovery (2026-12-01)
 Keep future utility ideas in the [Eden Practical app idea backlog](ideas/EDEN_PRACTICAL_BACKLOG.md). [Eden Inventory V0.1 discovery brief](ideas/EDEN_INVENTORY_BRIEF.md) captures the household-first replenishment, quantity, shopping, cost estimate and later business directions. Planning only; no Inventory app or release is claimed.
 
