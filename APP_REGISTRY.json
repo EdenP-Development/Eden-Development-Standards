@@ -1689,7 +1689,7 @@
           "last_accepted_source": null,
           "last_accepted_apk_sha256": null,
           "physical_acceptance": "pending",
-          "secret_scope": "Organization; intended Eden-Inventory only, owner reports created; access verification pending"
+          "secret_scope": "Organization; two secrets confirmed functional by consecutive signed workflows; owner intended Eden-Inventory only"
         },
         {
           "name": "future public Beta 1",
@@ -1701,9 +1701,21 @@
       ],
       "development_checkpoint": {
         "date": "2026-12-05",
-        "milestone": "INV-B1-02 two-secret signing alignment on PR 23",
-        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/pull/23",
-        "limitations": "Owner reports secrets created; local signer identity verified; workflow merge/actual signed builds and physical acceptance pending. No release authorization."
+        "milestone": "INV-B1-03 consecutive signed build acceptance",
+        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/blob/main/docs/CONTINUE_HERE.md",
+        "builds": [
+          {
+            "version_code": 100001,
+            "run_id": 47584240692,
+            "artifact_id": 15959802476
+          },
+          {
+            "version_code": 100002,
+            "run_id": 47584533945,
+            "artifact_id": 15959123349
+          }
+        ],
+        "limitations": "Both archives and APK checksums independently matched receipts; workflow signature checks passed. Independent key recovery, durable owner retention and physical acceptance pending; no public release authorization."
       }
     }
   ]
