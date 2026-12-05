@@ -225,3 +225,6 @@ main #help p{margin:.7rem 0}
 
 /* PORT-46D.2: directly visible About-only provider frame, no vendor script. */
 .kofi-panel{display:block;width:100%;max-width:100%;height:712px;border:0;border-radius:8px;background:#f9f9f9;margin-block:1rem}
+
+/* PORT-46E: equally accessible, local-only consent choices. */
+.kofi-choices{display:flex;flex-wrap:wrap;gap:.75rem;margin-block:1rem}.kofi-choices button{font:inherit;min-height:48px;max-width:100%;padding:.6em .8em;border:2px solid currentColor;border-radius:.5rem;color:inherit;background:transparent;cursor:pointer;white-space:normal;overflow-wrap:anywhere}.kofi-choices button:focus-visible{outline:3px solid currentColor;outline-offset:3px}.kofi-choices button:disabled{cursor:default;opacity:1}.kofi-choices button:disabled::after{content:" (active)"}

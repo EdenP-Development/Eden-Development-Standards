@@ -65,10 +65,20 @@ def main():
                     try:
                         page.goto(origin+name+".html",wait_until="load")
                         page.evaluate("(n)=>document.documentElement.style.fontSize=n+'px'",font)
-                        expected_initial = [KOFI_EMBED] if name == "about" else []
-                        assert requests == expected_initial, requests
-                        assert page.locator("iframe").count() == (1 if name == "about" else 0)
+                        expected_initial = []
+                        assert not requests, requests
+                        assert page.locator("iframe").count() == 0
                         if name == "about":
+                            allow = page.locator("#kofi-allow")
+                            off = page.locator("#kofi-off")
+                            assert allow.is_visible() and off.is_visible()
+                            assert allow.bounding_box()["height"] >= 48 and off.bounding_box()["height"] >= 48
+                            assert allow.get_attribute("aria-expanded") == "false"
+                            off.click()
+                            assert not requests and not page.locator("iframe").count()
+                            allow.focus()
+                            allow.press("Enter")
+                            assert allow.get_attribute("aria-expanded") == "true"
                             frame = page.locator("#kofi-panel")
                             assert frame.get_attribute("src") == KOFI_EMBED
                             assert frame.get_attribute("title")
@@ -77,20 +87,29 @@ def main():
                             assert frame.bounding_box()["width"] <= width
                             page.frame_locator("#kofi-panel").locator("#kofi-fixture").wait_for()
                             assert page.locator("a[href='privacy.html#voluntary-support-privacy']").count() == 1
+                            assert requests == [KOFI_EMBED], requests
+                            off.click()
+                            assert frame.count() == 0
+                            assert allow.get_attribute("aria-expanded") == "false"
+                            assert page.evaluate("localStorage.length === 0 && sessionStorage.length === 0")
+                            page.reload(wait_until="load")
+                            assert frame.count() == 0
+                            assert requests == [KOFI_EMBED], requests
+                            requests.clear()
                         assert page.evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1")
                         contrast=page.evaluate(CONTRAST)
                         assert not contrast, f"Text contrast: {contrast}"
                         if name in ('the-last-taters','operation-phosphor'):
                             assert page.locator('main .hero a.action[href="https://sir-spudacus.itch.io/'+name+'"]').count()==1
                             assert not page.locator('#game-load, #game-frame, script[src="itch-play.js"]').count()
-                        # PORT-46: About-only automatic frame; direct navigation everywhere.
+                        # PORT-46: no provider requests until affirmative consent or direct navigation.
                         support = page.locator("main .voluntary-support")
                         link = support.locator("a.support-link")
                         assert support.count() == 1 and link.count() == 1
                         assert link.get_attribute("href") == SUPPORT_URL
                         assert "Ko-fi" in link.inner_text()
                         assert not support.locator("script, img, form").count()
-                        assert support.locator("iframe").count() == (1 if name == "about" else 0)
+                        assert support.locator("iframe").count() == 0
                         assert link.is_visible()
                         assert link.bounding_box()["height"] >= 48
                         link.focus()
