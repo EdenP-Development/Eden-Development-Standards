@@ -134,7 +134,7 @@
           "certificate_sha256": "c29c0c593ac99ae81b5a5aaf5fca37bbed3bbd419e8f08287296de6681babba3",
           "last_accepted_version_code": null,
           "last_accepted_version_name": null,
-          "status": "gridmates_launcher_icon_playtest_verified_on_android",
+          "status": "woodland_music_playtest_verified_on_android",
           "key_custody": "owner_encrypted_backups_unconfirmed",
           "package_verification": "signed_apk_package_version_verified",
           "certificate_verification": "signed_apk_matches_pinned_certificate",
@@ -149,14 +149,25 @@
           "verified_workflow_run": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45496175839",
           "verified_run_attempt": 2,
           "verified_job_id": 138815149344,
-          "last_verified_version_code": 126,
-          "last_verified_version_name": "0.9.75-beta.1-gridmates-icon-playtest",
-          "last_verified_source": "96d03402ee8249a9dfd62304d334ad370925caf9",
-          "last_verified_apk_sha256": "99fcbbfd9101e730251dd3c1ce443dcbef1d6e62e07e8f5ebe3401782baf2479",
-          "evidence": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557",
-          "artifact": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557/artifacts/15004778367",
-          "save_rehearsal": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557/artifacts/15005144036",
-          "candidate_record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/1e0f804ab09a3c00022338ad3a35d43fc3715631/docs/devlog/2026-11-25_WORD_SEARCH_GRIDMATES_LAUNCHER_STANDARD.md",
+          "last_verified_version_code": 127,
+          "last_verified_version_name": "0.9.75-beta.1-woodland-music-playtest",
+          "last_verified_source": "19f873ddcd67e66a4c97d2185de5c8cc2dcf2c3a",
+          "last_verified_apk_sha256": "fa0f7fbe71c507b3a052690e6bd041363e0d820bebe14e8a43e1338405e48266",
+          "evidence": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47577101020",
+          "artifact": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47577101020/artifacts/15957491680",
+          "artifact_format": "sealed_owner_delivery",
+          "save_rehearsal": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47577101020/artifacts/15957097901",
+          "candidate_record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/252b78488ab502626d6ab1453ac104fba6d59055/docs/devlog/2026-12-05_WORD_SEARCH_WOODLAND_CATALOG_AND_OWNER_PLAYTEST.md",
+          "gridmates_launcher_playtest": {
+            "version_code": 126,
+            "version_name": "0.9.75-beta.1-gridmates-icon-playtest",
+            "source": "96d03402ee8249a9dfd62304d334ad370925caf9",
+            "apk_sha256": "99fcbbfd9101e730251dd3c1ce443dcbef1d6e62e07e8f5ebe3401782baf2479",
+            "evidence": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557",
+            "artifact": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557/artifacts/15004778367",
+            "save_rehearsal": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/45577040557/artifacts/15005144036",
+            "candidate_record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/1e0f804ab09a3c00022338ad3a35d43fc3715631/docs/devlog/2026-11-25_WORD_SEARCH_GRIDMATES_LAUNCHER_STANDARD.md"
+          },
           "signing_rehearsal": {
             "version_code": 121,
             "version_name": "0.9.75-beta.1",
@@ -208,6 +219,7 @@
           "launcher_icon_standard": "https://github.com/EdenP-Development/Eden-Development-Standards/blob/9821e84330057c7744ff0f84ae3e85d380445c57/branding/gridmates/app-icons/v1.0/README.md",
           "durable_archive": {
             "status": "private Drive upload and complete retrieval; SHA256 and CRC verified against provider; inner APK hash matched existing registry",
+            "version_code": 126,
             "date": "2026-11-30",
             "artifact_zip_sha256": "974554bec03542b8139548780a818a0ed5f5cfef509df259ed311521b537b8cf",
             "verification_zip_sha256": "142f94e00b7bcd4743f7d662220ac74c3525ccccb2113b286a66f35040ffbf87",
@@ -226,7 +238,7 @@
           "key_custody": "unverified"
         }
       ],
-      "status": "word_search_beta_gridmates_launcher_playtest_verified",
+      "status": "word_search_beta_woodland_music_playtest_verified",
       "candidate": {
         "source": "9b47e8e8aee4d8d94e8fcab3e5b461d6f7b31107",
         "branch": "feature/ws77-woodland-album-v120-2026-11-24",
@@ -268,13 +280,13 @@
       },
       "audit_candidate_scope": {
         "persistent_qa": 120,
-        "signed_beta_candidate": 126,
+        "signed_beta_candidate": 127,
         "startup_branch": "feature/shared-startup-branding-2026-11-25",
         "startup_failed_runs": [
           45573661331,
           45573661287
         ],
-        "status": "Woodland opening restore and opt-in Cozy Puzzle packaging verified. Full illustrated public catalog, signed handset candidate and Together scope pending.",
+        "status": "Signed 127 passed the 126 Android upgrade, test save retention and offline soundtrack controls. The 21 Woodland mappings are reviewed. Public catalog wiring, handset acceptance and Together scope remain open.",
         "startup_draft": "https://github.com/EdenP-Development/GridMates-Word-Search/pull/200",
         "startup_verified_source": "0f66be0a5e28784d5e8d92293f934252a2149201",
         "startup_qa_run": 47551774205,
@@ -284,7 +296,7 @@
           47551232334,
           47551232339
         ],
-        "readiness": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/b44fad4347c131086ea566f0079ee4e0c53068c4/docs/BETA1_ITCH_READINESS.md",
+        "readiness": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/252b78488ab502626d6ab1453ac104fba6d59055/docs/BETA1_ITCH_READINESS.md",
         "record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/c5936de60a60fe4e867063d3268671c798d8b26e/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_HUB_ALIGNMENT.md",
         "scope_review": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/00a5fce059049d037a7ada0cb8ad4a6ea0756536/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_SOUNDTRACK_SCOPE_AUDIT.md",
         "opening_restore_source": "95641a566306d5bedce95f5960e8b0ed66e574db",
