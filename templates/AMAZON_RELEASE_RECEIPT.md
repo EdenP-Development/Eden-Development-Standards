@@ -1,4 +1,8 @@
 # Amazon release receipt — Operation Storefront Scout
+
+## Console submission and review record
+Record APK nickname, DRM, saved device count, validation errors and resolution (or unknown), rollout, exact submission timestamp/timezone, estimated publication date, actual review result, feedback/fix/resubmission, public listing and store-installed verification as separate fields. See AMAZON_APPSTORE_READINESS.md for observed sequence. No submission implies approval.
+
 Fill per exact candidate. Pending is not passed. Reuse master RELEASE_CHECKLIST.md, rights receipt and data handling register; no duplicate evidence. Keep account identifiers, contact details, tester data and raw console captures private.
 Product / channel / date / reviewer:
 Source SHA / artifact SHA256 / package / versionCode / versionName / signer:

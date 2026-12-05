@@ -1,5 +1,9 @@
 # Google Play readiness receipt
 
+## Transfer to Google Play — preparation only
+Reuse the candidate/evidence discipline, policy page and factual data inventory (revise for actual Play-delivered app), authentic assets, support/brand decisions, rights receipts, reviewer steps, console error triage and post-publication verification. Do not reuse Amazon privacy labels, content ratings, export attestation, device filtering, DRM, rollout eligibility or approval as Play determinations. Recheck official Play requirements for actual account type, identity/public contact, AAB and Play App Signing, upload key vs app-signing key, target API and native compatibility, Data safety, audience/Families, permissions, app access, content/ads declarations, testing and production access, pricing/territory and rollout. Plan genuine tester recruitment before opening a closed test if required; no assumption Amazon reviewers or installs count. No Play account, fees, key transfer, or publishing authorized. Keep Google Play scope separate until owner selects an app and release.
+
+
 Product / intended channel / date: TBD
 Policy review date and official sources: TBD
 Owner authorization: Not approved

@@ -1,5 +1,14 @@
 # Release checklist
 
+## Storefront pilot lessons — 2026-12-05 (submission checkpoint)
+First marketplace pilot: GridMates: Sudoku Beta 4 Build35 successfully submitted to Amazon at 15:40 PST Dec 5; Amazon estimates go-live before 16:00 PST Dec 10. Approval and public listing not yet verified. Evidence: SUDOKU_AMAZON_SCOUT.md B4-AMZ-06. Treat this as operational learning, not evidence of legal compliance or platform acceptance.
+- Freeze one exact signed candidate; record package, version, signer, source, hash, artifact expiry and archive recovery. Never rebuild to fix a console-only validation issue. Preserve existing installs and save backups; same-channel continuity matters, cross-store migration only if explicitly in scope.
+- Prepare reusable assets and accurate listing copy, developer/brand identity, support and privacy contacts, product-specific public policy with data/permission tables, retention and peer disclosures, rights provenance, reviewer instructions and physical test evidence before upload. Use actual screenshots and disclose absent features accurately.
+- Distinguish draft, upload, automatic device eligibility, physical test, submission, approval, live listing and store-installed verification. Record each independently. A public beta is not a staged percentage rollout.
+- Check actual required fields, autosave and validation errors before changing code. Save or re-open the release as needed, compare displayed state with persisted fields, try another browser if needed, escalate reproducible errors with sanitized evidence. Do not guess the root cause.
+- Retain rejection/reviewer feedback verbatim in authorized private evidence, public-safe reason and linked issue in product handoff; reproduce, fix only the implicated issue, repeat affected QA, pin replacement artifact and resubmission result. Preserve original receipt. On approval verify real listing, supported devices, installed version, clean launch, core gameplay, saves, offline and nearby behavior as applicable, policy/support links, and only then mark channel live. Record after-action lessons with actual results. No private console IDs, personal contact details or credentials in public Git.
+
+
 Before first persistent test distribution, complete the new-project signing gate in SIGNING_KEY_MANAGEMENT.md: record channel identity, verify dedicated Android internal signer and independent encrypted recovery, confirm selected-repository secret scope, and retain the signed artifact and receipt. Disposable CI fixtures remain distinct from persistent testing. Production approval remains separate.
 
 - [ ] Identify channel, previous accepted APK, package, signer and version.

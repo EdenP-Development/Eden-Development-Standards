@@ -76,7 +76,7 @@
         "next": "Beta 3 development; outstanding housekeeping: public verification, durable APK/art archive and reviewed source promotion",
         "archive_verification": "Original GitHub ZIP and inner APK SHA256 matched recorded hashes; ZIP CRC passed. Unshared My Drive upload, metadata size and subsequent complete Drive retrieval SHA256 verified 2026-11-30. Private locator retained outside public repository. No fresh signature verification or public download comparison."
       },
-      "status": "beta3_signed_owner_upgrade_accepted_public_bytes_unverified_beta4_development",
+      "status": "beta4_amazon_submitted_review_pending_itch_public_bytes_unverified",
       "future_google_play": {
         "proposed_package_id": "com.playereden.gridmates.sudoku",
         "status": "long_term_not_configured",
@@ -105,7 +105,25 @@
       },
       "active_development": {
         "branch": "feat/beta4-calibration",
-        "status": "development_only_not_release_candidate"
+        "status": "beta4_build35_frozen_amazon_review_pending"
+      },
+      "amazon_beta4_submission": {
+        "status": "submitted_review_pending",
+        "version_code": 35,
+        "version_name": "1.0.0-beta.4",
+        "package_id": "com.playereden.gridmates.sudoku.beta",
+        "source": "3a4cc4f1f76956a8614cc41e09050dd4b4a077e2",
+        "submitted_at": "2026-12-05T15:40:00-08:00",
+        "estimated_go_live_before": "2026-12-10T16:00:00-08:00",
+        "evidence": "SUDOKU_AMAZON_SCOUT.md#b4-amz-06--first-amazon-submission-successful-2026-12-05",
+        "artifact": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/47299058940/artifacts/15823859693",
+        "artifact_expires": "2026-12-18T08:51:13Z",
+        "privacy_url": "https://eden-practical.pages.dev/sudoku-privacy",
+        "public_url": null,
+        "installed_certificate_sha256": null,
+        "device_eligibility": "12 Fire tablet configurations; no TV or automotive",
+        "archive_status": "durable Build35 recovery not confirmed",
+        "next": "Review outcome, verified listing and store-installed gameplay; preserve original candidate and record actual feedback."
       }
     },
     {
