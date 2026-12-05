@@ -7,7 +7,7 @@ Supersedes dated PORT-04 status rows for coordination, not their historical evid
 | Product | Preserve / adopt when useful | Next product-owned gate |
 | --- | --- | --- |
 | Sudoku | Release reference; existing shared audio, curated identity, reactions and coach; preserve separate Beta2 public and Beta3 owner candidate | Beta4 calibration and accepted candidate; Amazon scout owns privacy/audience/store review; archive accepted builds |
-| Word Search | Own books, albums, backups, result cards; shared branding/audio only when helpful | Reconcile QA120 and beta126 with active branch; failed startup checks remain unresolved; handset and final disclosure |
+| Word Search | Illustrated books, albums, backups and result cards. Shared startup verified on Android. Exact Cozy Puzzle tracks ready for integration. | December 5 review keeps signed 126 as owner fallback. Review the launch books, prepare audio and decide the public Together scope before final handset and policy checks. [Current Beta 1 plan](https://github.com/EdenP-Development/GridMates-Word-Search/blob/00a5fce059049d037a7ada0cb8ad4a6ea0756536/docs/BETA1_ITCH_READINESS.md) |
 | Grid Hunt | Own Academy/expedition progression and earned ledger; QA609 upgrade receipt | Consolidated physical review, public scope and OS backup decision (allowBackup=true); no mandatory multiplayer |
 | Crossroads | Frozen offline beta, deterministic rules, existing startup/identity | Resolve permanent signed candidate receipt, final package and physical acceptance; no new feature scope solely for alignment |
 | Sector Rebound | Standalone approved identity, maze/combat, existing 2.5s branding direction | Separate touch failure and actual two-device play, permanent beta identity, signed candidate and disclosures |
