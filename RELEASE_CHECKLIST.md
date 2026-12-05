@@ -51,3 +51,7 @@ Apply the detailed procedure in [Disaster recovery](DISASTER_RECOVERY.md#port-22
 - [ ] Signing-key recovery, actual APK signature verification, physical upgrade, rights/security and owner publication approval separately satisfied as applicable; no inference from archive pass.
 
 Missing durable recovery of required release bytes blocks distribution under the existing policy. Internal QA may continue with documented gaps; no automatic publication, credential changes or cleanup.
+
+## Owner delivery accessibility — 2026-12-05
+
+For every cumulative owner APK delivery, record a verified authenticated mobile-accessible download URL in the project handoff alongside the exact source, version, signer, APK hash, archive and receipt. Confirm the linked bytes match the original artifact through authorized retrieval; do not substitute a rebuild, public sharing or expiring local-only path. Maintain independent recovery under PORT-22D. Record owner feedback with its actual scope; a general successful playtest is not proof of every physical test or public authorization. Prefer ChatGPT Work for integrated project execution and selectively use local tools where necessary; all tools must leave durable GitHub continuity. This supplements existing release gates and does not authorize any publication.

@@ -1,3 +1,7 @@
+## Operation Phosphor — Preview 40 owner baseline (2026-12-05)
+
+Owner confirmed replacement install, working game and satisfactory appearance; locked private cumulative Preview 40. [Archive](https://github.com/EdenP-Development/Operation-Phosphor/releases/tag/preview-40) · [exact APK](https://github.com/EdenP-Development/Operation-Phosphor/releases/download/preview-40/Operation-Phosphor-Preview-40.apk) · [handoff](https://github.com/EdenP-Development/Operation-Phosphor/blob/e31955e4a9aec897db98a0c6996c1ab5e98c9841/docs/CURRENT_DEVELOPMENT_HANDOFF.md). Canonical gameplay 170/170, browser 11/11, JVM 25/25, instrumentation 5/5 and actual archived 32→38→40 emulator upgrade passed. Independent recovery and authenticated retrieval documented by Codex; GitHub asset digest checked in ChatGPT. Full physical device matrix remains unconfirmed; no public release approval, no production signer change. Next bounded OP-AUDIO-01A shared soundtrack reference review; rights and actual assets separately gated. Browser RC8 public version unchanged.
+
 # PORT-04 — Shared standards adoption audit
 
 ## AUDIT-FIX-05 — Current adoption checkpoint (2026-11-29)

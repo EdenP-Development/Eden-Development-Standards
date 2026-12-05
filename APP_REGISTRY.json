@@ -1545,7 +1545,7 @@
     {
       "name": "Operation Phosphor",
       "repository": "EdenP-Development/Operation-Phosphor",
-      "status": "browser_first_android_preview_active_development_progressive_godot_physical_pending",
+      "status": "browser_first_android_preview_40_owner_accepted_active_development_progressive_godot",
       "channels": [
         {
           "name": "itch.io browser",
@@ -1558,13 +1558,14 @@
           "package_id": "com.projectcathode.phosphor.preview",
           "certificate_sha256": "e117de08f6e5cab47f04f2a7e79f451d95044f7b8a610b8c53eac42550f4f42e",
           "key_custody": "intentionally shared test-only key, not production",
-          "last_verified_version_code": 11,
-          "last_verified_source": "143a6e2fd6d6ef27674a116884dcd288bb6d8176",
-          "last_verified_apk_sha256": "6bda70b635bed8c9a13319a3977b8c5659e3306212429e978cfda87628eef43b",
-          "evidence": "https://github.com/EdenP-Development/Operation-Phosphor/actions/runs/36834853558",
-          "physical_acceptance": "pending",
-          "upgrade_evidence": "https://github.com/EdenP-Development/Operation-Phosphor/actions/runs/36958423611",
-          "upgrade_scope": "emulator synthetic version 1 to 2; not version 11 physical acceptance"
+          "last_verified_version_code": 40,
+          "last_verified_source": "d702cd9e2da9da8e425489cfcbdfebce12e70362",
+          "last_verified_apk_sha256": "04d032d7da686dfde6404537dfc710d57b513d11f6fdf760c91d32025658ac71",
+          "evidence": "https://github.com/EdenP-Development/Operation-Phosphor/releases/tag/preview-40",
+          "physical_acceptance": "2026-12-05 owner confirmed install-over, working game and satisfactory appearance; full device matrix unconfirmed",
+          "upgrade_evidence": "https://github.com/EdenP-Development/Operation-Phosphor/blob/e31955e4a9aec897db98a0c6996c1ab5e98c9841/docs/CURRENT_DEVELOPMENT_HANDOFF.md",
+          "upgrade_scope": "actual archived 32→38→40 emulator save preservation; owner replacement install successful, prior installed code and specific fields unreported",
+          "download_url": "https://github.com/EdenP-Development/Operation-Phosphor/releases/download/preview-40/Operation-Phosphor-Preview-40.apk"
         },
         {
           "name": "future production",
@@ -1592,10 +1593,27 @@
         "visibility": "private",
         "previous_repository": "PlayerEden/Operation-Phosphor",
         "active_branch": "feature/mobile-menu-ux",
-        "handoff_commit": "6e16ce9cdadc1865fe3eb065a746be7c54da310b",
-        "scope": "Ownership, connector access, branches and historical Actions verified; new organization-context workflows started at 0a0bed5860b05fa2480d8dbad4e214c951958cef; results pending. Preview 32 durable recovery verified."
+        "handoff_commit": "e31955e4a9aec897db98a0c6996c1ab5e98c9841",
+        "scope": "Ownership, connector access, branches and historical Actions verified; new organization-context workflows started at 0a0bed5860b05fa2480d8dbad4e214c951958cef; results pending. Preview 32 durable recovery verified. Historical transfer checkpoint; current Preview 40 supersedes prior development candidate."
       },
       "current_development_preview": {
+        "version_code": 40,
+        "source": "d702cd9e2da9da8e425489cfcbdfebce12e70362",
+        "apk_sha256": "04d032d7da686dfde6404537dfc710d57b513d11f6fdf760c91d32025658ac71",
+        "apk_size_bytes": 3335257,
+        "archive": "https://github.com/EdenP-Development/Operation-Phosphor/releases/tag/preview-40",
+        "download_url": "https://github.com/EdenP-Development/Operation-Phosphor/releases/download/preview-40/Operation-Phosphor-Preview-40.apk",
+        "handoff": "https://github.com/EdenP-Development/Operation-Phosphor/blob/e31955e4a9aec897db98a0c6996c1ab5e98c9841/docs/CURRENT_DEVELOPMENT_HANDOFF.md",
+        "scope": "Private cumulative owner-accepted development baseline; no production/public approval",
+        "recovery": {
+          "status": "recovery_verified",
+          "date": "2026-12-05",
+          "checks": "Codex authenticated re-download hash matched and independent recovery disk ZIP reopened and verified; ChatGPT checked GitHub asset metadata",
+          "archive_sha256": "40ac67d6ad3b65af3bd96f36681f11ef4a5b49128acbe7b467444fc680f90517",
+          "scope": "Private APK recovery; production signing and public release remain separate"
+        }
+      },
+      "historical_preview_32": {
         "source": "d295004d6dbfc744ec7c6e5c254bfa03a01cd6ed",
         "run": 46559036402,
         "artifact": 15445785268,
