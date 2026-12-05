@@ -15,6 +15,7 @@ If recovery fails, document the limitation and evaluate a separate-package migra
 Read project handoff, latest registry, active PR/issue, source SHA and live CI. Do not assume prior sandbox files exist. Restore from durable artifacts and owner-controlled vault. Verify identity before building.
 
 ## Recovery drill
+Before first persistent Android test distribution, verify primary and independent encrypted recovery copies and private-key operation as specified in SIGNING_KEY_MANAGEMENT.md; record only public-safe status/evidence. Apply equivalent platform-specific recovery requirements where signing or publisher credentials are needed. Existing identities remain unchanged.
 Owner privately verifies backup opens, original certificate matches registry and independent copy is recoverable. Record only status/date in public registry. Repeat before major releases and after storage changes.
 
 ## PORT-09 — Owner recovery readiness checkpoint (2026-11-26)
