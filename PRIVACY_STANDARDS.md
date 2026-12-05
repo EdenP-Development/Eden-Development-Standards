@@ -22,6 +22,12 @@ Review actual packaged manifest, dependency tree, source paths and build variant
 ## Disclosures and customer controls
 Prepare product-specific, plain-language privacy documentation from verified behavior, not copied boilerplate. Identify the actual responsible publisher and verified contact; explain data categories, purposes, sharing/recipients, retention, user controls, security limits, and applicable rights and request channels. Cover optional features and external links as relevant. Distinguish intended, implemented and verified behavior. Avoid absolute claims such as zero data collection, completely secure, no network traffic or irreversible deletion unless defensible and precisely scoped. Review legal requirements for actual audiences, jurisdictions, distribution and business arrangements before publication. Do not invent legal identity, contact details or compliance certifications.
 
+## Product privacy policy format
+
+Use the [product privacy policy template](templates/PRODUCT_PRIVACY_POLICY.md) and the release-specific data handling register together. Publish one factual policy for the relevant product and release, with an effective date, linked contents, data and permission inventories, clear retention and deletion criteria, and reachable private contact. Describe what each party can see, where information goes, and which controls change visibility, storage or sharing. Keep technical receipts and historical drafts in their existing locations.
+
+The [website privacy readiness register](website/PRODUCT_PRIVACY_READINESS.md#website-publication-procedure) owns the publication and verification handoff. Use the [brand identity standard](BRAND_IDENTITY.md#publishing) for attribution and verify the responsible publisher particulars separately. A shared support form can be the request route when monitored and appropriate to the release. Ask for only the information needed to understand an inquiry, and keep a reply address optional unless the user wants a reply.
+
 ## Release gates
 Before public beta or update: reconcile exact build inventory, permissions, dependencies, disclosures, user controls and observed behavior. Block unexpected sensitive-data exposure, undisclosed material remote collection, misleading claims, and unresolved serious privacy/security issues. Respect stricter project gates.
 Before paid distribution: repeat against exact accepted artifact; confirm support/privacy request handling, retention and third-party arrangements, rights and applicable legal review.

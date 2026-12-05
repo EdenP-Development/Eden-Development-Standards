@@ -1,5 +1,12 @@
 # PORT-WEB-15 — Portfolio privacy readiness register
 
+## Sudoku Beta 4 policy publication pilot (2026-12-05)
+
+- Policy source: [Beta 4 privacy draft](drafts/sudoku-beta4-privacy.md) at [08d76b1](https://github.com/EdenP-Development/Eden-Development-Standards/commit/08d76b1cc5b6ac3e21f811f38554c22f43b27ec2). [Structured webpage draft](drafts/sudoku-beta4-privacy-preview.html) follows the [product privacy policy template](../templates/PRODUCT_PRIVACY_POLICY.md). Retain the earlier release drafts and the original Beta 4 evidence.
+- Scope: frozen Beta 4, version 1.0.0-beta.4, Build 35, source 3a4cc4f1f76956a8614cc41e09050dd4b4a077e2. [Candidate CI](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47299058940) passed the packaged manifest and dependency audit and signed upgrade checks. Representative traffic and exact Amazon-delivered behavior remain open. Scope the Amazon pilot to compatible Fire tablets in all supported marketplaces, subject to release checks. Keep earlier itch.io releases outside this notice.
+- Publication: pending. Intended canonical route is `/sudoku-privacy`. Use the existing Eden Practical support route and Google Forms. The live support page links to the public responder form. A signed-out check showed optional product or topic and reply email fields, with only the message required. Delivery, monitoring and response retention remain unverified. The intended policy route currently serves the homepage fallback. Confirm the responsible publisher and any required direct contact particulars, applicable audiences and regions, effective date and approved release scope before promotion. Spudacus is the documented publishing name under Eden Practical. It does not establish a legal person or entity.
+- Storefront: keep privacy and content answers provisional until exact-build review confirms how Amazon treats automatic player-card exchanges, other nearby data and preset player communications. Record applicable child privacy, territorial and physical Fire testing outcomes in the existing [Amazon scout](../SUDOKU_AMAZON_SCOUT.md). This entry does not authorize an upload, submission or publication.
+
 ## AUDIT-FIX-03C — Remaining product policy scope (2026-11-29)
 
 Word Search Beta126 source reviewed: main manifest, local SoloStore, GameBackupManager, NearbyCoopRuntime/ViewModel and ResultPostcard; draft b085f34d6cdd8b5b6190d7e674684f90c4836137. Editable display names, nearby TCP and chat differ from Sudoku curated identity; result sharing and local PNG cache need exact field/retention and child privacy review. Grid Hunt QA609 source reviewed: main manifest has no declared internet/location permission but allowBackup=true; local progression/preferences, build-time asset downloads distinct from runtime. Draft 708ad74a78a45ed8725abd895974e56ab656d1ab; final backup rules and public scope unresolved. Sector Rebound existing source-pinned privacy review and data register aligned into draft 728c7df4437c2e590c4c70bc97af087407d688c8; no permanent signed candidate, final enabled LAN/Daily features or runtime acceptance inferred.
@@ -28,7 +35,7 @@ Baseline 2026-11-28. Coordination record only, not a privacy policy, product dat
 
 | Product | Website availability label | Product notice readiness | Next evidence request |
 | --- | --- | --- | --- |
-| GridMates: Sudoku | Public Android beta | Separate Beta 2 and Beta 3 drafts; neither approved | Verify delivered itch APK and reconcile release identity; exact data inventory, publisher/contact and audience |
+| GridMates: Sudoku | Public Android beta | Separate Beta 2 and Beta 3 drafts and a Beta 4 structured webpage draft; publication pending | Confirm publisher/contact, effective date, exact delivered behavior and audience; see Beta 4 pilot above |
 | The Last Taters | Public browser alpha (0.12 documented) | Unified Alpha 0.12 draft; documented release source reviewed | Product-owned exact release reconciliation, runtime evidence and applicable disclosure/contact requirements |
 | Operation Phosphor | Public browser game | Unified RC8 draft; targeted source reviewed | Exact itch artifact, runtime network/storage verification, contact and audience |
 | GridMates: Word Search | In development | Unified Beta126 source draft | Release-specific data inventory, storage, permissions and runtime |
@@ -57,7 +64,9 @@ Unknown / Draft / Source reviewed / Exact artifact verified within stated scope 
 
 ## Website publication procedure
 
-Use PRIVACY_STANDARDS.md, GOOGLE_PLAY_READINESS.md and website/PUBLIC_UPDATE_CONTRACT.md. Read latest product handoff; review current applicable official store requirements at release. Confirm exact distributed behavior, actual publisher, monitored private contact, applicable audience/rights obligations and effective date. Obtain owner approval before publishing a product policy. Keep historical versions by release/channel; test stable HTTPS URL and update site validation and sitemap where appropriate. Do not substitute newer draft for older public build. Product team owns in-app and storefront links; this register does not authorize their modification.
+Use [Privacy standards](../PRIVACY_STANDARDS.md), the [policy template](../templates/PRODUCT_PRIVACY_POLICY.md) and the [public update contract](PUBLIC_UPDATE_CONTRACT.md). Read the latest product handoff and current official requirements for the intended store and markets. Confirm exact distributed behavior, actual publisher, monitored private contact, applicable audience and rights obligations, and effective date. Obtain owner approval before publishing. Preserve drafts and earlier notices by release and channel. Keep unresolved candidates outside `website/public`.
+
+Publish the approved page at a stable public HTTPS URL. Add version-labeled links from the product page and the website privacy notice and update the sitemap where appropriate. Run the existing integrity and browser checks for the release revision. Verify the exact Cloudflare deployment, then request the canonical URL and its HTML alias without signing in. Check returned policy content, canonical metadata, published links and contact route, since a generic homepage fallback can also return a successful response. Record the effective date and verification results in the handoff. Product teams own any in-app and storefront links.
 
 ## Current shared gates
 

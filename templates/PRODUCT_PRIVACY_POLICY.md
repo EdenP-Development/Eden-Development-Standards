@@ -1,6 +1,26 @@
 # Product privacy, data handling and player safety policy — reusable template
 
-PREPUBLICATION TEMPLATE. Replace bracketed instructions with verified product-specific statements. Keep every heading, including features not offered. Say "This version does not offer [feature]" where verified; unknown is an internal release blocker, not a public assertion of absence. Do not describe planned features as existing, or imply consent to future collection. Publish one readable product-specific policy, not this template. Use the existing DATA_HANDLING_REGISTER.md and release receipt as supporting evidence, not separate public policies. Remove internal notes before publication.
+PREPUBLICATION TEMPLATE. Replace bracketed instructions with verified product-specific statements. Cover every applicable topic. Combine related topics under descriptive headings where that improves navigation. Address absent features when the distinction matters to readers. Say "This version does not offer [feature]" where verified; unknown is an internal release blocker, not a public assertion of absence. Do not describe planned features as existing, or imply consent to future collection. Publish one readable product-specific policy, not this template. Use the existing DATA_HANDLING_REGISTER.md and release receipt as supporting evidence, not separate public policies. Remove internal notes before publication.
+
+## Page format
+
+Use a product title, version and platform scope, verified publisher, actual effective date, short factual overview and a linked table of contents. Use numbered, descriptive sections with stable anchors. State specific behavior, limits and controls in plain language. Keep marketing language, absolute assurances and internal release notes out of the published copy.
+
+### Data inventory
+
+| Information and source | Purpose | Storage and recipients | Retention or clearing event | User control |
+| --- | --- | --- | --- | --- |
+| [Specific data fields and where they come from] | [Feature or operational need] | [On-device, peer, publisher or service provider] | [Actual duration, event or criteria] | [Available access, choice, export or deletion] |
+
+Give separate rows to device-only records, discovery visible before joining, information exchanged after admission, temporary messages or profiles, exported files and support submissions as applicable. Include automatic exchanges and what happens when a user mutes, disconnects, clears app storage, or removes a backup. Identify copies a peer or external provider may keep.
+
+### Permission inventory
+
+| Packaged permission or scoped access | Feature and purpose | User choice or limit |
+| --- | --- | --- |
+| [Platform identifier and plain-language name] | [Why the release uses it] | [When it applies and what is accessible] |
+
+Reconcile the exact packaged manifest and dependencies. Identify library-added permissions, distinguish internal component protections from permissions requested by the app, and describe picker-based file access separately from broad storage permission.
 
 ## 1. Product and scope
 [Product, actual responsible publisher, release/version/channel, effective date, applicable platforms and policy scope. Distinguish website/store behavior.]
@@ -50,4 +70,7 @@ PREPUBLICATION TEMPLATE. Replace bracketed instructions with verified product-sp
 [Verified responsible publisher and monitored private privacy/safety request channel; ordinary feedback route separate in purpose, not a substitute for private contact. Include required contact/address details where applicable.]
 
 ## Internal release review — remove from public copy
+
+Use one stable HTTPS route per product and a release-specific revision history. Keep drafts outside the deployed site. Prepare links from the product page and the website privacy directory, and coordinate any in-app or storefront link separately with the product owner. Update the production sitemap when applicable. Verify anonymous HTTPS access, the correct policy content, canonical URL, link targets and mobile layout after deploying the approved revision. Follow the [website publication procedure](../website/PRODUCT_PRIVACY_READINESS.md#website-publication-procedure).
+
 Use existing data register and release receipt. Record exact candidate, source/manifest/dependencies, scoped runtime evidence, feature-by-feature not-applicable rationale, audience and legal/store review (COPPA, Amazon UGC/communication and privacy labels, Google Play Families/Data safety as relevant), unresolved requirements, approved publisher/contact, date, owner approval, stable public URL and in-app/store link checks. Reopen affected sections before material changes. Verify current official requirements at release. One document does not replace actual compliance or stricter Eden Comms gates.
