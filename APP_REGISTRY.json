@@ -1649,19 +1649,17 @@
         {
           "name": "stable internal test",
           "package_id": "com.edenpractical.inventory",
-          "certificate_sha256": null,
-          "key_custody": "owner setup and independent backup pending",
+          "certificate_sha256": "7ee0cdd5f36d25f88dfa8762bb714f817de27d80da44bd4bde540b8919c066e3",
+          "key_custody": "Generated internal-only PKCS12 verified against supplied password and Base64; delivered through conversation attachments; independent encrypted owner recovery pending",
           "secret_names": [
-            "EDEN_INTERNAL_KEYSTORE_BASE64",
-            "EDEN_INTERNAL_KEYSTORE_PASSWORD",
-            "EDEN_INTERNAL_KEY_ALIAS",
-            "EDEN_INTERNAL_KEY_PASSWORD",
-            "EDEN_INTERNAL_SIGNER_SHA256"
+            "EDEN_INVENTORY_INTERNAL_KEYSTORE_BASE64",
+            "EDEN_INVENTORY_INTERNAL_KEYSTORE_PASSWORD"
           ],
           "last_accepted_version_code": null,
           "last_accepted_source": null,
           "last_accepted_apk_sha256": null,
-          "physical_acceptance": "pending"
+          "physical_acceptance": "pending",
+          "secret_scope": "Organization; intended Eden-Inventory only, owner reports created; access verification pending"
         },
         {
           "name": "future public Beta 1",
@@ -1673,11 +1671,9 @@
       ],
       "development_checkpoint": {
         "date": "2026-12-05",
-        "milestone": "PR 18 candidate and installed APK identity preflight merged",
-        "source": "87357069390375296943e16532ba9cdbcb7ad1e9",
-        "verification": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/47495983132",
-        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/blob/main/docs/CONTINUE_HERE.md",
-        "limitations": "Ordinary Android CI passed; stable internal signing, cross-run APK builds, physical in-place upgrade and document-picker JSON recovery remain pending. No public release approved."
+        "milestone": "INV-B1-02 two-secret signing alignment on PR 23",
+        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/pull/23",
+        "limitations": "Owner reports secrets created; local signer identity verified; workflow merge/actual signed builds and physical acceptance pending. No release authorization."
       }
     }
   ]
