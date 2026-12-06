@@ -38,6 +38,15 @@ PORT-48 — 2026-12-06. Searchable cross-project incident index, not a new manda
 | LL-027 | Splash timeout or round transition incorrectly starts/restarts music | Design/diagnostic candidate; synthetic classifier only | Separate real gesture, readiness and authoritative context |
 | LL-028 | Hosted CI stops before test steps; local QA needed | Documented fallback recipe; execution not established here | Run same isolated browser checks locally with explicit evidence |
 
+| LL-029 | Connection cancellation waits behind blocked writer; stale callbacks | Source implementation and test design; physical timing open | Independent cancellation fallback and attempt generation |
+| LL-030 | Text truncation splits Unicode; UI and validation disagree | Historical source correction; automated checks pending in record | Use consistent code-point validation, reject invalid paste |
+| LL-031 | UI declares delivery or success before actual operation | Historical source correction; verification pending in record | Distinguish queue acceptance, write, peer ACK and read |
+| LL-032 | Unknown stock treated as zero; repeated shortage transfer duplicates demand | Source design and merged feature history; physical acceptance open | Explicit linked IDs, unknown state and transactional pending-demand offset |
+| LL-033 | Navigation wraps; filled input labels disappear | Owner screenshot evidence; correction merged, physical review open | Use equal-height adaptive tabs and persistent associated labels |
+| LL-034 | Diagnostic sources disagree or a missing reading looks healthy | Prepared diagnostic acceptance recipe; not executed in source record | Separate absent, inaccessible, measured and unknown evidence |
+| LL-035 | Recovered project starts but original snapshots or gameplay may differ | Historical clean-checkout startup verification; interactive gate open | Preserve separate snapshots, pin engine and verify startup independently |
+| LL-036 | Latest documentation commit mistaken for deployed website; CI mistaken for live visual check | Verified deployment receipt; independent live visual gate open | Match public content revision and separate evidence types |
+
 ## LL-001 — Client-specific GitHub routing
 Observed Nov30: installed Windows client repeatedly routed mutations toward Work while reads worked; switching Instant did not help. Same account desktop browser successfully merged a reviewed PR; Android previously supported direct development. Root cause unknown, not proven permanent restriction. Use available authorized client; never bypass permissions or merge merely for testing. Retest on meaningful change. [Detailed study](toolkit/CHATGPT_CLIENT_COMPATIBILITY_2026-11-30.md) and [merge receipt](https://github.com/EdenP-Development/Eden-Comms/commit/30cee6e81cf8713bf5b1ad15056e0df90b8248a6). Applicable to every repository.
 
@@ -121,6 +130,30 @@ Generalized from authorized private arcade project design review: delayed startu
 
 ## LL-028 — Hosted CI stops before test steps; local QA needed
 Generalized from authorized private simulation project local QA guide: hosted failures before any test steps do not establish exhausted allowance or broken gameplay. Use existing exact checkout, isolated virtual environment, compatible Playwright/Chromium, controlled seeded fixtures and local capture manifest. Record actual PASS/FAIL and preserve console output; do not mutate player saves or auto-publish. First dependency setup needs internet; no hosted Actions minutes used by local execution. Browser tests do not certify physical Android performance/thermal behavior. Guide is a procedure, not proof a new test ran. Private detailed source remains in authorized project. See [toolkit](DEVELOPMENT_TOOLKIT.md) and LL-016.
+
+## LL-029 — Connection cancellation waits behind blocked writer; stale callbacks
+Eden Comms M2r arms independent forced closure before optional graceful send; target 1200ms, not hard real-time guarantee. Close immediately if scheduler/writer rejects submission; idempotent registry handles late resources. Invalidate attempt generation before disposal; discard stale callbacks and recheck changed link at setup/authentication boundaries. Foreground watcher supplements boundary checks; no claim of actual router/camera/socket timing. Adapt lifecycle principles, not security protocol. [Record](https://github.com/EdenP-Development/Eden-Comms/blob/09ef263e241850fae45756d5f9f608f452d5794b/docs/M2R_WIFI_CANCELLATION_RECOVERY_QA.md).
+
+## LL-030 — Text truncation splits Unicode; UI and validation disagree
+Eden Comms M6-E found UTF-16 take(280) could split surrogate pairs and disagree with 280-code-point wire limit. Use common draft policy on candidate and IME/button send; show code-point count; reject invalid/oversized input, preserve draft. Code points are not grapheme clusters; choose correct unit for product contract. Historical source/test implementation, no physical IME or interoperability claim. [Record](https://github.com/EdenP-Development/Eden-Comms/blob/09ef263e241850fae45756d5f9f608f452d5794b/docs/M6_E_TEXT_COMPOSER_ACK_RECOVERY_AUDIT.md).
+
+## LL-031 — UI declares delivery or success before actual operation
+Eden Comms M6-E clears draft only after real local queue acceptance, preserves on refusal, clears stale queue feedback on write; truthful peer-app ACK is not human read receipt. Bound message timeline, respect manual scroll, offer jump to latest; actual screen-reader and device checks separate. Apply same event-evidence distinction to save/export/purchase/reward flows, without copying transport. [Record](https://github.com/EdenP-Development/Eden-Comms/blob/09ef263e241850fae45756d5f9f608f452d5794b/docs/M6_E_TEXT_COMPOSER_ACK_RECOVERY_AUDIT.md).
+
+## LL-032 — Unknown stock treated as zero; repeated shortage transfer duplicates demand
+Inventory INV-04A–E: group duplicate requirements by linked stock ID, check scaled integer bounds even when quantity unknown, distinguish unknown from zero. Exclude unknown from confirmed shortage transfers; subtract existing unchecked linked shopping entries, not checked/unlinked; explicit destination and confirmation, transactional write, no stock mutation. Per-list demand target, not reservation across projects. Handoff documents implementation and regression additions; individual latest test results not established here. [Record](https://github.com/EdenP-Development/Eden-Inventory/blob/da647c9f672d048ebba868e284e84a7da64395bf/docs/CONTINUE_HERE.md).
+
+## LL-033 — Navigation wraps; filled input labels disappear
+Inventory Build100003 screenshots showed INVENTORY wrapping final letter, uneven tabs, bulky backup action and disappearing labels. INV-UI-01A applies LL-015: mixed-case 52dp equal tabs, bounded autosizing, semantic labels, 48dp action height; 90dp-per-tab measurement test. INV-UI-01B persistent labels associated with generated input IDs and scrollable forms, PR30 merged after green CI per handoff. Physical keyboard/large text acceptance separate. Existing functional validation and storage unchanged. [Record](https://github.com/EdenP-Development/Eden-Inventory/blob/da647c9f672d048ebba868e284e84a7da64395bf/docs/CONTINUE_HERE.md).
+
+## LL-034 — Diagnostic sources disagree or a missing reading looks healthy
+Generalized from authorized private Windows utility acceptance plan: compare same-session diagnostic sources and native OS UI before assigning cause; distinguish missing source from inaccessible source, preserve positive warning even with incomplete coverage, never invent hardware or volume readings. Use synthetic fixtures for risky/unavailable conditions, disposable non-elevated checkout without personal reports, sanitize evidence, no automatic repair or forced elevation. Prepared test plan, not verified root-cause resolution. Private details remain in product context.
+
+## LL-035 — Recovered project starts but original snapshots or gameplay may differ
+Generalized from authorized private Godot recovery handoff: preserve original snapshots and SHA256 manifests separately, retain unique planning notes and recovered source edits, choose explicit working baseline; clean checkout with exact engine imported and ran main scene 120 frames, both exit zero per historical record. Startup success does not establish actual gameplay loop, export, co-op or release. Private paths and implementation details stay private. See [recovery standard](DISASTER_RECOVERY.md) and [starter guide](starters/README.md).
+
+## LL-036 — Latest documentation commit mistaken for deployed website; CI mistaken for live visual check
+Website PORT-WEB-48F records final public revision 4243252, integrity 47685649666 and browser 47685649745 passed; 17 pages, 277 local references, 80 theme/embed cases, zero errors/failures. Canonical production deployment a52f0fd6 verified for exact public revision. Later unrelated docs commits need not imply content drift or require duplicate deployment. Direct live retrieval inaccessible at that checkpoint; do not claim actual route/visual acceptance from fixtures. Preserve generated feed blocks and separate feed-sync freshness. [Record](website/CONTINUE_HERE.md).
 
 ## Portfolio-wide operating practice — owner direction (2026-12-06)
 
