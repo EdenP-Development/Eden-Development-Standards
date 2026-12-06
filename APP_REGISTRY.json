@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05",
-  "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths.",
+  "updated": "2026-12-06",
+  "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
       "name": "GridMates: Sudoku",
@@ -41,14 +41,23 @@
             "GRIDMATES_SUDOKU_BETA_KEYSTORE_BASE64",
             "GRIDMATES_SUDOKU_BETA_KEYSTORE_PASSWORD"
           ],
-          "last_accepted_version_code": 31,
-          "last_accepted_version_name": "1.0.0-beta.2",
-          "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/45479430913",
-          "last_accepted_source": "c59bdf6860f7ff3ea0e01e28fe63643a7ac5342c",
-          "publication": "owner reported published 2026-11-24; live download verification pending",
+          "last_accepted_version_code": 35,
+          "last_accepted_version_name": "1.0.0-beta.4",
+          "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/47299058940",
+          "last_accepted_source": "3a4cc4f1f76956a8614cc41e09050dd4b4a077e2",
+          "publication": "owner reported published 2026-12-05; independent exact public download verification pending",
           "public_url": "https://sir-spudacus.itch.io/gridmates-sudoku",
-          "last_accepted_apk_sha256": "28f9fb4888f6ee32e960d22152b84aeed4daef55e9ec0230cb53725daa50b89c",
-          "latest_signing_preflight": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46122329370"
+          "last_accepted_apk_sha256": "99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39",
+          "latest_signing_preflight": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46122329370",
+          "previous_accepted_release": {
+            "version_code": 31,
+            "version_name": "1.0.0-beta.2",
+            "source": "c59bdf6860f7ff3ea0e01e28fe63643a7ac5342c",
+            "apk_sha256": "28f9fb4888f6ee32e960d22152b84aeed4daef55e9ec0230cb53725daa50b89c",
+            "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/45479430913",
+            "publication": "owner reported published 2026-11-24; live download verification pending"
+          },
+          "acceptance_scope": "owner reported overall positive playtest and signed Solo continuity; individual physical cases not separately established"
         }
       ],
       "candidate": {
@@ -142,6 +151,15 @@
         "evidence": "https://github.com/EdenP-Development/SudokuTogether/commit/1a9c7c894affc2e4867a583459f37dbebe90e621",
         "verification": "2026-12-05 repeat public check returned Nov29 Beta3 ZIP and older devlogs; exact new download, devlog and Sound disclosure unverified.",
         "next": "Verify fresh public listing, devlog and download hash; reconcile open release evidence; feedback-led maintenance proposed."
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "b1a31e08137cf3e5d33010ebbb7f2eed90134ee2",
+        "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/b1a31e08137cf3e5d33010ebbb7f2eed90134ee2/docs/PROJECT_HANDOFF.md",
+        "development": "main maintenance; isolated startup audio branch; no new release",
+        "signed_run_confirmed": "47299058940",
+        "recovery": "original signed archive recovery previously documented; independent signer custody pending",
+        "amazon": "last recorded submission review pending; not freshly checked"
       }
     },
     {
@@ -340,6 +358,14 @@
         "opening_restore_run": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47572088544",
         "opening_restore_report": "https://github.com/EdenP-Development/GridMates-Word-Search/actions/runs/47572088544/artifacts/15954249093",
         "opening_restore_and_music_record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/b44fad4347c131086ea566f0079ee4e0c53068c4/docs/devlog/2026-12-05_WORD_SEARCH_WOODLAND_OPENING_AND_MUSIC.md"
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "e4f1c028a756b246671ab307c467a96dab063e15",
+        "handoff": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/e4f1c028a756b246671ab307c467a96dab063e15/CONTINUE_HERE.md",
+        "development": "public Woodland catalog and separate journal namespace/migration; signed owner 127 preserved",
+        "limitations": "public signed update must exceed 127 and preserve unmatched journals and awards; no release approval; run 47686030207 returned cancelled on recheck, earlier emulator failure recorded in handoff; current consolidated success not established",
+        "recovery": "127 durable recovery not verified in this pass"
       }
     },
     {
@@ -449,6 +475,20 @@
         "upgrade_evidence_zip_sha256": "3d8986e93136a88ad3e4c17259024a452e5f8f48c4147b59d0799714fef8af05",
         "scope": "internal QA only; historical permanent signing proof run returned no artifacts; no public acceptance",
         "private_locator": "retained outside public repository"
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "1bb053bbacf89f5f3a5904fc358a218ad77c9888",
+        "handoff": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/blob/1bb053bbacf89f5f3a5904fc358a218ad77c9888/docs/CURRENT_DEVELOPMENT_HANDOFF.md",
+        "source_only_baseline": {
+          "label": "QA763",
+          "source": "6a839c25f094e8fc231a4197f6817da67c523602",
+          "run": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/47586906338",
+          "artifact_id": 15961275640,
+          "status": "run completed success; handoff reports all three jobs passed; no soundtrack-equipped signed acceptance"
+        },
+        "development": "private soundtrack packaging; original archive recovery recorded; do not overwrite historical signed QA receipt without exact APK identity",
+        "recovery": "QA763 original artifact durable recovery not checked"
       }
     },
     {
@@ -1237,6 +1277,17 @@
         "zip_sha256": "70c603e9110c7ccf4bb09a90d4fd251be66b27920ec2da7c2fabea81d46d1c0c",
         "apk_sha256": "911cfdc6143b4d8443448f41e3d6bfe330d94f1c646fe6eda806dc3f0502750b",
         "scope": "disposable debug review only; physical acceptance and private beta signing separate"
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "011fb8c0c48a54c785aa8763b9431283002f0196",
+        "handoff": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/011fb8c0c48a54c785aa8763b9431283002f0196/CONTINUE_HERE.md",
+        "automated_checkpoint": {
+          "source": "340b9927a904b03665eaab8591f4a0a6bab9ae30",
+          "run": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/47598288325",
+          "status": "completed success, consolidated isolated Android QA; not private-signed public beta"
+        },
+        "limitations": "current handoff has older material; newer physical and release candidate evidence not fully reconciled"
       }
     },
     {
@@ -1390,12 +1441,19 @@
         "status": "unshared Drive upload and complete retrieval size and SHA256 verified; ZIP CRC passed; inner APK hash matched packaged receipt; certificate from packaged CI identity receipt only",
         "scope": "internal only; no fresh signature check, installed signer continuity, physical acceptance or public authorization",
         "private_locator": "retained outside public repository"
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "fadb9c78e36e63a09ee1a3f9469b12ce29cc436a",
+        "handoff": "https://github.com/EdenP-Development/Eden-Comms/blob/fadb9c78e36e63a09ee1a3f9469b12ce29cc436a/CONTINUE_HERE.md",
+        "frozen_internal_version_code": 10159,
+        "scope": "preserve existing frozen candidate; physical 0/54 in handoff, NO-SHIP, independent security and signing custody open; private archive restoration recorded"
       }
     },
     {
       "name": "GridMates: Crossroads",
       "repository": "EdenP-Development/GridMates-Crossroads",
-      "status": "permanent_signed_beta1_3002_owner_physical_acceptance_pending",
+      "status": "signed_owner_3004_reported_in_handoff_exact_receipt_reconciliation_pending",
       "channels": [
         {
           "name": "production",
@@ -1512,6 +1570,15 @@
         "native_qa_run": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46217151101",
         "harness_source": "4fdf27de8f8c104c962eb7a9bc5f636ada0b8e81",
         "status": "native QA success; permanent signing execution success independently confirmed via run metadata; physical acceptance pending"
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "e42b0e0a6e320f86022f5253e1221321329e8d2f",
+        "handoff": "https://github.com/EdenP-Development/GridMates-Crossroads/blob/e42b0e0a6e320f86022f5253e1221321329e8d2f/docs/CROSSROADS_CURRENT_HANDOFF.md",
+        "owner_baseline_version_code": 3004,
+        "scope": "handoff identifies existing signed owner build; exact APK hash/source/run not located in reviewed handoff; preserve verified 3002 channel receipt",
+        "development": "soundtrack and release candidate polish; no public publication",
+        "recovery": "3004 receipt and recovery pending"
       }
     },
     {
@@ -1708,7 +1775,12 @@
           "last_accepted_source": null,
           "last_accepted_apk_sha256": null,
           "physical_acceptance": "pending",
-          "secret_scope": "Organization; two secrets confirmed functional by consecutive signed workflows; owner intended Eden-Inventory only"
+          "secret_scope": "Organization; two secrets confirmed functional by consecutive signed workflows; owner intended Eden-Inventory only",
+          "last_verified_version_code": 100003,
+          "last_verified_source": "a3fe2d5962f42ad81308dc8fdb4a4c4d23f8c5f5",
+          "evidence": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/47670147724",
+          "last_verified_apk_sha256": null,
+          "verification_scope": "successful signed workflow plus handoff version and signer-match report; exact APK bytes not independently retrieved in this pass"
         },
         {
           "name": "future public Beta 1",
@@ -1735,6 +1807,34 @@
           }
         ],
         "limitations": "Both archives and APK checksums independently matched receipts; workflow signature checks passed. Independent key recovery, durable owner retention and physical acceptance pending; no public release authorization."
+      },
+      "port48_current": {
+        "observed_date": "2026-12-06",
+        "handoff_source": "661622e26dfbf161f768e901572496bb8614dc3f",
+        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/blob/661622e26dfbf161f768e901572496bb8614dc3f/docs/CONTINUE_HERE.md",
+        "signed_candidate": {
+          "version_code": 100003,
+          "source": "a3fe2d5962f42ad81308dc8fdb4a4c4d23f8c5f5",
+          "run": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/47670147724",
+          "artifact_id": 15996332942,
+          "archive_digest": "sha256:f04805ffbcc9104f10d8f4d0f5c6e74e27e5f3ae320120b4befd94dc71faf064",
+          "expires_at": "2026-12-20T15:59:16Z",
+          "archive_status": "provider digest metadata only; independent retrieval and durable recovery pending"
+        },
+        "development": "post-100003 UI and inventory management changes; no new signed build in reviewed handoff",
+        "acceptance": "owner screenshots confirm launch and selected UI paths; physical upgrade/restore pending"
+      }
+    },
+    {
+      "name": "Eden Ready",
+      "repository": "EdenP-Development/Eden-Ready",
+      "status": "concept_and_development_foundation_no_downloadable_app",
+      "channels": [],
+      "development_checkpoint": {
+        "date": "2026-12-06",
+        "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
+        "milestone": "ER-01 documentation; ER-02 map editor technical spike/platform decision next",
+        "limitations": "no executable app, established package, verified signing preflight, release or reviewed public safety content in inspected evidence; ER-SIGN-01 tracked; do not infer secret status from handoff alone"
       }
     }
   ]
