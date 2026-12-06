@@ -1,3 +1,7 @@
+## Sudoku — Beta 4 release / proposed maintenance transition (2026-12-05)
+
+Owner reports Beta4 published on itch.io Dec5; Amazon submitted same day, review pending. Frozen signed Build35 source 3a4cc4f1f76956a8614cc41e09050dd4b4a077e2, exact intended APK SHA256 99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39. Archive recovery verified per DISASTER_RECOVERY.md; approved devlog art preserved. Product [current handoff](https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta4-calibration/docs/PROJECT_HANDOFF.md) and APP_REGISTRY.json authoritative. Dec5 public recheck still returned Nov29 Beta3 snapshot; new devlog/download hash/disclosure verification pending, not publication failure. Previously recorded notice, physical test and signer custody limits remain open. Prioritize public verification and Amazon outcome, then feedback-led maintenance; recommend directing discretionary engineering toward other active games. No Beta5 start, commercial decision, source promotion or storefront mutation. Historical priorities below superseded for Sudoku only.
+
 # PORT-05 — Development and release priorities
 
 ## AUDIT-FIX-05 — Practical active lanes (2026-11-29)
