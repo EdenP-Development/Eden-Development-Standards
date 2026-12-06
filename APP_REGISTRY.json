@@ -322,7 +322,7 @@
           45573661331,
           45573661287
         ],
-        "status": "Signed 127 passed the 126 Android upgrade, test save retention and offline soundtrack controls. The 21 Woodland mappings are reviewed. Public catalog wiring, handset acceptance and Together scope remain open.",
+        "status": "Signed 127 passed Android upgrade and offline music controls. The Beta 1 audit prioritizes a save-compatible Woodland release path, mixed Quick Play, wider future Daily supply and Garden review. Handset and public scope remain open.",
         "startup_draft": "https://github.com/EdenP-Development/GridMates-Word-Search/pull/200",
         "startup_verified_source": "0f66be0a5e28784d5e8d92293f934252a2149201",
         "startup_qa_run": 47551774205,
@@ -332,7 +332,8 @@
           47551232334,
           47551232339
         ],
-        "readiness": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/252b78488ab502626d6ab1453ac104fba6d59055/docs/BETA1_ITCH_READINESS.md",
+        "readiness": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/d16d00a730a178c445a8118d774d1c74cbbc6a47/docs/BETA1_ITCH_READINESS.md",
+        "product_replay_audit": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/d16d00a730a178c445a8118d774d1c74cbbc6a47/docs/audits/2026-12-06_BETA1_PRODUCT_AND_REPLAY_AUDIT.md",
         "record": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/c5936de60a60fe4e867063d3268671c798d8b26e/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_HUB_ALIGNMENT.md",
         "scope_review": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/00a5fce059049d037a7ada0cb8ad4a6ea0756536/docs/devlog/2026-12-05_WORD_SEARCH_BETA1_SOUNDTRACK_SCOPE_AUDIT.md",
         "opening_restore_source": "95641a566306d5bedce95f5960e8b0ed66e574db",
