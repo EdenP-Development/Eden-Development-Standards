@@ -15,6 +15,15 @@ PORT-48 — 2026-12-06. Searchable cross-project incident index, not a new manda
 | LL-007 | Public site fixture passes but third-party embed has extra requests/storage | Verified observation; legal applicability unresolved | Inspect actual unmocked fresh browser behavior |
 | LL-008 | Dependency scan passes but release assurance still incomplete | Established evidence boundary | Reconcile actual packaged classes/native libraries, scope and outstanding review |
 
+| LL-009 | Malformed or oversized save; unsafe startup normalization | Candidate protections; historical runtime gate passed, individual scope limited | Strict decode, symmetric size bounds, preserve originals |
+| LL-010 | Restore marker remains; repeated backup operation | Candidate protection; compile/build evidence | Block new export/restore until recovery |
+| LL-011 | Duplicate completions; history trimming loses rewards | Verified JVM regression; bounded retention | Deduplicate statistics, separate earned ledger |
+| LL-012 | Invalid achievement duration; wrong cosmetic slot | Verified automated corrections | Filter positive durations; validate category and ownership |
+| LL-013 | Queued cosmetic updates stale; restored name differs from normalized name | Candidate guards; automated compile evidence | Check current state and persist migration transactionally |
+| LL-014 | Transient input mode persists into rematch or resets on reconnect | Verified focused emulator tests | Compare session ID and epoch |
+| LL-015 | Narrow layout squeezes controls; accessibility change breaks test selectors | Verified build; device acceptance separate | Calculate available width, use semantic selectors |
+| LL-016 | Expired workspace; emulator dialog race; stale screenshot | Verified historical recovery | Preserve exact source and artifacts, verify real target state |
+
 ## LL-001 — Client-specific GitHub routing
 Observed Nov30: installed Windows client repeatedly routed mutations toward Work while reads worked; switching Instant did not help. Same account desktop browser successfully merged a reviewed PR; Android previously supported direct development. Root cause unknown, not proven permanent restriction. Use available authorized client; never bypass permissions or merge merely for testing. Retest on meaningful change. [Detailed study](toolkit/CHATGPT_CLIENT_COMPATIBILITY_2026-11-30.md) and [merge receipt](https://github.com/EdenP-Development/Eden-Comms/commit/30cee6e81cf8713bf5b1ad15056e0df90b8248a6). Applicable to every repository.
 
@@ -38,6 +47,30 @@ PORT-46 preview passed fixture tests and owner rendering acceptance. Actual noni
 
 ## LL-008 — Security evidence scope
 Eden Comms frozen 10159 handoff records dependency coordinate screening, class reconciliation, native hashes and restored evidence archives; zero OSV matches did not establish exhaustive security clearance. Physical 0/54 and independent review remained open at inspection. Use exact package inventory, dependency versions, native/DEX reconciliation, scoped scans and independent acceptance where risk warrants. Do not copy security-sensitive implementation or weaken product charter. [Product handoff](https://github.com/EdenP-Development/Eden-Comms/blob/feat/ec-r01c6-session-capabilities/CONTINUE_HERE.md), [asset licensing](ASSET_LICENSING.md). Adapt proportionately to other products.
+
+## LL-009 — Malformed or oversized save; unsafe startup normalization
+STAB-05.01–04 records strict UTF-8 4cf6180, symmetric 64 MiB encoded read/write limit 8a38359, preflight both copies and restored payload, and startup normalization guard 637bcf3. Malformed identity bytes must not be replaced silently; fail closed and retain original bytes. Preflighting arrays increases peak memory; no stress benchmark. Historical quality/unsigned runs passed for subsets; STAB-06.02 reports save emulator gate 45957495632 passed, individual counts not inspected. Do not infer every interruption or physical case passed. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/STAB-05-SAVE-INTEGRITY-HANDOFF.md
+
+## LL-010 — Restore marker remains; repeated backup operation
+STAB-05.03 records 57c8fa9 rejecting new export/restore while pending or committed marker exists; 812be3f tests retained committed marker, unchanged bytes/settings, cleanup without rolling back successful restore. Quality/unsigned evidence recorded; marker deletion durability and storage exhaustion remain separate. Preserve journal and commit evidence rather than overwrite it. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/STAB-05-SAVE-INTEGRITY-HANDOFF.md
+
+## LL-011 — Duplicate completions; history trimming loses rewards
+STAB-05.05–06: fbad349 counts distinct IDs without rewriting history; 3d51276 tests Solo/Co-op/Versus duplicates, quality gate 45953188719 passed. Existing earned ledgers survive record trimming by design; 069cf9f compiled retention fixture, individual execution not established there. Retained 10,000 records bound historical deduplication; evicted LAN IDs are not protected by record lookup. Do not claim lifetime counts or infinite replay protection. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/STAB-05-SAVE-INTEGRITY-HANDOFF.md
+
+## LL-012 — Invalid achievement duration; wrong cosmetic slot
+STAB-06.01–02: 5f11a01 selects fastest positive duration, aa1f94a tests zero and exact boundary, quality 45957993381 passed. 7f50d82 validates category as well as ownership, 85c84e7 wrong-slot fallback regression, quality 45958911100 passed. Preserve valid owned selections and IDs. Physical presentation separate. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/STAB-06-REWARD-INTEGRITY-HANDOFF.md
+
+## LL-013 — Queued cosmetic updates stale; restored name differs from normalized name
+STAB-06.05–06: 39f4389 checks current appearance and room generation before queued send, best-effort not serialized network writes; two-device proof open. a3d7565 writes normalized name within restore transaction rather than post-commit startup migration, 78b2490 updates tests; quality 45961458971 passed, instrumentation execution pending at that checkpoint. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/STAB-06-REWARD-INTEGRITY-HANDOFF.md
+
+## LL-014 — Transient input mode persists into rematch or resets on reconnect
+New round resets selection, partner selection, pending operation and Notes only when prior board absent, session changed or epoch changed. Same-round updates preserve state; no persisted note/history mutation. 13/13 focused API36 tests passed in 44162194038; two-phone LAN pending. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/BETA12_LAN_ROUND_INPUT_MODE_QA.md
+
+## LL-015 — Narrow layout squeezes controls; accessibility change breaks test selectors
+STAB-04.08: five 48dp keys + four 6dp gaps need 264dp; three columns below threshold, split toolbar below 210dp; quality 45947701258 passed. More rows cost height. STAB-04.10–13: update obsolete Hint text selectors to content description; restore board glyph semantics when clearing them threatened GetTextLayoutResult diagnostics. Preserve action semantics and test tags, verify actual bounds and TalkBack before declaring accessibility. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/STAB-04-ACCESSIBILITY-HANDOFF.md
+
+## LL-016 — Expired workspace; emulator dialog race; stale screenshot
+V0.11B recovery: lost transient logs and APK, recovered exact source, rebuilt different bytes and verified independently; 103 JVM and 46 unique native cases accepted. Compose test clock orchestration: auto-advance resolve/display, pause around production IO, deliver frame on Main. Material3 1.3.2 Back may collapse sheet instead of dismissing; use Dismiss semantics and wait for removal. Capture requires unobstructed target window/title and rendered input dock, not just resume. Unsupported downgrade fixture rejected newer JSON; use actual old-version seed then forward upgrade. Do not clear user data or count repeated captures twice. Historical evidence, not current rerun. https://github.com/EdenP-Development/SudokuTogether/blob/b072fffdeb0d1630b2a83f805ca64f6ce965267d/docs/V0.11B_RECOVERY_LOG.md
 
 ## Portfolio-wide operating practice — owner direction (2026-12-06)
 
