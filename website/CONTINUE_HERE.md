@@ -5,6 +5,10 @@ Before investigating a material issue, search the [Eden shared lessons learned l
 # Website — current live handoff (WEB-10.02)
 2026-11-27 ET
 
+## PORT-WEB-48D — Individual game presentation (2026-12-06)
+
+Owner explicitly defers additional artwork/screenshots until available; do not stall editorial improvements or recreate existing visuals. Public commits 9dcdf3af564b8a0e384b02e7e25bfcbdd8ae2a23 (Taters, Phosphor, Sudoku) and fde0974f74b7c0e0eacac3a4579ed64abf17bf36 (Word Search, Grid Hunt, Crossroads, Sector Rebound), nonforced expected-head updates. Seven game pages now emphasize distinct core experiences: Gardener indirect influence and autonomous lives; light-trail arena tactics and Dual Ops; Sudoku companions, themed albums, preset communication and nearby competitive/cooperative play; illustrated puzzle library; fictional landmark and coordinate expeditions; tabletop travel/Solo and same-device Pass & Play under development; arena bank shots and combat roles under development. Sudoku search/social description updated. Existing public availability, screenshots/artwork, Ko-fi, generated news and privacy/safety scope retained. No speculative Colony Book, public Android Phosphor download, Amazon availability, or new game release claims. No new images, CSS, dependencies or routes. Integrity 47676533691 and 47676627393 passed; first browser run 47676533753 passed, final 47676627289 pending at inspection. Next verify exact-head CI and production, then 48E utility presentation, preserving Eden Comms NO-SHIP and directory-only product scope. Fresh visual acceptance remains separate.
+
 ## PORT-WEB-48C — Existing media inventory (2026-12-06)
 
 48B accepted: both integrity and browser runs 47670690050/47670690008 and 47670745469/47670745395 completed success. Cloudflare canonical production deployment 52805795-6123-4178-ac16-d4a266c65141 confirmed success at 2026-12-06T16:04:20.36683Z for exact 1fce8d3a077ef9fe86ff810b7b14a86a3b61d78c.
