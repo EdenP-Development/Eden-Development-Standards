@@ -105,12 +105,13 @@
       },
       "active_development": {
         "branch": "main",
-        "status": "beta4_maintenance_handoff_complete_post_merge_ci_pending",
+        "status": "beta4_maintenance_baseline_verified",
         "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/main/docs/PROJECT_HANDOFF.md",
         "promotion_pr": "https://github.com/EdenP-Development/SudokuTogether/pull/128",
         "maintenance_issue": "https://github.com/EdenP-Development/SudokuTogether/issues/129",
-        "promotion_note": "PR128 final checks passed; merged d7fe944, zero differences vs reviewed head. Main handoff updated cddfa97; subsequent changes documentation only. Post-merge run 47591048961: [{\"name\":\"Android compile, JVM regressions and lint (unsigned)\",\"status\":\"in_progress\",\"conclusion\":null}]. Startup music issue #129 deferred; public verification and Amazon separate.",
-        "promotion_merge": "d7fe94464bcf08793682dcbc0925f0d408bf4abd"
+        "promotion_note": "PR128 final checks passed; merged d7fe944, zero differences vs reviewed head. Post-merge unsigned Android check 47591048961 passed. Main subsequent changes documentation only; startup audio investigation isolated on fix/beta4-startup-music.",
+        "promotion_merge": "d7fe94464bcf08793682dcbc0925f0d408bf4abd",
+        "maintenance_branch": "fix/beta4-startup-music"
       },
       "amazon_beta4_submission": {
         "status": "submitted_review_pending",
