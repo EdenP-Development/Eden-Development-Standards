@@ -4,7 +4,7 @@
 
 ## Soundtrack families
 - Cozy Puzzle: Sudoku and Word Search. Preserve six owner-selected tracks, Warm Puzzle Time main theme, felt piano, acoustic guitar, restrained percussion, warm paperback nostalgia and low-distraction listening. See [versioned library](library/v0.1/README.md).
-- Tabletop Strategy: Grid Hunt and Crossroads, proposed only; independently audition light plucked strings, marimba, wooden percussion, measured rhythmic movement and playful strategy. No approved tracks or mandatory adoption.
+- Tabletop Strategy: Grid Hunt and Crossroads; six retained originals and six verified runtime derivatives in the versioned library. Tabletop Treasury is the preferred main theme. Distribution review and consumer-specific acceptance remain separate; no mandatory adoption.
 - Other Spudacus titles retain individual musical identities. Reuse engineering and suitable cues, not compulsory music. Optional silence always supported.
 
 ## Music Corner and preferences
@@ -52,3 +52,7 @@ Sector Rebound is the designated first standalone context-aware soundtrack pilot
 ## Tabletop Strategy candidate intake — 2026-12-01
 
 First owner-retained audition candidate tabletop-01, Whimsy in the Woods, original Opus stereo 48 kHz M4A, 89.12 seconds, 1590559 bytes, SHA-256 df536c92c27ec5209003e584f75fb0b5b1131a102dafd6002496a2f365bc5684 independently computed from uploaded original. Manifest intake commit 8e8ed8def47cba3f7d336f6e73063a5764276c0f. Private owner-only Drive master folder established under existing Eden Practical archive; original uploaded and readback size/permissions matched, remote byte rehash pending. Private locators remain outside public hub. Suno generation/download dates, track-specific paid-plan entitlement, rights review and runtime derivative pending. Candidate rotation, not final approved theme or authorized distribution. Six-track Cozy Puzzle collection unchanged. Both Crossroads and Grid Hunt should reference shared manifest, not duplicate masters. Continue auditioning distinct complementary tracks.
+
+## PORT-48 — Consumer evidence refresh (2026-12-06)
+
+[Word Search current handoff](https://github.com/EdenP-Development/GridMates-Word-Search/blob/252b78488ab502626d6ab1453ac104fba6d59055/CONTINUE_HERE.md) records signed owner Build 127 with all six Cozy Puzzle tracks and verified Android install-over from 126; handset and public acceptance pending. [Sudoku isolated startup continuity CI](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47593863375) passed at feb82ad0; inspect implementation and physical behavior before promoting fix as a general recipe. [Grid Hunt handoff](https://github.com/EdenP-Development/GridMates-Grid-Hunt/blob/55ad12b89eea1579e97037e8411ad6bba42a091a/docs/CURRENT_DEVELOPMENT_HANDOFF.md) records original Tabletop Strategy ZIP recovery and six member hashes; QA763 source-only baseline is not integrated audio. [Crossroads handoff](https://github.com/EdenP-Development/GridMates-Crossroads/blob/6b14b1e086a8a95e5b14d45a771381d98017610c/docs/CROSSROADS_CURRENT_HANDOFF.md) records source integration; soundtrack-equipped signed and physical acceptance outstanding. Reuse existing exact archive, not regenerate or request redundant uploads. No rights flags changed.
