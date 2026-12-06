@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "0.1",
-  "date": "2026-11-30",
+  "date": "2026-12-06",
   "purpose": "Discovery index only; canonical guides and member manifests remain authoritative.",
   "distribution_authorized": false,
   "entries": [
@@ -95,13 +95,14 @@
         "cozy-05",
         "cozy-06"
       ],
-      "intended": "Sudoku pilot; Word Search candidate",
+      "intended": "Sudoku reference; Word Search signed owner playtest Build 127",
       "evidence": "runtime_archive_reconstructed_6_of_6_verified",
       "recovery_run": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46559659888",
       "master_recovery": "original_master_archive_historical_verification_independent_retrieval_pending",
       "independent_runtime_backup": "pending_fresh_verification",
       "rights": "consult_exact_asset_rights_and_release_receipts",
-      "adoption": "explicit_consumer_selection_and_validation_required"
+      "adoption": "Word Search Build 127 documented six tracks and verified install-over; physical/public acceptance separate",
+      "consumer_evidence": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/252b78488ab502626d6ab1453ac104fba6d59055/CONTINUE_HERE.md"
     },
     {
       "id": "puzzle-feedback-effects",
@@ -123,13 +124,30 @@
       "master_recovery": "independent_wav_archive_pending",
       "rights": "consult_exact_asset_rights_and_release_receipts",
       "adoption": "explicit_consumer_selection_and_validation_required"
-    }
-  ],
-  "planned": [
+    },
     {
       "id": "tabletop-strategy",
-      "status": "proposed_no_tracks",
-      "guide": "audio/gridmates/library/v0.1/README.md"
+      "revision": "0.1",
+      "scope": "family",
+      "kind": "music_collection",
+      "guide": "audio/gridmates/library/v0.1/README.md",
+      "manifest": "audio/gridmates/library/v0.1/manifest.json",
+      "member_ids": [
+        "tabletop-01",
+        "tabletop-02",
+        "tabletop-03",
+        "tabletop-04",
+        "tabletop-05",
+        "tabletop-06"
+      ],
+      "intended": "Crossroads and Grid Hunt",
+      "evidence": "six masters and six runtime derivatives verified per canonical receipt; Grid Hunt recovered original runtime ZIP again",
+      "master_recovery": "six private copies byte-identical per Dec1 receipt",
+      "runtime_recovery": "original ZIP independently recovered per Grid Hunt handoff Dec5",
+      "consumer_evidence": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/blob/55ad12b89eea1579e97037e8411ad6bba42a091a/docs/CURRENT_DEVELOPMENT_HANDOFF.md",
+      "rights": "consult exact asset rights and release receipts; distribution authorization remains false",
+      "adoption": "source integration in progress; soundtrack-equipped signed and physical acceptance not established"
     }
-  ]
+  ],
+  "planned": []
 }
