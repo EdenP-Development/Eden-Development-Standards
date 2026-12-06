@@ -105,8 +105,11 @@
       },
       "active_development": {
         "branch": "feat/beta4-calibration",
-        "status": "beta4_frozen_owner_reported_published_verification_open_maintenance_proposed",
-        "handoff": "https://github.com/EdenP-Development/SudokuTogether/commit/51e9a86739c45b3fa9f2bfc093d986300f1bc8e3"
+        "status": "beta4_frozen_source_promotion_review_maintenance",
+        "handoff": "https://github.com/EdenP-Development/SudokuTogether/commit/51e9a86739c45b3fa9f2bfc093d986300f1bc8e3",
+        "promotion_pr": "https://github.com/EdenP-Development/SudokuTogether/pull/128",
+        "maintenance_issue": "https://github.com/EdenP-Development/SudokuTogether/issues/129",
+        "promotion_note": "Initial PR CI all passed; legacy signing safeguards committed 2012fef and 9dc662f; revised head core passed, Android and Versus pending at inspection. No merge or published APK change. Owner-reported startup soundtrack restart deferred for reproduction."
       },
       "amazon_beta4_submission": {
         "status": "submitted_review_pending",
