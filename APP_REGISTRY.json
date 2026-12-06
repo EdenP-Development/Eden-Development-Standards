@@ -76,7 +76,7 @@
         "next": "Beta 3 development; outstanding housekeeping: public verification, durable APK/art archive and reviewed source promotion",
         "archive_verification": "Original GitHub ZIP and inner APK SHA256 matched recorded hashes; ZIP CRC passed. Unshared My Drive upload, metadata size and subsequent complete Drive retrieval SHA256 verified 2026-11-30. Private locator retained outside public repository. No fresh signature verification or public download comparison."
       },
-      "status": "beta4_amazon_submitted_review_pending_itch_public_bytes_unverified",
+      "status": "beta4_itch_owner_reported_published_public_verification_pending_amazon_review_pending",
       "future_google_play": {
         "proposed_package_id": "com.playereden.gridmates.sudoku",
         "status": "long_term_not_configured",
@@ -105,7 +105,7 @@
       },
       "active_development": {
         "branch": "feat/beta4-calibration",
-        "status": "beta4_build35_frozen_amazon_review_pending"
+        "status": "beta4_build35_frozen_itch_owner_reported_published_amazon_review_pending"
       },
       "amazon_beta4_submission": {
         "status": "submitted_review_pending",
@@ -124,6 +124,18 @@
         "device_eligibility": "12 Fire tablet configurations; no TV or automotive",
         "archive_status": "recovery_verified: original signed ZIP and audit ZIP independently retrieved from existing My Drive archive, SHA256 and CRC matched; embedded APK hash matched 2026-12-05; sharing metadata not separately inspected; no new signature or signer custody verification",
         "next": "Review outcome, verified listing and store-installed gameplay; preserve original candidate and record actual feedback."
+      },
+      "itch_beta4_publication": {
+        "status": "owner_reported_published",
+        "date": "2026-12-05",
+        "version_code": 35,
+        "version_name": "1.0.0-beta.4",
+        "source": "3a4cc4f1f76956a8614cc41e09050dd4b4a077e2",
+        "intended_apk_sha256": "99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39",
+        "public_url": "https://sir-spudacus.itch.io/gridmates-sudoku",
+        "evidence": "https://github.com/EdenP-Development/SudokuTogether/commit/1a9c7c894affc2e4867a583459f37dbebe90e621",
+        "verification": "Public page returned Nov29 Beta3 snapshot, devlog index stale; exact uploaded bytes and new devlog not independently verified.",
+        "next": "Verify fresh public page, devlog and download hash; reconcile outstanding release evidence and close."
       }
     },
     {
