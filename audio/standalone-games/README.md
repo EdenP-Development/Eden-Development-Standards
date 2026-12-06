@@ -45,3 +45,7 @@ Exact head 60cd505 native bridge/browser regression [46587779495](https://github
 ## PORT-48 — Consumer evidence refresh (2026-12-06)
 
 Sector Rebound isolated audio correction candidate 340b9927a904b03665eaab8591f4a0a6bab9ae30 passed [consolidated Android QA](https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/47598288325) and [movement QA](https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/47598288323). Do not infer audible physical acceptance or production promotion. Standalone soundtrack/packaging references remain consumer-specific; private inventories, exact asset entitlement, actual device mix and integration evidence belong in authorized product contexts. No new shared audio library or release approval. Prior proposed statements above are historical checkpoints.
+
+## Shared playback engineering research — 2026-12-06
+
+See [shared playback engineering](../PLAYBACK_ENGINEERING.md) for professional platform references, proposed session-position retention, diagnostic failure catalog and consumer adoption plan. This supplements current policy; no runtime change or shared-standard approval yet.
