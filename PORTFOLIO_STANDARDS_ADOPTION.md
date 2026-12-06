@@ -1,3 +1,13 @@
+# PORT-48B — Application registry reconciliation (2026-12-06)
+
+Authenticated inventory now 13 repositories (9 public, 4 private), 12 product repositories plus hub; Eden Ready added since initial snapshot. [Eden Ready handoff](https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md) adopts shared troubleshooting practice, concept only. Registry commit 28df13a072d9c59e6ee476c00b8f0ce933df8a3b read back as valid JSON, 11 unique entries including historical inventory-pending Town Was Fine; public application registry is not an exhaustive private repository inventory. Keep private recovery details in authorized product contexts; no new private implementation references.
+
+Sudoku owner-accepted Build35 now primary successor channel, previous Build31 preserved; public exact download and Amazon review unverified in this pass. Word Search 127 preserved; source catalog migration open. Grid Hunt QA763 source-only run 47586906338 confirmed success. Crossroads owner 3004 noted but exact signed receipt unavailable in sampled handoff; verified 3002 retained. Sector Rebound consolidated run 47598288325 confirmed success, not public beta. Comms 10159 NO-SHIP retained. Inventory 100003 run 47670147724 confirmed success, artifact 15996332942 provider archive digest and expiration recorded; exact nested APK hash and independent recovery not established. Eden Ready concept entry added; no signer status inferred beyond evidence. No new build, artifact download, release, secret change or product code change.
+
+Remaining evidence: Crossroads 3004 exact receipt, Word Search 127/Grid Hunt QA763/Inventory 100003 durable recovery, newer Sector Rebound candidate scope, private product records in their own handoffs; no repeated builds solely for audit. Next PORT-48C manifest/recovery reconciliation then 48D targeted engineering reference cleanup and 48F closeout. Earlier adoption checkpoint below is historical.
+
+---
+
 # PORT-48 — Current reuse and adoption checkpoint (2026-12-06)
 
 Authenticated inventory: 12 unarchived repositories, eight public and four private, 11 products plus hub. Recent Actions inventory inspected across all 11; current handoff samples inspected across all 11. Public-safe evidence below; private product implementation/status details stay in authorized product contexts. Historical records below retained. No tests rerun, release acceptance or code changes.
