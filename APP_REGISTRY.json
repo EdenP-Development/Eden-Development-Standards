@@ -105,11 +105,11 @@
       },
       "active_development": {
         "branch": "main",
-        "status": "beta4_source_promoted_maintenance_post_merge_checks_pending",
-        "handoff": "https://github.com/EdenP-Development/SudokuTogether/commit/51e9a86739c45b3fa9f2bfc093d986300f1bc8e3",
+        "status": "beta4_maintenance_handoff_complete_post_merge_ci_pending",
+        "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/main/docs/PROJECT_HANDOFF.md",
         "promotion_pr": "https://github.com/EdenP-Development/SudokuTogether/pull/128",
         "maintenance_issue": "https://github.com/EdenP-Development/SudokuTogether/issues/129",
-        "promotion_note": "PR128 final revised-head core/Android/Versus checks passed; merge confirmed and main comparison reviewed. Post-merge CI pending; public itch byte verification and Amazon review remain separate. Startup music issue #129 deferred.",
+        "promotion_note": "PR128 final checks passed; merged d7fe944, zero differences vs reviewed head. Main handoff updated cddfa97; subsequent changes documentation only. Post-merge run 47591048961: [{\"name\":\"Android compile, JVM regressions and lint (unsigned)\",\"status\":\"in_progress\",\"conclusion\":null}]. Startup music issue #129 deferred; public verification and Amazon separate.",
         "promotion_merge": "d7fe94464bcf08793682dcbc0925f0d408bf4abd"
       },
       "amazon_beta4_submission": {
