@@ -1,5 +1,5 @@
 # Eden Practical — App Idea Backlog
-Updated: 2026-12-01
+Updated: 2026-12-06
 Status: Living idea list, not release commitments.
 
 ## Product direction
@@ -8,11 +8,13 @@ Eden Practical makes straightforward, reliable software that does a useful job w
 ## Active concept — Eden Inventory
 A household-first inventory and replenishment tracker with optional path toward small-business use. See [Inventory discovery brief](EDEN_INVENTORY_BRIEF.md). Prioritize simple item records, quantities, units, locations, purchase links and prices, photos, low-stock prompts, recurring replenishment, shopping list, and clearly labeled cost estimates. Optional QR/barcode lookup and team sharing later. No automatic inventory claims.
 
+## Active concept — Eden Ready
+Household and independent-business safety, preparedness and professional mapping tools. Free safety knowledge and basic planning; optional paid advanced capabilities; local-first, user-managed exports, no mandatory cloud or accounts. See [CONOPS](eden-ready/CONOPS.md), [Design Bible](eden-ready/DESIGN_BIBLE.md), [Development Bible](eden-ready/DEVELOPMENT_BIBLE.md) and [Phase 0 handoff](eden-ready/CONTINUE_HERE.md). Public [product repository](https://github.com/EdenP-Development/Eden-Ready) established 2026-12-06; authoritative [product handoff](https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md). Documentation initialized; technical spike and executable foundation pending.
+
 ## Parked candidates
 | Concept | Core job | Important boundary |
 |---|---|---|
 | Eden Fieldbook | Timestamped offline notes, observations, photos, and simple exportable field reports | Avoid unnecessary case-management complexity |
-| Eden Ready | Household emergency supplies, kit checklists, expirations and plans | Do not imply guaranteed emergency connectivity |
 | Eden Pathfinder | GPS coordinates, waypoints, offline navigation helpers | Safety-critical limitations and map licensing |
 | Eden Handoff | Clear shift/project handoff and outstanding-task summaries | Avoid full enterprise project-management creep |
 | Eden Forms | Simple inspections, checklists and report exports | No assumption of regulatory certification |

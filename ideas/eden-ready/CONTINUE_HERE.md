@@ -1,0 +1,2 @@
+# Eden Ready — historical Phase 0 handoff
+2026-12-06. Public product repository established and documentation transferred. The authoritative current handoff is https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md . The adjacent concept documents are historical foundation snapshots, not competing living documents. Product issue #1 tracks ER-02 technical reconnaissance. No executable application, signing, billing or release yet.
