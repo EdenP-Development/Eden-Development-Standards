@@ -104,12 +104,13 @@
         "artifact_zip_sha256": "1e3974955392b8c04e3a9649a539e3b693a2cde4a9b4f83d844e4f875567b0f4"
       },
       "active_development": {
-        "branch": "feat/beta4-calibration",
-        "status": "beta4_frozen_source_promotion_review_maintenance",
+        "branch": "main",
+        "status": "beta4_source_promoted_maintenance_post_merge_checks_pending",
         "handoff": "https://github.com/EdenP-Development/SudokuTogether/commit/51e9a86739c45b3fa9f2bfc093d986300f1bc8e3",
         "promotion_pr": "https://github.com/EdenP-Development/SudokuTogether/pull/128",
         "maintenance_issue": "https://github.com/EdenP-Development/SudokuTogether/issues/129",
-        "promotion_note": "Initial PR CI all passed; legacy signing safeguards committed 2012fef and 9dc662f; revised head core passed, Android and Versus pending at inspection. No merge or published APK change. Owner-reported startup soundtrack restart deferred for reproduction."
+        "promotion_note": "PR128 final revised-head core/Android/Versus checks passed; merge confirmed and main comparison reviewed. Post-merge CI pending; public itch byte verification and Amazon review remain separate. Startup music issue #129 deferred.",
+        "promotion_merge": "d7fe94464bcf08793682dcbc0925f0d408bf4abd"
       },
       "amazon_beta4_submission": {
         "status": "submitted_review_pending",
