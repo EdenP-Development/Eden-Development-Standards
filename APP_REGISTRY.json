@@ -105,7 +105,8 @@
       },
       "active_development": {
         "branch": "feat/beta4-calibration",
-        "status": "beta4_build35_frozen_itch_owner_reported_published_amazon_review_pending"
+        "status": "beta4_frozen_owner_reported_published_verification_open_maintenance_proposed",
+        "handoff": "https://github.com/EdenP-Development/SudokuTogether/commit/51e9a86739c45b3fa9f2bfc093d986300f1bc8e3"
       },
       "amazon_beta4_submission": {
         "status": "submitted_review_pending",
@@ -134,8 +135,8 @@
         "intended_apk_sha256": "99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39",
         "public_url": "https://sir-spudacus.itch.io/gridmates-sudoku",
         "evidence": "https://github.com/EdenP-Development/SudokuTogether/commit/1a9c7c894affc2e4867a583459f37dbebe90e621",
-        "verification": "Public page returned Nov29 Beta3 snapshot, devlog index stale; exact uploaded bytes and new devlog not independently verified.",
-        "next": "Verify fresh public page, devlog and download hash; reconcile outstanding release evidence and close."
+        "verification": "2026-12-05 repeat public check returned Nov29 Beta3 ZIP and older devlogs; exact new download, devlog and Sound disclosure unverified.",
+        "next": "Verify fresh public listing, devlog and download hash; reconcile open release evidence; feedback-led maintenance proposed."
       }
     },
     {
