@@ -1,5 +1,7 @@
 # PORT-06 — Eden Development Toolkit: source catalog v0.1
 
+For known symptoms, failed approaches, verified workarounds and prevention, search [Lessons learned and troubleshooting](LESSONS_LEARNED.md) before starting a new investigation.
+
 ## Development environment compatibility
 
 - [ChatGPT client compatibility field study — 2026-11-30](toolkit/CHATGPT_CLIENT_COMPATIBILITY_2026-11-30.md): provisional Windows installed-client routing limitation; desktop browser and Android direct GitHub work observed. Retest when conditions change; not a permanent platform restriction or confirmed vendor defect.
