@@ -1,0 +1,5 @@
+# Eden Practical Designs — identity v1.0
+
+Owner-approved direction, 2026-12-06. Bold angled EPD lettering, deep purple and bright yellow, no nature imagery, quotation marks, swooshes or borders. Motto: **Be practical to yourself.** Retain the established Redbubble identity; no storefront changes authorized.
+
+`approved-master.png`: exact approved generated raster, RGB PNG, 1774 × 887, 1,149,751 bytes; generation 405bd0dc-382f-46d4-998b-14d16ed6b3f6. SHA-256 `b1deb80850abf2a1c80170c952a3ca0a7bf607094bc18bf6bda3b0d5c0e1d446`. Original and independently retrieved Drive copy matched SHA-256; locally computed Git blob identity `1318bf6fa400770ed26bd1ec80597e2009878244` matches uploaded blob. Drive original preserved separately; private locator omitted. Website copy `website/public/assets/epd-brand.png` reuses exact same blob, with CSS framing to reduce surplus top whitespace; no resampling or invented vector master. Future optimized or transparent exports should be derived from approved artwork and verified, not silently regenerated. This is not yet a print-ready transparent merchandise file. No new license grant.
