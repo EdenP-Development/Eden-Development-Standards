@@ -4,6 +4,8 @@ For known symptoms, failed approaches, verified workarounds and prevention, sear
 
 ## Shared game design research
 
+- [Game-native UI and navigation standard — 2026-12-07](toolkit/GAME_UI_NAVIGATION_STANDARD.md): owner-directed portfolio design standard; bounded thematic navigation, purposeful scrolling, explicit return paths, adaptive layouts and visual acceptance. Apply during relevant game UI work using METT-TC; no forced redesign of accepted releases.
+
 - [Game design pacing, challenge and enjoyment — 2026-12-07](toolkit/GAME_DESIGN_PACING_RESEARCH.md): research-backed design reference for tutorials, skill mastery, search complexity, level sequencing, player agency and formative playtesting. Consult when relevant; product-specific hypotheses require validation. Links to original Grid Hunt synthesis and portfolio application opportunities. No mandatory feature parity or reopening accepted releases.
 
 ## Development environment compatibility
