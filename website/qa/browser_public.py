@@ -28,7 +28,14 @@ def main():
                         response = page.goto(origin+path.name,wait_until="load",timeout=15000)
                         assert response and response.ok, "HTML request failed"
                         page.evaluate("(n)=>document.documentElement.style.fontSize=n+'px'",font)
-                        page.evaluate("Promise.all([...document.images].map(i=>i.decode()))")
+                        page.evaluate("""async()=>{
+                          const images = [...document.images];
+                          for (const image of images) image.loading = 'eager';
+                          const outcomes = await Promise.allSettled(images.map(image=>image.decode()));
+                          const failures = outcomes.flatMap((result,index)=>result.status==='rejected'
+                            ? [images[index].currentSrc || images[index].src, String(result.reason)] : []);
+                          if (failures.length) throw new Error('Image decode failure: '+failures.join(' | '));
+                        }""")
                         stats = page.evaluate("""()=>({
                           width:document.documentElement.clientWidth,
                           scroll:document.documentElement.scrollWidth,
