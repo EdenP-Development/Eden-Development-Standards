@@ -202,6 +202,7 @@ main #help p{margin:.7rem 0}
 :is(.spudacus,.gridmates-hub) .cards>.card[class*="directory-"] .action:focus-visible{outline-color:var(--dir-ink)}
 .gridmates-hub .cards>.card[class*="directory-"] .product-icon-panel{background:var(--dir-panel)}
 .spudacus .directory-sector .sr-directory-art{background:var(--dir-panel)}
+.spudacus .directory-phosphor .sr-directory-art{background:var(--dir-panel)}
 :is(.landing,.spudacus,.gridmates-hub) .hero{padding:clamp(1rem,3vw,2rem);background:#f1eee2;border:1px solid #dedfd8;border-radius:16px;margin-bottom:1.5rem}
 :is(.landing,.spudacus,.gridmates-hub) .hero h1{font-size:clamp(1.85rem,4.5vw,3.25rem);text-wrap:balance}
 :is(.landing,.spudacus,.gridmates-hub) .hero .intro{margin-bottom:0}
