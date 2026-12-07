@@ -1,5 +1,7 @@
 # Eden Development Standards
 
+**Mandatory session initialization:** Follow [ESIP — EdenP Session Initialization Protocol](SESSION_INITIALIZATION.md) at new-chat startup, context recovery and major milestones. Check the latest hub changes against the last reviewed hub SHA and reconcile product procedures before executing.
+
 **Troubleshooting:** Before repeating a material investigation, consult the [cross-project lessons learned and troubleshooting index](LESSONS_LEARNED.md). Record reusable fixes, failed approaches and evidence at normal handoff milestones; no duplicate reporting.
 
 ## New-project signing foundation
