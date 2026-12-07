@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
@@ -1828,13 +1828,27 @@
     {
       "name": "Eden Ready",
       "repository": "EdenP-Development/Eden-Ready",
-      "status": "concept_and_development_foundation_no_downloadable_app",
-      "channels": [],
+      "status": "engineering_foundation_package_reserved_no_downloadable_app",
+      "channels": [
+        {
+          "name": "internal development (reserved)",
+          "package_id": "com.edenpractical.ready",
+          "certificate_sha256": "0634d8b9eed5686c8a632d4ae59795629f5519a273762b06dce33bbb8dd28b2f",
+          "secret_names": [
+            "EDEN_READY_INTERNAL_KEYSTORE_BASE64",
+            "EDEN_READY_INTERNAL_KEYSTORE_PASSWORD"
+          ],
+          "key_custody": "signing preflight passed; independent owner recovery unconfirmed",
+          "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/47693795572",
+          "last_accepted_version_code": null
+        }
+      ],
       "development_checkpoint": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
-        "milestone": "ER-01 documentation; ER-02 map editor technical spike/platform decision next",
-        "limitations": "no executable app, established package, verified signing preflight, release or reviewed public safety content in inspected evidence; ER-SIGN-01 tracked; do not infer secret status from handoff alone"
+        "milestone": "ER-02 experimental verification passed; Android-first decision; ER-03 package reserved",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/47875401354",
+        "limitations": "No permanent APK; draft PR unmerged; production identity, recovery, physical UI, print, Windows and signed upgrade acceptance pending."
       }
     }
   ]
