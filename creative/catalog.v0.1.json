@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "0.1",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "purpose": "Discovery index only; canonical guides and member manifests remain authoritative.",
   "distribution_authorized": false,
   "entries": [
@@ -147,6 +147,23 @@
       "consumer_evidence": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/blob/55ad12b89eea1579e97037e8411ad6bba42a091a/docs/CURRENT_DEVELOPMENT_HANDOFF.md",
       "rights": "consult exact asset rights and release receipts; distribution authorization remains false",
       "adoption": "source integration in progress; soundtrack-equipped signed and physical acceptance not established"
+    },
+    {
+      "id": "brand-epd",
+      "revision": "1.0",
+      "scope": "family",
+      "kind": "branding",
+      "guide": "branding/epd/v1.0/README.md",
+      "runtime": {
+        "path": "branding/epd/v1.0/approved-master.png",
+        "bytes": 1149751,
+        "sha256": "b1deb80850abf2a1c80170c952a3ca0a7bf607094bc18bf6bda3b0d5c0e1d446"
+      },
+      "intended": "Eden Practical Designs identity and website presentation; not print-ready transparent merchandise art",
+      "evidence": "owner-approved original and independent Drive byte recovery documented; Git blob matches website asset",
+      "master_recovery": "historical_independent_drive_retrieval_verified_2026-12-06",
+      "rights": "consult exact asset rights and release receipts; no new license grant",
+      "adoption": "explicit consumer selection and validation required"
     }
   ],
   "planned": []
