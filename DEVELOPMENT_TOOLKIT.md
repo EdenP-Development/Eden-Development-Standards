@@ -2,6 +2,10 @@
 
 For known symptoms, failed approaches, verified workarounds and prevention, search [Lessons learned and troubleshooting](LESSONS_LEARNED.md) before starting a new investigation.
 
+## Shared game design research
+
+- [Game design pacing, challenge and enjoyment — 2026-12-07](toolkit/GAME_DESIGN_PACING_RESEARCH.md): research-backed design reference for tutorials, skill mastery, search complexity, level sequencing, player agency and formative playtesting. Consult when relevant; product-specific hypotheses require validation. Links to original Grid Hunt synthesis and portfolio application opportunities. No mandatory feature parity or reopening accepted releases.
+
 ## Development environment compatibility
 
 - [ChatGPT client compatibility field study — 2026-11-30](toolkit/CHATGPT_CLIENT_COMPATIBILITY_2026-11-30.md): provisional Windows installed-client routing limitation; desktop browser and Android direct GitHub work observed. Retest when conditions change; not a permanent platform restriction or confirmed vendor defect.
