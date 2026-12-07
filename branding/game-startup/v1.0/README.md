@@ -35,3 +35,6 @@ Owner requested implementation across existing shared startup overlays. Sudoku f
 
 ## Word Search pilot integration — 2026-11-25
 Draft PR #200 https://github.com/EdenP-Development/GridMates-Word-Search/pull/200 implements two-stage 4.2s trial on a focused branch from beta signing development. Exact master assets pinned and checked at build time; existing native readiness splash retained. CI, packaged hashes, merge and physical review pending. No version/signing changes or publication. All four GridMates titles now have a source implementation on their respective development refs, not necessarily on main or in distributed APKs.
+
+## Functional readiness pilot — 2026-12-07
+See [startup readiness framework](../READINESS.md). Existing visual approval remains unchanged; functional gate is a proposed separate engineering pilot.
