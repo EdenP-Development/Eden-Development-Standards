@@ -120,7 +120,15 @@
         "maintenance_issue": "https://github.com/EdenP-Development/SudokuTogether/issues/129",
         "promotion_note": "PR128 final checks passed; merged d7fe944, zero differences vs reviewed head. Post-merge unsigned Android check 47591048961 passed. Main subsequent changes documentation only; startup audio investigation isolated on fix/beta4-startup-music.",
         "promotion_merge": "d7fe94464bcf08793682dcbc0925f0d408bf4abd",
-        "maintenance_branch": "fix/beta4-startup-music"
+        "maintenance_branch": "fix/beta4-startup-music",
+        "audio_maintenance": {
+          "status": "owner_confirmed_original_startup_symptom_resolved_in_isolated_media3_qa",
+          "date": "2026-12-08",
+          "candidate_source": "4290c969f1401c7bcbc2bbba04703e47c15a6dc1",
+          "verification": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/48115686994",
+          "standard": "audio/STARTUP_AUDIO_RESOLUTION.md",
+          "next": "Production integration audit, dependency/license review, broader physical and signed upgrade acceptance; public Build35 unchanged."
+        }
       },
       "amazon_beta4_submission": {
         "status": "live_on_appstore_owner_console_confirmed",
