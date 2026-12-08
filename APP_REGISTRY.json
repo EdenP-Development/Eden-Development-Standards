@@ -134,17 +134,17 @@
         "artifact": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/47299058940/artifacts/15823859693",
         "artifact_expires": "2026-12-18T08:51:13Z",
         "privacy_url": "https://eden-practical.pages.dev/sudoku-privacy",
-        "public_url": null,
+        "public_url": "https://www.amazon.com/dp/B0HV112B9S",
         "installed_certificate_sha256": null,
         "device_eligibility": "12 Fire tablet configurations; no TV or automotive",
         "archive_status": "recovery_verified: original signed ZIP and audit ZIP independently retrieved from existing My Drive archive, SHA256 and CRC matched; embedded APK hash matched 2026-12-05; sharing metadata not separately inspected; no new signature or signer custody verification",
-        "next": "Verify public listing and store-installed gameplay; preserve frozen release; track actual feedback.",
+        "next": "Secondary marketplace trial; owner Fire tablet test pending. Defer itch announcement; website work delegated to dedicated chat.",
         "released_at": "2026-12-08T08:26:00-06:00",
         "rollout_percent": 100,
         "primary_validation": "no issues found",
         "content_policy_validation": "no violations found",
         "functionality_validation": "12/12 tested devices passed",
-        "publication_evidence": "Owner supplied Amazon Developer Console screenshots 2026-12-08; recorded in SudokuTogether main CONTINUE_HERE.md commit 7d0d3b6. Independent public listing and installed binary/certificate pending."
+        "publication_evidence": "Owner console and customer storefront screenshots 2026-12-08; free download by Spudacus, searchable. Independent retrieval and store installation pending."
       },
       "itch_beta4_publication": {
         "status": "owner_reported_published",
