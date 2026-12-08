@@ -1,3 +1,18 @@
+# PORT-48C.2 — Priority archive recovery (2026-12-08)
+
+Six original archives independently retrieved from existing authorized private storage and checked with full SHA-256 and ZIP CRC. Four already existed; only two Grid Hunt archives were newly copied from original Actions artifacts and independently retrieved. All six storage objects reported unshared. Registry reconciliation: commit 0b1cc7052c22ad85b049a94773d3d1382d9dcdb1.
+
+| Product | Archive scope | Recovery evidence |
+| --- | --- | --- |
+| Word Search 127 | sealed owner APK archive and verification ZIP | Both match original GitHub provider SHA-256 and CRC; verification receipt matches registry package, signer and APK hash, historical 126→127 emulator pass. Sealed inner APK not decrypted. |
+| Grid Hunt QA763 | original QA APK and save upgrade evidence | Both match GitHub provider SHA-256 and CRC after private transfer/retrieval; actual inner APK hash matches receipt, code 10763; recovered emulator result records 11 exact preference maps preserved. Public test-only signer; source-only soundtrack scope. |
+| Crossroads 3004 | original signed owner candidate | Drive digest and CRC match, actual APK hash matches embedded receipt, source and recorded certificate reconciled. Original GitHub provider digest unavailable; owner_accepted=false, install_over_tested=false. |
+| Inventory 100003 | original signed internal candidate | GitHub provider digest and CRC match; actual APK hash matches embedded receipt, recorded source/package/version/certificate reconciled. Physical acceptance open. |
+
+No new signing, fresh apksigner verification, physical execution, public distribution or key custody verification. Existing historical archives retained. Private locators omitted. Recovery of sealed bytes is distinct from verifying decryptability. See APP_REGISTRY.json for exact fingerprints. No rebuilds or duplicate copies requested.
+
+---
+
 # Disaster recovery
 
 ## PORT-22D / B4-ITCH-01 — Build35 durable recovery verified (2026-12-05)
