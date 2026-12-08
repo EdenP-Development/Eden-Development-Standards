@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
@@ -85,7 +85,7 @@
         "next": "Beta 3 development; outstanding housekeeping: public verification, durable APK/art archive and reviewed source promotion",
         "archive_verification": "Original GitHub ZIP and inner APK SHA256 matched recorded hashes; ZIP CRC passed. Unshared My Drive upload, metadata size and subsequent complete Drive retrieval SHA256 verified 2026-11-30. Private locator retained outside public repository. No fresh signature verification or public download comparison."
       },
-      "status": "beta4_itch_owner_reported_published_public_verification_pending_amazon_review_pending",
+      "status": "beta4_amazon_console_live_itch_owner_reported_published_public_verification_pending",
       "future_google_play": {
         "proposed_package_id": "com.playereden.gridmates.sudoku",
         "status": "long_term_not_configured",
@@ -123,7 +123,7 @@
         "maintenance_branch": "fix/beta4-startup-music"
       },
       "amazon_beta4_submission": {
-        "status": "submitted_review_pending",
+        "status": "live_on_appstore_owner_console_confirmed",
         "version_code": 35,
         "version_name": "1.0.0-beta.4",
         "package_id": "com.playereden.gridmates.sudoku.beta",
@@ -138,7 +138,13 @@
         "installed_certificate_sha256": null,
         "device_eligibility": "12 Fire tablet configurations; no TV or automotive",
         "archive_status": "recovery_verified: original signed ZIP and audit ZIP independently retrieved from existing My Drive archive, SHA256 and CRC matched; embedded APK hash matched 2026-12-05; sharing metadata not separately inspected; no new signature or signer custody verification",
-        "next": "Review outcome, verified listing and store-installed gameplay; preserve original candidate and record actual feedback."
+        "next": "Verify public listing and store-installed gameplay; preserve frozen release; track actual feedback.",
+        "released_at": "2026-12-08T08:26:00-06:00",
+        "rollout_percent": 100,
+        "primary_validation": "no issues found",
+        "content_policy_validation": "no violations found",
+        "functionality_validation": "12/12 tested devices passed",
+        "publication_evidence": "Owner supplied Amazon Developer Console screenshots 2026-12-08; recorded in SudokuTogether main CONTINUE_HERE.md commit 7d0d3b6. Independent public listing and installed binary/certificate pending."
       },
       "itch_beta4_publication": {
         "status": "owner_reported_published",
@@ -159,7 +165,7 @@
         "development": "main maintenance; isolated startup audio branch; no new release",
         "signed_run_confirmed": "47299058940",
         "recovery": "original signed archive recovery previously documented; independent signer custody pending",
-        "amazon": "last recorded submission review pending; not freshly checked"
+        "amazon": "Owner console confirmed Live on Appstore 2026-12-08 08:26 CST, rollout 100%, all 12 tested devices passed; independent listing pending."
       }
     },
     {
