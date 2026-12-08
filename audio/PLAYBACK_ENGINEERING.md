@@ -52,3 +52,6 @@ Owner clarifies Warm Puzzle Time only exhibits interruption at startup; selectin
 
 ## AUDIO-02 research checkpoint (2026-12-08)
 See https://github.com/EdenP-Development/Eden-Development-Standards/blob/main/audio/COLD_PLAYBACK_RESEARCH.md for official Android/Unity/Godot/MDN sources, related issue reports and ordered A/B plan. First compare cold autoplay vs cold manual activation using existing Handoff QA; then instrument isolated Media3 comparison if warranted. Warmup documented but not diagnosis. No runtime or production changes.
+
+## AUDIO-05 — Owner-confirmed original startup audio fix (2026-12-08)
+Full game Media3-first QA owner reports original issue fixed; screenshot confirms active Media3 and music playing. Scope is owner-observed original symptom, not full physical acceptance or proven root cause. See https://github.com/EdenP-Development/Eden-Development-Standards/blob/main/audio/STARTUP_AUDIO_RESOLUTION.md for evidence and adoption matrix. Next production integration audit, license/dependency and signed upgrade/save continuity checks; no storefront changes.
