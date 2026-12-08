@@ -284,6 +284,13 @@
             "artifact_zip_sha256": "974554bec03542b8139548780a818a0ed5f5cfef509df259ed311521b537b8cf",
             "verification_zip_sha256": "142f94e00b7bcd4743f7d662220ac74c3525ccccb2113b286a66f35040ffbf87",
             "private_locator": "retained outside public repository"
+          },
+          "port48_build127_recovery": {
+            "date": "2026-12-08",
+            "status": "recovery_verified_sealed_archive_and_verification_archive",
+            "archive_sha256": "afe0136f7e887a1519a48800641dc83a2bfff17a245864fe3e7d5e2cbdc42ed9",
+            "verification_sha256": "69aa76b662b897aa2ba4c9fb316400b4cd389278342ea4d190cc7a77879b365e",
+            "scope": "Both existing unshared Drive ZIPs independently retrieved, hashes match GitHub provider digests, CRC pass; verification receipt APK hash and certificate match registry, sealed APK not decrypted or independently hashed. Historical emulator upgrade 126 to 127 passed per recovered result. No physical or publication approval."
           }
         },
         {
@@ -371,7 +378,7 @@
         "handoff": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/e4f1c028a756b246671ab307c467a96dab063e15/CONTINUE_HERE.md",
         "development": "public Woodland catalog and separate journal namespace/migration; signed owner 127 preserved",
         "limitations": "public signed update must exceed 127 and preserve unmatched journals and awards; no release approval; run 47686030207 returned cancelled on recheck, earlier emulator failure recorded in handoff; current consolidated success not established",
-        "recovery": "127 durable recovery not verified in this pass"
+        "recovery": "Build127 sealed archive and verification archive recovery verified Dec8; inner APK not decrypted; historical 126 recovery retained"
       }
     },
     {
@@ -385,14 +392,30 @@
           "key_custody": "public_test_only_key_tracked_in_repository_not_secure",
           "last_accepted_version_code": null,
           "last_accepted_version_name": null,
-          "last_verified_version_code": 10324,
-          "last_verified_version_name": "0.3.0-gh02c-qa.324",
-          "last_verified_source": "a4c7117bb561e3166d8fd7ac5e27c9b581f41c50",
-          "last_verified_apk_sha256": "296c0a4a53ea2a90562a3e149911b51c0ac64f77a87f0a6069d2ed9f18136f74",
-          "evidence": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/45547712485",
-          "artifact": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/45547712485/artifacts/14992416633",
-          "save_rehearsal": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/45067741823",
-          "owner_backup_status": "unverified"
+          "last_verified_version_code": 10763,
+          "last_verified_version_name": "0.3.0-gh02c-qa.763",
+          "last_verified_source": "6a839c25f094e8fc231a4197f6817da67c523602",
+          "last_verified_apk_sha256": "b9c01c6432e1ecac77fa6765f37b3e9439b8e0152d03c381d3b0d34f9715b9c7",
+          "evidence": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/47586906338",
+          "artifact": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/47586906338/artifacts/15961275640",
+          "save_rehearsal": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/47586906338/artifacts/15960709659",
+          "owner_backup_status": "unverified",
+          "previous_verified_checkpoint": {
+            "version_code": 10324,
+            "version_name": "0.3.0-gh02c-qa.324",
+            "source": "a4c7117bb561e3166d8fd7ac5e27c9b581f41c50",
+            "apk_sha256": "296c0a4a53ea2a90562a3e149911b51c0ac64f77a87f0a6069d2ed9f18136f74",
+            "evidence": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/45547712485",
+            "artifact": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/45547712485/artifacts/14992416633",
+            "save_rehearsal": "https://github.com/EdenP-Development/GridMates-Grid-Hunt/actions/runs/45067741823"
+          },
+          "port48_recovery": {
+            "date": "2026-12-08",
+            "status": "recovery_verified",
+            "archive_sha256": "654f8ecc1821cbbc308c6c6b12c04389473ab02de7bb7b64167ce9f7dff8d3ca",
+            "save_archive_sha256": "ef2d3e9c0b399a2534653a74d931a4e4bd0840d01572dcad7828d8028c704977",
+            "scope": "Original artifacts copied to existing private Drive folder, both unshared and independently retrieved, provider SHA256 and CRC match, APK hash matches embedded receipt; saved evidence reports real emulator install-over and 11 exact preference maps preserved. Public test-only QA signer; soundtrack excluded; no physical/release acceptance."
+          }
         },
         {
           "name": "production",
@@ -494,7 +517,7 @@
           "status": "run completed success; handoff reports all three jobs passed; no soundtrack-equipped signed acceptance"
         },
         "development": "private soundtrack packaging; original archive recovery recorded; do not overwrite historical signed QA receipt without exact APK identity",
-        "recovery": "QA763 original artifact durable recovery not checked"
+        "recovery": "QA763 and save upgrade evidence independently recovered Dec8"
       }
     },
     {
@@ -1459,7 +1482,7 @@
     {
       "name": "GridMates: Crossroads",
       "repository": "EdenP-Development/GridMates-Crossroads",
-      "status": "signed_owner_3004_reported_in_handoff_exact_receipt_reconciliation_pending",
+      "status": "signed_owner_candidate_3004_archive_recovered_acceptance_pending",
       "channels": [
         {
           "name": "production",
@@ -1476,11 +1499,25 @@
           ],
           "configured_default_version_code": 1,
           "configured_version_name": "0.1.0",
-          "last_verified_version_code": 3002,
+          "last_verified_version_code": 3004,
           "last_verified_version_name": "0.1.0",
-          "last_verified_source": "f99409374beb652f3661e872813c8bd392e57427",
-          "last_verified_apk_sha256": "199aa0f8c96c93ac410ad2d31133546c266e561c42bf26d9cd118e108714f490",
-          "evidence": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012"
+          "last_verified_source": "8685bf1a3f99e4b7ac21088f6fbc6347f793cdb9",
+          "last_verified_apk_sha256": "7de015c270548954529dab0986308e5e6ddad9ba94daec00b225fde6d490b8f3",
+          "evidence": "PORT-48C.2 recovered private archive receipt 2026-12-08",
+          "previous_verified_checkpoint": {
+            "version_code": 3002,
+            "version_name": "0.1.0",
+            "source": "f99409374beb652f3661e872813c8bd392e57427",
+            "apk_sha256": "199aa0f8c96c93ac410ad2d31133546c266e561c42bf26d9cd118e108714f490",
+            "evidence": "https://github.com/EdenP-Development/GridMates-Crossroads/actions/runs/46230169012"
+          },
+          "port48_recovery": {
+            "date": "2026-12-08",
+            "status": "recovery_verified_against_drive_digest_and_embedded_receipt",
+            "archive_sha256": "bd4c84e90d27f22776d0dbeb01a81288b570eb1f21a114c8872ee0cc2b541697",
+            "workflow_commit": "4a28f68ca34e27496a93cb3c05d7dec6f42a952e",
+            "scope": "Existing unshared Drive ZIP independently retrieved; Drive digest, CRC and embedded APK SHA256 match. Recorded signer matches registry; no fresh apksigner execution or original GitHub artifact digest comparison. Receipt explicitly owner_accepted=false and install_over_tested=false."
+          }
         },
         {
           "name": "persistent QA",
@@ -1582,9 +1619,9 @@
         "handoff_source": "e42b0e0a6e320f86022f5253e1221321329e8d2f",
         "handoff": "https://github.com/EdenP-Development/GridMates-Crossroads/blob/e42b0e0a6e320f86022f5253e1221321329e8d2f/docs/CROSSROADS_CURRENT_HANDOFF.md",
         "owner_baseline_version_code": 3004,
-        "scope": "handoff identifies existing signed owner build; exact APK hash/source/run not located in reviewed handoff; preserve verified 3002 channel receipt",
+        "scope": "Exact 3004 archive receipt recovered Dec8; owner acceptance and install-over false",
         "development": "soundtrack and release candidate polish; no public publication",
-        "recovery": "3004 receipt and recovery pending"
+        "recovery": "3004 recovered against Drive digest and embedded receipt; provider original CI digest not established"
       }
     },
     {
@@ -1785,8 +1822,9 @@
           "last_verified_version_code": 100003,
           "last_verified_source": "a3fe2d5962f42ad81308dc8fdb4a4c4d23f8c5f5",
           "evidence": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/47670147724",
-          "last_verified_apk_sha256": null,
-          "verification_scope": "successful signed workflow plus handoff version and signer-match report; exact APK bytes not independently retrieved in this pass"
+          "last_verified_apk_sha256": "e979947919c74774129ec7122d958b482c1d131f3f4191008ce079ae0a548efe",
+          "verification_scope": "Successful signed workflow; original private ZIP independently retrieved and provider SHA256/CRC matched; embedded APK hash and recorded signer/package/version/source matched; fresh apksigner and physical acceptance not established",
+          "last_verified_version_name": "0.1.0-dev"
         },
         {
           "name": "future public Beta 1",
@@ -1825,7 +1863,8 @@
           "artifact_id": 15996332942,
           "archive_digest": "sha256:f04805ffbcc9104f10d8f4d0f5c6e74e27e5f3ae320120b4befd94dc71faf064",
           "expires_at": "2026-12-20T15:59:16Z",
-          "archive_status": "provider digest metadata only; independent retrieval and durable recovery pending"
+          "archive_status": "recovery_verified Dec8; original unshared Drive archive SHA256 matched GitHub provider and inner APK matched embedded receipt",
+          "apk_sha256": "e979947919c74774129ec7122d958b482c1d131f3f4191008ce079ae0a548efe"
         },
         "development": "post-100003 UI and inventory management changes; no new signed build in reviewed handoff",
         "acceptance": "owner screenshots confirm launch and selected UI paths; physical upgrade/restore pending"
