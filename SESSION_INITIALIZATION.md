@@ -13,3 +13,6 @@ If hub access fails, state the gap, use last verified evidence for safe bounded 
 
 ## Project instruction bootstrap
 Before development in a new chat or after context loss, read https://github.com/EdenP-Development/Eden-Development-Standards/blob/main/SESSION_INITIALIZATION.md and execute ESIP against the latest hub and project state. Repeat before major milestones. Reuse existing infrastructure and respect owner decisions; avoid redundant setup. GitHub evidence supplements conversation continuity. Keep handoff synchronized.
+
+## AUDIO-05 — Owner-confirmed original startup audio fix (2026-12-08)
+Full game Media3-first QA owner reports original issue fixed; screenshot confirms active Media3 and music playing. Scope is owner-observed original symptom, not full physical acceptance or proven root cause. See https://github.com/EdenP-Development/Eden-Development-Standards/blob/main/audio/STARTUP_AUDIO_RESOLUTION.md for evidence and adoption matrix. Next production integration audit, license/dependency and signed upgrade/save continuity checks; no storefront changes.
