@@ -16,3 +16,6 @@ Each project must record current engine, evidence, gaps, scoped implementation a
 
 ## References
 [COLD_PLAYBACK_RESEARCH](COLD_PLAYBACK_RESEARCH.md), [PLAYBACK_ENGINEERING](PLAYBACK_ENGINEERING.md), [startup readiness](../branding/game-startup/READINESS.md), [Sudoku issue #129](https://github.com/EdenP-Development/SudokuTogether/issues/129).
+
+## Adoption ownership (2026-12-08)
+Owner directs each dedicated game development chat to handle its own audit and implementation when applicable. This hub is the reference; Sudoku session handles Sudoku only. No blanket migration or cross-project runtime change.
