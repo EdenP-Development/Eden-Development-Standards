@@ -237,3 +237,6 @@ main #help p{margin:.7rem 0}
 /* Sudoku discovery card: reuse the established evergreen icon and directory framing. */
 .spudacus .directory-sudoku .sudoku-directory-art{background:#FAE7CD}
 .spudacus .sudoku-directory-art img{width:min(100%,clamp(90px,32vw,180px));height:auto;max-height:100%;object-fit:contain}
+
+/* Sector Rebound approved adaptive foreground on its native launcher background. */
+.spudacus .directory-sector .sr-directory-art img{background:#101820}
