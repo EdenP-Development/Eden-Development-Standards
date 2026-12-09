@@ -1,3 +1,19 @@
+# PORT-48F — Portfolio knowledge and preservation audit closeout (2026-12-08)
+
+**Status: audit closed within documented scope; event-driven maintenance.** Final readback at ed63699469066cd6b7853699470e8b73b4a62ec1: 13 organization repositories (12 products and hub), nine public/four private. All 12 designated product handoffs plus website handoff contain the shared lessons reference on inspected branches; not proof every chat or historical branch is aligned. Registry valid JSON with 11 unique records including inventory-pending Town Was Fine; not exhaustive private inventory. Creative catalog 13 unique IDs, all local guides/manifests present, all listed audio member IDs resolve. Lessons LL-001–040 each have unique detail heading and index row; all relative Markdown link targets exist in inspected tree. Final closeout normalizes index into one continuous Markdown table and points historical LL-003 to newer LL-037. No exhaustive remote link check or new CI/physical tests.
+
+## Completed scope
+- A inventory refreshed; B registry reconciliation and subsequent exact build/archive receipt reconciliation.
+- C catalog discovery and bounded recovery: six priority archives independently recovered as recorded in DISASTER_RECOVERY.md; only two new backup copies; remaining creative master locations not confirmed, no loss inferred.
+- D existing toolkit, four pinned foundations with 355 historical configured passing cases (not fresh or unique methods), native visual QA historical correction, playback, navigation and pacing references refreshed.
+- E searchable lessons library and 13/13 designated handoff adoption; new-project starter includes same operating practice. New entries 038–040 demonstrate ongoing contributions, not additional tests executed here.
+- F central consistency/readback completed. Private implementation and locators excluded from new public records.
+
+## Carry forward, not waived
+Creative full kits, companion archives, Cozy masters/effects and independent runtime backup recovery when original location/consumer need arises; sealed Word Search archive decryptability, Crossroads original provider digest, private signer custody and physical/product release gates remain separate. Existing public/storefront claims are dated records, not freshly verified by this audit; dedicated product sessions reconcile current storefront and maintenance evidence. Eden Comms security/physical gates and no-ship restriction remain product-owned. No automatic migrations, new shared SDK, re-signing, rebuilds, publication, recurring audit or duplicate infrastructure. Use SESSION_INITIALIZATION.md at new sessions; search lessons before material debugging; update canonical records as meaningful evidence changes. Keep current handoffs synchronized. Audit closure is not portfolio release approval.
+
+---
+
 # PORT-48B — Application registry reconciliation (2026-12-06)
 
 Authenticated inventory now 13 repositories (9 public, 4 private), 12 product repositories plus hub; Eden Ready added since initial snapshot. [Eden Ready handoff](https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md) adopts shared troubleshooting practice, concept only. Registry commit 28df13a072d9c59e6ee476c00b8f0ce933df8a3b read back as valid JSON, 11 unique entries including historical inventory-pending Town Was Fine; public application registry is not an exhaustive private repository inventory. Keep private recovery details in authorized product contexts; no new private implementation references.

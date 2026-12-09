@@ -14,7 +14,6 @@ PORT-48 — 2026-12-06. Searchable cross-project incident index, not a new manda
 | LL-006 | Browser audio or SFX silent; music waits for input | Open consumer issue | Separate browser activation, native readiness, gain, mute and real device output |
 | LL-007 | Public site fixture passes but third-party embed has extra requests/storage | Verified observation; legal applicability unresolved | Inspect actual unmocked fresh browser behavior |
 | LL-008 | Dependency scan passes but release assurance still incomplete | Established evidence boundary | Reconcile actual packaged classes/native libraries, scope and outstanding review |
-
 | LL-009 | Malformed or oversized save; unsafe startup normalization | Candidate protections; historical runtime gate passed, individual scope limited | Strict decode, symmetric size bounds, preserve originals |
 | LL-010 | Restore marker remains; repeated backup operation | Candidate protection; compile/build evidence | Block new export/restore until recovery |
 | LL-011 | Duplicate completions; history trimming loses rewards | Verified JVM regression; bounded retention | Deduplicate statistics, separate earned ledger |
@@ -23,21 +22,18 @@ PORT-48 — 2026-12-06. Searchable cross-project incident index, not a new manda
 | LL-014 | Transient input mode persists into rematch or resets on reconnect | Verified focused emulator tests | Compare session ID and epoch |
 | LL-015 | Narrow layout squeezes controls; accessibility change breaks test selectors | Verified build; device acceptance separate | Calculate available width, use semantic selectors |
 | LL-016 | Expired workspace; emulator dialog race; stale screenshot | Verified historical recovery | Preserve exact source and artifacts, verify real target state |
-
 | LL-017 | Crash between page completion and progress award | Source-only historical design | Persist solved session before award; recover idempotently |
 | LL-018 | Hints exhausted despite many unsolved words; save error mislabeled | Verified build and unit tests; native execution pending in receipt | Bound hints by target; distinguish error states |
 | LL-019 | Illustrated object floats or duplicate decoration appears | Verified source CI; corrected handset review pending | Inspect asset composition; preserve hit regions |
 | LL-020 | Pan/pinch jerks or selects tile unintentionally | Candidate fix; historical build verified | Unified gesture recognizer and current camera state |
 | LL-021 | Valid experimental completion cannot export because official count is zero | Source-identified bug and correction; later QA build evidence | Scope invariants to rules identity |
 | LL-022 | Install-over passes but real in-progress match may not resume | Verified emulator procedure | Exercise old APK gameplay then upgrade and resume |
-
 | LL-023 | Canvas resize events cause redundant backing-store resets and frame allocations | Historical regression design; measured FPS benefit unverified | Compare effective dimensions/DPR and eliminate per-frame temporary allocations |
 | LL-024 | Procedural map looks fair by straight-line distance but actual paths differ | Verified controlled A/B experiment; not runtime policy | Compare graph shortest paths on identical seeds |
 | LL-025 | Retrying LAN room restores stale session authority or delayed disconnect overrides menu | Verified merged implementation and automated scope | Fresh connection generation and explicit recovery |
 | LL-026 | Audio archive hashes match but media may still be undecodable | Verified offline media verification; playback separate | Verify archive, member hashes and full decoder pass |
 | LL-027 | Splash timeout or round transition incorrectly starts/restarts music | Design/diagnostic candidate; synthetic classifier only | Separate real gesture, readiness and authoritative context |
 | LL-028 | Hosted CI stops before test steps; local QA needed | Documented fallback recipe; execution not established here | Run same isolated browser checks locally with explicit evidence |
-
 | LL-029 | Connection cancellation waits behind blocked writer; stale callbacks | Source implementation and test design; physical timing open | Independent cancellation fallback and attempt generation |
 | LL-030 | Text truncation splits Unicode; UI and validation disagree | Historical source correction; automated checks pending in record | Use consistent code-point validation, reject invalid paste |
 | LL-031 | UI declares delivery or success before actual operation | Historical source correction; verification pending in record | Distinguish queue acceptance, write, peer ACK and read |
@@ -46,11 +42,8 @@ PORT-48 — 2026-12-06. Searchable cross-project incident index, not a new manda
 | LL-034 | Diagnostic sources disagree or a missing reading looks healthy | Verified same-session Windows discrepancy; origin unknown | Separate absent, inaccessible, measured and unknown evidence |
 | LL-035 | Recovered project starts but original snapshots or gameplay may differ | Historical clean-checkout startup verification; interactive gate open | Preserve separate snapshots, pin engine and verify startup independently |
 | LL-036 | Latest documentation commit mistaken for deployed website; CI mistaken for live visual check | Verified deployment receipt; independent live visual gate open | Match public content revision and separate evidence types |
-
 | LL-037 | WPF action button ignored; routed event retargeted at template boundary | Verified Windows regression correction | Compare OriginalSource with intended action and test unrelated clicks |
-
 | LL-038 | Compose checkable row not found despite visible label; stale accessibility state | Verified isolated API 35 emulator; physical and integrated acceptance separate | Inspect target window hierarchy, match descendant label, await exact checked/enabled state |
-
 | LL-039 | sdkmanager missing; setup-android obsolete tools package | Verified workaround | Discover installed SDK command-line tools on pinned runner |
 | LL-040 | Storage media becomes Unknown after refresh or module load | Verified PowerShell 5.1 collector correction | Compare the adapted CIM member with the native CIM property value |
 
@@ -61,7 +54,7 @@ Observed Nov30: installed Windows client repeatedly routed mutations toward Work
 Grid Hunt handoff reports ordinary filename and parent-filter searches returned no results; exact authorized Tabletop Strategy folder paginated listing located all six masters and original runtime ZIP. Complete raw retrieval independently matched ZIP SHA-256 e8f5c886cedb81881d23a4a8075ed33aa803ff9be77ffa2d58bc276099875fcd, CRC and six member hashes. Search failure did not establish deletion. Reuse exact folder inventory and original receipt, not new uploads or regeneration. No private locators in public Git. [Product receipt](https://github.com/EdenP-Development/GridMates-Grid-Hunt/blob/55ad12b89eea1579e97037e8411ad6bba42a091a/docs/CURRENT_DEVELOPMENT_HANDOFF.md), [audio library](audio/gridmates/library/v0.1/README.md), [recovery standard](DISASTER_RECOVERY.md). Applicable to art, audio, APK and other private archives.
 
 ## LL-003 — Music restarts during app startup
-Sudoku owner reported restart on startup; isolated continuity workflow [47593863375](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47593863375) passed at feb82ad0 after earlier [failure](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47593250720). Exact root cause and device resolution not established in this index. Do not represent a green isolated run as a shipped fix. Inspect actual patch and logs before reuse. Existing [GridMates lifecycle standard](audio/gridmates/README.md) recommends single root playback owner, same-track deduplication, startup/foreground gates and stale callback rejection; these are diagnostic leads, not confirmed cause. [Issue 129](https://github.com/EdenP-Development/SudokuTogether/issues/129). Applicable to Android and other music-enabled products.
+Sudoku owner reported restart on startup; isolated continuity workflow [47593863375](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47593863375) passed at feb82ad0 after earlier [failure](https://github.com/EdenP-Development/SudokuTogether/actions/runs/47593250720). Historical checkpoint: root cause and device resolution were not established at this stage. See LL-037 for the later owner-confirmed isolated Media3-first QA symptom fix; production acceptance and root cause remain separate. Do not represent a green isolated run as a shipped fix. Inspect actual patch and logs before reuse. Existing [GridMates lifecycle standard](audio/gridmates/README.md) recommends single root playback owner, same-track deduplication, startup/foreground gates and stale callback rejection; these are diagnostic leads, not confirmed cause. [Issue 129](https://github.com/EdenP-Development/SudokuTogether/issues/129). Applicable to Android and other music-enabled products.
 
 ## LL-004 — Upgrade identity and save protection
 Before a persistent Android update, compare exact installed and candidate application ID, signer and versionCode; preserve data and back up where possible. Do not uninstall, clear data, replace keys, or substitute disposable QA signing to bypass an upgrade failure. Test actual compatible install-over and inspect saved records. [Signing management](SIGNING_KEY_MANAGEMENT.md), [save preservation](SAVE_PRESERVATION.md), [release policy](RELEASE_POLICY.md). Word Search handoff documents verified 126→127 install-over; [receipt](https://github.com/EdenP-Development/GridMates-Word-Search/blob/252b78488ab502626d6ab1453ac104fba6d59055/CONTINUE_HERE.md). This is a prevention/diagnostic recipe, not a claim every signer issue is resolved.
