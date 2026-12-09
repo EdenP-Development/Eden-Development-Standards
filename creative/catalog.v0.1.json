@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "0.1",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "purpose": "Discovery index only; canonical guides and member manifests remain authoritative.",
   "distribution_authorized": false,
   "entries": [
@@ -164,6 +164,60 @@
       "master_recovery": "historical_independent_drive_retrieval_verified_2026-12-06",
       "rights": "consult exact asset rights and release receipts; no new license grant",
       "adoption": "explicit consumer selection and validation required"
+    },
+    {
+      "id": "gridmates-woodland-portraits",
+      "revision": "reference-12",
+      "scope": "family",
+      "kind": "portrait_collection",
+      "guide": "creative/README.md",
+      "canonical_manifest": "https://github.com/EdenP-Development/SudokuTogether/blob/c66c2d70eaaeae9a0ca37682963bf83a324dca97/design/woodland/packaged-assets.json",
+      "member_count": 12,
+      "intended": "Select existing approved Woodland portraits where appropriate; not a complete current cosmetic catalog",
+      "evidence": "12 original paths present and 12 runtime sizes match source manifest; all 12 Word Search reference records match",
+      "consumer_evidence": "https://github.com/EdenP-Development/GridMates-Word-Search/blob/e4f1c028a756b246671ab307c467a96dab063e15/design/woodland/approved-portrait-reference.json",
+      "master_recovery": "original files present in canonical source; independent backup and fresh byte hashes not checked",
+      "rights": "consult exact asset rights and release receipts",
+      "adoption": "verify selected packaged bytes and consumer acceptance separately"
+    },
+    {
+      "id": "gridmates-companion-expressions",
+      "revision": "beta4-reference",
+      "scope": "family",
+      "kind": "expression_collection",
+      "guide": "creative/README.md",
+      "canonical_contract": "https://github.com/EdenP-Development/SudokuTogether/blob/c66c2d70eaaeae9a0ca37682963bf83a324dca97/docs/BETA4_COMPANION_EXPRESSIONS.md",
+      "pack_count": 5,
+      "member_count": 60,
+      "intended": "Fox, Owl, Octopus, Honeybee, Cow; stable twelve expression IDs and presentation-only fallback",
+      "evidence": "historical cumulative companion, visual and album runs passed; 18 captures inspected; actual runtime files not located by filename scan of main tree",
+      "master_recovery": "historical pack verification recorded; independent complete archive recovery pending",
+      "rights": "consult exact asset rights and release receipts",
+      "adoption": "512px PNG masters, 192px WebP derivatives; verify complete pack and hashes before use"
+    },
+    {
+      "id": "phosphor-icon-v1",
+      "revision": "1.0",
+      "scope": "product",
+      "kind": "branding",
+      "guide": "branding/operation-phosphor/v1.0/README.md",
+      "intended": "Operation Phosphor only; existing website derivative",
+      "evidence": "master and derivative Git blob identity matched source on transfer; source SHA256 not freshly recomputed",
+      "master_recovery": "master preserved in hub; independent backup not freshly checked",
+      "rights": "owner-authorized portfolio reuse; no new license grant",
+      "adoption": "not a shared game icon"
+    },
+    {
+      "id": "taters-promo-v1",
+      "revision": "1.0",
+      "scope": "product",
+      "kind": "promotional_art",
+      "guide": "branding/the-last-taters/v1.0/README.md",
+      "intended": "The Last Taters evergreen promotional art; not gameplay screenshot or runtime style standard",
+      "evidence": "owner approved; historical independent Drive retrieval matched original",
+      "master_recovery": "historical independent recovery verified Dec7",
+      "rights": "consult exact asset rights and release receipts",
+      "adoption": "product only; optimized derivative transfer not established"
     }
   ],
   "planned": []
