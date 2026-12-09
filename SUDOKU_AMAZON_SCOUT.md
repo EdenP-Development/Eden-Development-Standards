@@ -1,3 +1,6 @@
+## B4.1-AMZ-01 — Existing listing update reconnaissance (2026-12-08)
+Owner console screenshot confirms Build35 live on Appstore, Fire OS Fire Tablets, 100% rollout, released Dec 8 at 08:26 AM CST. Vega OS has no releases. Owner reports itch Build36 and two new promo panels uploaded; independent itch verification remains open. Owner directs Amazon update next and incremental documentation in shared hub. Existing free listing, same exact signed Build36, no pricing or artwork change planned. Observed next control: Fire OS → Add Upcoming Version; not yet clicked/confirmed. No upload, submission or approval of Build36 observed. Shared reusable procedure: AMAZON_APPSTORE_READINESS.md AMZ-UPDATE, commit 6c854d32a63df268673325c89d5722ad78b58548. Preserve previous install and progress for genuine store update verification. Record subsequent screens and actual validation/review outcomes as observed; no new infrastructure or publication claims.
+
 ## B4-AMZ-06 — First Amazon submission successful (2026-12-05)
 
 ## PORT-22D / B4-ITCH-01 — Build35 durable recovery verified (2026-12-05)
