@@ -17,3 +17,6 @@ Repository EdenP-Development/SudokuTogether, feat/beta3-foundation. Capture sour
 - [Pilot run](https://github.com/EdenP-Development/SudokuTogether/actions/runs/46116930718)
 
 Adopt incrementally as projects need it: Word Search library, Grid Hunt expedition, Crossroads board, Sector Rebound HUD, Eden Comms synthetic non-sensitive UI. Adapt selectors, fixture and variant per project; never export actual communications or trust state. No consumer changes or release authorization.
+
+## PORT-48D historical result reconciliation — 2026-12-08
+Provider run metadata confirms corrected run [46121021168](https://github.com/EdenP-Development/SudokuTogether/actions/runs/46121021168) completed successfully at exact workflow source 30f2d8696e883f7ac0ee55efd753e6308052f15d. This supersedes pending workflow status above; no fresh artifact/image inspection or rerun, physical acceptance remains separate.
