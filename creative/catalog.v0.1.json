@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "0.1",
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "purpose": "Discovery index only; canonical guides and member manifests remain authoritative.",
   "distribution_authorized": false,
   "entries": [
