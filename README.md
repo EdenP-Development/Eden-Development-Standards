@@ -4,6 +4,9 @@
 
 **Troubleshooting:** Before repeating a material investigation, consult the [cross-project lessons learned and troubleshooting index](LESSONS_LEARNED.md). Record reusable fixes, failed approaches and evidence at normal handoff milestones; no duplicate reporting.
 
+## Future GridMates games
+See the [GridMates future game idea backlog](ideas/GRIDMATES_GAME_BACKLOG.md) for owner-selected puzzle concepts and selection criteria. Ideas are not active projects or release commitments.
+
 ## New-project signing foundation
 At project initiation use the [new-project starter](templates/NEW_PROJECT_STARTER.md) to plan identity and signing channels. Before distributing a persistent Android test APK, establish the dedicated internal signer, selected-repository organization Actions secrets, independently verified encrypted recovery and exact signed artifact receipt. Disposable CI remains separate; existing identities are preserved and production authorization remains independent. See [signing management](SIGNING_KEY_MANAGEMENT.md).
 

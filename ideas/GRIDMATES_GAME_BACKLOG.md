@@ -1,0 +1,18 @@
+# GridMates — Future Game Idea Backlog
+Updated: 2026-12-10
+Status: Living owner-selected idea list; not implementation or release commitments.
+
+## Selection criteria
+Fun, approachable puzzle play; feasible implementation and maintenance through established Eden workflows; professional appearance with a modest reusable art budget; durable replayability through validated generation, curated collections or daily challenges. Reuse proven foundations where appropriate, not forced feature parity. Prefer local-first play and meaningful progression. Evaluate generator correctness, unique solutions where applicable, difficulty calibration and touch accessibility before promotion.
+
+## Owner-selected concepts
+| Working title | Core mechanic | Longevity opportunity | Key investigation | Status |
+|---|---|---|---|---|
+| GridMates: Picture Logic | Nonograms: reveal pictures from row and column clues | Themed picture albums, daily puzzles, larger mosaic scenes | Unique logical solutions; picture asset pipeline; readable clues and touch controls | Idea — owner enthusiastic |
+| GridMates: Minesweeper | Classic hidden-mine deduction | Seeded boards, difficulty tiers, daily challenges, optional cozy themes | First-click safety, no-guess generation option, flag/reveal accessibility | Idea — longstanding owner interest |
+| GridMates: Campgrounds | Tents & Trees: place tents adjacent to trees subject to counts and separation | Generated campsites, themed environments, daily puzzles | One-to-one tree/tent matching, uniqueness and logical difficulty | Idea — owner interested |
+
+Connections (pipe rotation) was not selected; do not prioritize it unless the owner revisits it. Other brainstormed concepts remain unselected until owner direction. Names are working labels only; check branding before publication.
+
+## Backlog maintenance
+Keep owner-selected ideas here with status and relevant discovery notes. No new product repository, feature implementation, release date or storefront claim until authorized. Use the existing new-project starter, ESIP, and relevant standards when a concept is promoted. Keep detailed engineering in its own product handoff once active.
