@@ -12,6 +12,8 @@ Fun, approachable puzzle play; feasible implementation and maintenance through e
 | GridMates: Minesweeper | Classic hidden-mine deduction | Seeded boards, difficulty tiers, daily challenges, optional cozy themes | First-click safety, no-guess generation option, flag/reveal accessibility | Idea — longstanding owner interest |
 | GridMates: Campgrounds | Tents & Trees: place tents adjacent to trees subject to counts and separation | Generated campsites, themed environments, daily puzzles | One-to-one tree/tent matching, uniqueness and logical difficulty | Idea — owner interested |
 
+| GridMates: Block Garden | Place polyomino pieces on a grid to clear complete rows and columns | Endless relaxed score play, seeded daily challenges, board themes | Piece distribution fairness, touch placement, scoring balance and accessible previews | Idea — owner interested |
+
 Connections (pipe rotation) was not selected; do not prioritize it unless the owner revisits it. Other brainstormed concepts remain unselected until owner direction. Names are working labels only; check branding before publication.
 
 ## Backlog maintenance
