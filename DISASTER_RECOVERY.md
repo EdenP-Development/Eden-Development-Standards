@@ -96,3 +96,16 @@ This prospective procedure extends the recovery drill above. Historical PORT-09/
 - source_only: source preserved or available as specified; no claim of recovered executable
 
 Release approval and signer custody remain separately recorded gates under RELEASE_CHECKLIST.md and SIGNING_KEY_MANAGEMENT.md. The standard does not initiate uploads or recurring tasks by itself, and does not retrospectively certify historical archives.
+
+
+## PORT-48C.2 — Independent archive inventory reconciliation (2026-12-10)
+Direct listing of existing authorized QA storage found all four previously prioritized archives. Filename search returned no matches; direct folder listing resolved them. No duplicate upload needed. Provider metadata only, not fresh byte recovery.
+
+| Baseline | Stored bytes | Original Actions artifact | Evidence |
+| --- | ---: | --- | --- |
+| Word Search 127 | 46568661 | 15957491680 | Size matches; verification ZIP 11463980 also matches 15957097901 |
+| Grid Hunt QA763 | 12992899 | 15961275640 | Size matches; save evidence 495 bytes matches 15960709659 |
+| Crossroads 3004 | 16828787 | pending exact receipt | Named archive located; source and digest comparison pending |
+| Inventory 100003 | 877886 | 15996332942 | Size matches; nested APK identity and independent rehash pending |
+
+Original Actions metadata reports Word Search signed archive expiry Dec19 22:39:43 UTC, Grid Hunt QA763 Dec20 00:20:42 UTC, Inventory Dec20 15:59:16 UTC; all expired=false at inspection. Existing Drive entries report not_shared; no sharing changes made. Newer Sudoku Build36 original/audit, Grid Hunt QA797 original/save evidence, Sector Rebound approved V2 cover/storefront kit/gallery/regression archives also located. Build36 original reports shared=true with access not verified; reconcile intended owner access separately, no automatic permission changes. No new downloads, hashes, CRC, signing or release acceptance established here. Private locators omitted. Next reconcile exact receipts and creative companion inventories; preserve existing copies rather than duplicate.
