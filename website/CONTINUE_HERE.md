@@ -1,3 +1,7 @@
+## Sector Rebound public availability — 2026-12-14
+
+Owner-confirmed itch.io release and devlog, [receipt](https://github.com/EdenP-Development/Ricochet-Rumble/pull/196#issuecomment-7707814971). Product and Spudacus directory links/status updated in abceee7 and 74e5269. Exact revision 74e5269 integrity 49347865137 and browser 49347865151 PASS; canonical production deployment 5cd9efbc-8790-415d-b516-701b6050c878 success. Direct public retrieval remains unverified. Preserve existing website artwork and privacy notice, no redundant game downloads. Return to event-driven maintenance.
+
 ## PORT-WEB-49 — Production technical closeout (2026-12-08 CST)
 
 Exact public revision 2c0faf1647c4fbab0b7c6f7ab69715966d5e98d0 passed integrity run 48202719168 and browser run 48202719296 (both completed success). Cloudflare canonical production deployment e30f9122-05c8-43c3-a941-c9a023e0b6d5 independently confirmed exact revision and successful deploy at 2026-12-09T01:12:04.605508Z. Later hub-only revision 393909f was skipped by path configuration. Direct public retrieval of homepage, Sudoku and Amazon listing unavailable in this session; no live visual or external link destination acceptance claimed. Technical scope complete; owner visual check and Fire installation remain separate. Return to ordinary event-driven maintenance; no new infrastructure or product release.
