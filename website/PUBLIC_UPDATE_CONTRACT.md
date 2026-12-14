@@ -66,3 +66,6 @@ Preserve the production presentation revision 6915032 (deployment b1c3510e-f5ea-
 
 ## PORT — Shareable development catalog (2026-12-14)
 Owner directs inclusion of active shareable game projects even before release, using honest short in-development cards when no approved artwork or public download exists. Keep private/excluded games entirely off public pages, and retain Rovers exclusion. Repository visibility alone does not grant public suitability. Keep unclassified legacy projects and idea backlog out until scope is established; no promised dates or unimplemented features presented as available. Separate available games, collection navigation and in-development cards. Promote cards only with actual release evidence.
+
+## PORT — Development history and creator voice (2026-12-14)
+Owner wants visitors to see the human development process and upcoming projects. Use stable month/year documented milestones with evidence; distinguish original prototypes, resumed projects and public releases. Never infer uninterrupted development or exact start from repository creation. Use natural first-person creator voice and preserve generated devlogs. Dates do not require routine updating; only correct when better evidence or material milestones warrant. Keep excluded projects and private implementation details out of the public catalog.
