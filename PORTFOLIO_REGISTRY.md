@@ -620,3 +620,7 @@ Canonical [private repository](https://github.com/EdenP-Development/Operation-Ph
 
 ## Cross-product map editor reuse candidate — 2026-12-14
 Owner proposes future advanced in-app map building for Eden's Satchel using Eden Ready Map Studio's reusable geometry/editor foundation. See [Satchel D05 roadmap](https://github.com/EdenP-Development/Edens-Satchel/blob/main/research/ES-R15_CONOPS_AND_ROADMAP.md) and [Ready handoff](https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md). Reassess verified pinned primitives at D05, after Ready's editor/storage maturity; keep emergency-specific semantics, real data and product identities isolated. No shared runtime dependency, forced extraction, code transfer, rights change, or current milestone expansion. Product-specific extensions and common module decision deferred to evidence.
+
+
+## Eden Ready ER-04G — 2026-12-14
+[PR #7](https://github.com/EdenP-Development/Eden-Ready/pull/7) editing baseline ec1045a verified [run 49359291522](https://github.com/EdenP-Development/Eden-Ready/actions/runs/49359291522): 59 core/15 emulator, zero failures/errors/skips, build/lint, workspace cold restart. ER-04H separate versioned atomic maps.record integrated; 63 core tests passed at 117c278, runtime acceptance pending (initial SDK ZIP error, one exact-source retry). New a482dad geometry restart script pending verification. No release, signing changes or production data acceptance. [Handoff](https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md).
