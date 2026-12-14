@@ -458,3 +458,6 @@ Previous evergreen update 824ed50 passed integrity 49207732253 and browser 49207
 
 ## PORT — Adaptive mask verification correction (2026-12-13)
 6915032 integrity 49208599773 passed; browser 49208599822 failed 6/102 (96 passed). All failures are Word Search, Grid Hunt and Crossroads transformed foreground bounds; CSS explicitly clips each in .icon-frame (zoom 1.55/1.7/1.22), so raw transformed bounds are not visible overflow evidence. Correct browser test to require actual hidden/clip overflow on both axes, positive mask dimensions contained within media panel, and foreground coverage of mask. Unmasked containment and title ordering still required. Documented rule in ARTWORK_PIPELINE.md. No public CSS, artwork or product changes. Exact corrected CI and live verification pending.
+
+## PORT — Directory verification accepted (2026-12-13 CT)
+Exact corrected commit 32547f4 passed integrity 49209266965 and browser 49209266880, job 151384864247: 102 cases, zero failures; all reported smallTargets zero, theme/optional embed step passed. Adaptive masking, unmasked containment and title ordering verified in six viewport/font configurations. No independent visual or production verification claimed. Preserve original asset scale and current CSS. Next reconcile current release evidence and live deployment; no product/runtime changes.
