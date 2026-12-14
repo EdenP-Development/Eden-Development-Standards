@@ -1919,9 +1919,9 @@
       "development_checkpoint": {
         "date": "2026-12-14",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
-        "milestone": "ER-03G merged; ER-04 geometry/catalog and synthetic canvas baseline 43 core / 9 emulator tests verified",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49335235774",
-        "limitations": "PR #7 unmerged; integrated selected map runtime pending; no permanent APK, map persistence, physical UI, print, Windows, independent recovery or signed upgrade acceptance."
+        "milestone": "ER-04H permanent map storage verified; 63 core / 15 emulator tests and actual exit geometry cold restart passed",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49386035288",
+        "limitations": "PR #7 unmerged; ER-04I integrated acceptance pending; no downloadable APK, physical UI, print, Windows, independent recovery or signed upgrade acceptance. App-private plaintext records; undo session-only."
       }
     }
   ]
