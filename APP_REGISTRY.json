@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
@@ -1897,11 +1897,11 @@
         }
       ],
       "development_checkpoint": {
-        "date": "2026-12-07",
+        "date": "2026-12-14",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
-        "milestone": "ER-02 experimental verification passed; Android-first decision; ER-03 package reserved",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/47875401354",
-        "limitations": "No permanent APK; draft PR unmerged; production identity, recovery, physical UI, print, Windows and signed upgrade acceptance pending."
+        "milestone": "ER-03G merged; ER-04 geometry/catalog and synthetic canvas baseline 43 core / 9 emulator tests verified",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49335235774",
+        "limitations": "PR #7 unmerged; integrated selected map runtime pending; no permanent APK, map persistence, physical UI, print, Windows, independent recovery or signed upgrade acceptance."
       }
     }
   ]
