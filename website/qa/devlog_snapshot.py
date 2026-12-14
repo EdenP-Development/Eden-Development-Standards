@@ -10,7 +10,7 @@ import re
 import os
 import tempfile
 
-LABELS = dict(zip(GAMES, ("GridMates: Sudoku", "The Last Taters", "Operation Phosphor")))
+LABELS = dict(zip(GAMES, ("GridMates: Sudoku", "The Last Taters", "Operation Phosphor", "Sector Rebound")))
 MAX_SNAPSHOT = 128 * 1024
 
 def validate(snapshot):

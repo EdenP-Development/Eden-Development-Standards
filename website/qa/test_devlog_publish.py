@@ -24,7 +24,7 @@ class PublishTests(unittest.TestCase):
         self.addCleanup(self.audit.stop)
 
     def test_first_publish_and_restart(self):
-        self.assertEqual(prepare(self.root, fixture)[:3], (5, True, []))
+        self.assertEqual(prepare(self.root, fixture)[:3], (len(PAGES) + 1, True, []))
         self.assertTrue((self.root / CACHE).is_file())
         self.assertEqual(prepare(self.root, fixture)[:3], (0, False, []))
 

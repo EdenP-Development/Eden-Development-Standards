@@ -21,7 +21,7 @@ class PageTests(unittest.TestCase):
         self.snapshot, _ = refresh({"schema": 1, "feeds": {}}, fixture)
 
     def test_initial_and_second_refresh(self):
-        self.assertEqual(integrate(self.site, self.snapshot), 5)
+        self.assertEqual(integrate(self.site, self.snapshot), len(PAGES) + 1)
         self.assertEqual(integrate(self.site, self.snapshot), 0)
         for name in PAGES:
             text = (self.site / name).read_text()

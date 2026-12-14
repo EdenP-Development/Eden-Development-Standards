@@ -6,7 +6,7 @@ import re
 import xml.etree.ElementTree as ET
 
 HOST = "sir-spudacus.itch.io"
-GAMES = ("gridmates-sudoku", "the-last-taters", "operation-phosphor")
+GAMES = ("gridmates-sudoku", "the-last-taters", "operation-phosphor", "sector-rebound")
 MAX_BYTES = 512 * 1024
 
 def parse_feed(raw: bytes, game: str) -> list[dict]:

@@ -8,7 +8,7 @@ from devlog_feed import GAMES
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {"spudacus.html": None, "sudoku.html": GAMES[0],
-         "the-last-taters.html": GAMES[1], "operation-phosphor.html": GAMES[2]}
+         "the-last-taters.html": GAMES[1], "operation-phosphor.html": GAMES[2], "sector-rebound.html": GAMES[3]}
 START = "<!-- DEVLOG-NEWS:START -->"
 END = "<!-- DEVLOG-NEWS:END -->"
 CSS_START = "/* DEVLOG-NEWS:START */"
@@ -62,7 +62,7 @@ def main():
     previous = load(cache)
     snapshot, failures = refresh(previous)
     if set(snapshot["feeds"]) != set(GAMES):
-        raise SystemExit("Initial preview requires all three validated feeds")
+        raise SystemExit("Initial preview requires all configured validated feeds")
     changed = integrate(site, snapshot)
     cached = write_changed(cache, encode(snapshot))
     print(f"Changed site files: {changed}; snapshot changed: {cached}; failed feeds: {', '.join(failures) or 'none'}")

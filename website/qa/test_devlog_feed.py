@@ -54,5 +54,14 @@ class FeedTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_feed(feed(), "unknown")
 
+class SectorFeedTests(unittest.TestCase):
+    def test_sector_rebound_is_configured(self):
+        from devlog_feed import GAMES
+        from devlog_snapshot import LABELS
+        from devlog_pages import PAGES
+        self.assertIn("sector-rebound", GAMES)
+        self.assertEqual(LABELS["sector-rebound"], "Sector Rebound")
+        self.assertEqual(PAGES["sector-rebound.html"], "sector-rebound")
+
 if __name__ == "__main__":
     unittest.main()
