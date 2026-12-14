@@ -1,5 +1,9 @@
 # Public website maintenance contract
 
+## Product privacy presentation — shared public standard (2026-12-14)
+
+Maintain the comprehensive 23-topic internal privacy review framework, but organize public notices into readable, product-appropriate sections. Use the Sudoku public notice as the visual reference: common stylesheet, responsive policy layout, version/effective date, introductory summary, linked contents, accessible data inventory with information/purpose/storage and recipients/retention columns, consistent publisher/contact/footer and canonical metadata. Combine related topics without losing disclosures; omit inapplicable features rather than copying product-specific claims. Preserve existing public fragment links when reorganizing. Sector Rebound public policy revision 5254e9d implements this approach; verify CI and deployment separately. No mandatory retroactive rewrite of other products.
+
 ## WEB-M41 — Current maintenance baseline (2026-11-30 ET)
 
 Technical closeout verified: 16 public pages, 151 browser cases, 32 live route/alias checks and two exact discovery-file checks passed; see CONTINUE_HERE.md for pinned receipts and remaining owner visual review. Routine product releases and supported devlogs do not require website edits. Change only for concrete public needs or corrections. Keep existing recovery history and tests; no new recurring audits, infrastructure or feature milestones. Preserve independent creator voice, separate About page and proportionate project-specific presentation. Search inclusion and product-level approval remain separate.
