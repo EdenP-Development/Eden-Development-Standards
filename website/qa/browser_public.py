@@ -55,8 +55,22 @@ def main():
                               const image = media.matches('img') ? media : media.querySelector('img');
                               const rect = image?.getBoundingClientRect();
                               const title = card.querySelector('h3');
+                              const contains = (outer,inner) => !!inner && inner.width>0 && inner.height>0 &&
+                                inner.left>=outer.left-1 && inner.right<=outer.right+1 &&
+                                inner.top>=outer.top-1 && inner.bottom<=outer.bottom+1;
+                              // Adaptive foregrounds intentionally extend beyond their masked icon frame.
+                              // Accept only the explicit clipping wrapper, fully inside the media panel.
+                              const mask = image?.closest('.icon-frame');
+                              const masked = !!mask && mask!==media && media.contains(mask);
+                              const maskRect = masked ? mask.getBoundingClientRect() : null;
+                              const style = masked ? getComputedStyle(mask) : null;
+                              const clips = masked && ['hidden','clip'].includes(style.overflowX) &&
+                                ['hidden','clip'].includes(style.overflowY);
+                              const coversMask = !!rect && !!maskRect && rect.left<=maskRect.left+1 &&
+                                rect.right>=maskRect.right-1 && rect.top<=maskRect.top+1 && rect.bottom>=maskRect.bottom-1;
+                              const fits = masked ? !!clips && contains(frame,maskRect) && coversMask : contains(frame,rect);
                               return [{title:title?.textContent, width:frame.width,height:frame.height,
-                                fits:!!rect && rect.left>=frame.left-1 && rect.right<=frame.right+1 && rect.top>=frame.top-1 && rect.bottom<=frame.bottom+1,
+                                fits, masked, clips:!!clips,
                                 titleAfterMedia:!!title && title.getBoundingClientRect().top>=frame.bottom-1}];
                             })""")
                             assert directory, "Directory media missing"
