@@ -1,4 +1,9 @@
-## Sudoku — Beta 4 release / proposed maintenance transition (2026-12-05)
+## Current checkpoints — Sudoku and Eden Inventory (2026-12-14)
+
+- **Sudoku:** Beta 4.1 (signed Build 36) is public on [itch.io](https://sir-spudacus.itch.io/gridmates-sudoku); the signed-out APK matched the release SHA-256. The owner confirmed the Amazon Appstore 4.1 update worked on Fire; Amazon-delivered bytes were not independently verified. See [APP_REGISTRY.json](APP_REGISTRY.json) for separate channel and recovery evidence. Use the [current Beta 5 development handoff](https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta5-longevity/CONTINUE_HERE.md) for the road to 1.0. Beta 5 development is not public release approval.
+- **Eden Inventory:** Signed internal Build 100005 is the current candidate per the [active handoff](https://github.com/EdenP-Development/Eden-Inventory/blob/main/docs/CONTINUE_HERE.md). Retain independently recovered Build 100003 as the recovery baseline. Owner visual review is not install-over or backup/restore acceptance; issues #5 and #7 remain open.
+
+## Historical: Sudoku Beta 4 launch checkpoint (2026-12-05)
 
 Owner reports Beta4 published on itch.io Dec5; Amazon submitted same day, review pending. Frozen signed Build35 source 3a4cc4f1f76956a8614cc41e09050dd4b4a077e2, exact intended APK SHA256 99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39. Archive recovery verified per DISASTER_RECOVERY.md; approved devlog art preserved. Product [current handoff](https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta4-calibration/docs/PROJECT_HANDOFF.md) and APP_REGISTRY.json authoritative. Dec5 public recheck still returned Nov29 Beta3 snapshot; new devlog/download hash/disclosure verification pending, not publication failure. Previously recorded notice, physical test and signer custody limits remain open. Prioritize public verification and Amazon outcome, then feedback-led maintenance; recommend directing discretionary engineering toward other active games. No Beta5 start, commercial decision, source promotion or storefront mutation. Historical priorities below superseded for Sudoku only.
 
