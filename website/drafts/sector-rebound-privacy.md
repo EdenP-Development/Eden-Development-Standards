@@ -1,75 +1,77 @@
 # Sector Rebound — Privacy, Data Handling and Player Safety Policy
 
-**PREPUBLICATION DRAFT — eventual accepted Android itch.io Beta 1 only. Not effective or approved.** Remaining brackets require release-specific resolution. Shared contact and brand decisions are reused from the December 5 hub standard.
+**Release candidate — not yet effective or approved for publication.**
 
 ## 1. Product and scope
-Android itch.io Beta 1 candidate only; version 0.9.80-beta.1, versionCode 1, package com.playereden.ricochetrumble.beta. Spudacus is the game publishing identity under Eden Practical, an independently operated development venture. [Confirm retained signed artifact, required operator particulars and effective date.].
+This notice describes Sector Rebound for Android, Beta 1 (0.9.80-beta.1), distributed through itch.io. Spudacus is the game publishing identity under Eden Practical, an independent development venture. This notice does not replace the privacy policies of the download platform or other services.
 
 ## 2. Privacy principles
-Designed for local play without a gameplay account.
+The game is designed for local play without a gameplay account. You can play solo without connecting to another player. Nearby multiplayer and optional external sharing involve additional data handling described below.
 
 ## 3. Information handled and why
-Settings, named Custom Match presets, aggregate Solo statistics, cosmetics, onboarding flags, result deduplication identifiers; Daily Sector records if enabled. Nearby sessions may exchange game input, lobby and match state.
+The game stores settings, Custom Match rules and named presets, aggregate solo match statistics, equipped cosmetics, onboarding flags and internal identifiers used to avoid duplicate results. Where Daily Sector is available, records include dates, attempts and best results. These records support preferences, progress and gameplay.
 
 ## 4. Storage and hosting
-Local WebView storage and recovery records; [verify exact retention].
+Game records are stored locally in the Android app's WebView storage. Recovery records may retain earlier or damaged values to help recover progress. The reviewed game implementation does not use a developer-hosted player account database.
 
 ## 5. Connectivity
-If enabled, nearby discovery and manual IP joining use direct TCP. WebView remote network loading is blocked in reviewed implementation; native traffic remains separate.
+Nearby multiplayer can use network service discovery or manual IP address and port entry to establish direct TCP connections. The Android WebView is configured to block remote network loading; native networking operates separately. Nearby play does not guarantee network isolation.
 
 ## 6. Permissions
-Current source manifest and prior unsigned package declare INTERNET (nearby TCP connections), ACCESS_NETWORK_STATE (network connectivity) and ACCESS_WIFI_STATE (Wi-Fi state); allowBackup=false. [Verify final retained signed package.]
+The reviewed Android build declares Internet access, network state and Wi-Fi state permissions to support nearby networking. Android automatic app backup is disabled in the reviewed manifest. These settings do not by themselves prevent all device or platform processing.
 
 ## 7. Accounts and profiles
-Account-free design; local Dossier records. [Confirm final scope.]
+No gameplay account is required. The Dossier provides locally stored gameplay records rather than a hosted player profile.
 
 ## 8. Multiplayer and other users
-If Local Play enabled, peers exchange lobby settings, inputs, scores and session state. [Confirm actual modes and admission.]
+When you use nearby multiplayer, connected devices may exchange endpoint details, lobby rules, player input, match identifiers, timing, scores, actor and session state. Other participants may receive information needed to run the match. Nearby multiplayer is experimental in Beta 1.
 
 ## 9. User-generated content
-Custom preset names are editable; [verify their visibility, other editable content and applicable safeguards].
+Custom Match preset names can be edited and may be included in a portable save backup. Avoid including personal or sensitive information in names or other content you choose to share.
 
 ## 10. Communication
-[Verify actual communication features and controls; do not infer chat from match networking.]
+Nearby networking exchanges gameplay and session information. Do not interpret that functionality as a private messaging or secure communications service.
 
 ## 11. Safety and parental guidance
-Use trusted networks; [confirm actual audience and safety controls].
+Play on trusted networks with people you trust. Parents and guardians should review the game's combat content, nearby multiplayer and external sharing options before allowing younger players to use them.
 
 ## 12. Children's privacy
-[Confirm audience and applicable children's privacy obligations.]
+The game does not require a gameplay account or request a child's name or date of birth as part of the reviewed gameplay design. Parents or guardians with privacy concerns can contact Eden Practical. External services may have their own age restrictions and privacy practices.
 
 ## 13. Advertising, analytics and tracking
-Reviewed inventory identifies local rendering libraries, not ad or analytics SDKs; [verify complete final dependencies and runtime].
+The reviewed game dependency inventory identifies local rendering libraries rather than advertising or analytics SDKs. This is not a promise that Android, itch.io or another external service collects no information.
 
 ## 14. Purchases and payments
-[Confirm actual price and payment features.]
+The reviewed game implementation does not include a connected in-game purchasing SDK. Any price, optional payment or donation offered through the download platform is handled separately under that platform's terms and privacy practices.
 
 ## 15. External sharing and links
-Explicit backup copy/share through selected external app; named presets may be included.
+You may explicitly copy, save or share supported game records using an external app of your choice. Shared backups may include named presets. Only share them with recipients you trust.
 
 ## 16. Third-party services
-Android, download platform and selected sharing recipients may process information separately; [confirm actual providers].
+Android, itch.io, the Eden Practical support service and apps you select for sharing may process information according to their own terms and privacy policies. This notice covers the game, not the independent practices of those services.
 
 ## 17. Security and limitations
-Direct TCP not established encrypted or authenticated; Android cleartext traffic setting does not encrypt raw sockets. JSON backups are not encrypted.
+Direct TCP gameplay has not been established as encrypted or authenticated. Android's cleartext traffic setting does not encrypt raw sockets. Portable JSON backups are not encrypted by the game. No system can guarantee absolute security.
 
 ## 18. Backup and portability
-User-directed JSON backup of supported stores; restore may retain recovery values. [Verify final backup scope and restore.]
+The Dossier backup feature exports supported local records in readable JSON format. You can choose where to keep or share them and import a supported backup. Restore operations may retain recovery information locally. The reviewed implementation does not automatically upload these backups.
 
 ## 19. Retention and deletion
-Edit settings and delete presets; clearing app data normally removes local records, not external copies. [Verify recovery retention and logs.]
+Local records may remain until changed, removed or app storage is cleared. You can edit settings and delete Custom Match presets. Clearing app data or uninstalling normally removes local app records; export a backup first if you want to keep progress. This does not erase external copies or guarantee deletion of operating-system logs.
 
 ## 20. Privacy and parental rights
-Privacy and parental inquiries can use the owner-confirmed monitored [Eden Practical support form](https://eden-practical.pages.dev/support). [Confirm applicable rights, response procedures and any required direct operator particulars.]
+You may contact Eden Practical about privacy concerns, parental inquiries or requests relating to information handled by the developer. Applicable rights depend on your jurisdiction. Avoid sending complete backups, credentials or private network details unless a safe procedure has been agreed.
 
 ## 21. International considerations
-[Confirm territories, obligations and transfers.]
+External platforms and support services may process information in locations outside your own country. Their respective notices explain their processing arrangements. Applicable local privacy rights are not waived by this notice.
 
 ## 22. Changes to this policy
-[Confirm effective date; review material changes before release.]
+This notice applies to the identified Beta 1 release. Material changes to game data practices will be reflected in an updated notice. Check the published policy for its effective date and subsequent revisions.
 
 ## 23. Contact
-Spudacus under Eden Practical. Use the [private support form](https://eden-practical.pages.dev/support) for privacy, parental or confidential safety inquiries. Ordinary gameplay feedback may use itch.io comments. Do not post backups or private network information publicly.
+Spudacus under Eden Practical. For privacy, parental or confidential safety inquiries, use the [Eden Practical support form](https://eden-practical.pages.dev/support). Ordinary gameplay feedback may use itch.io comments. Do not post backups or private network information publicly.
 
-## Internal release review — remove from public copy
-Source-pinned product draft and data register at c2447b5d0c98ab717acda9dba2cbcbfdd653c934, docs/SR_HUB_16A_ITCH_PRIVACY_REVIEW_DRAFT.md and docs/DATA_HANDLING_REGISTER_2026-11-27.md. Existing product drafts unchanged. Review17A disposable QA is not permanent beta. Original-key APK rehearsal passed run 48237230604; package/version and staged checksums verified by runner, no signed APK retained. Owner accepted general gameplay and deferred additional physical two-phone LAN testing; multiplayer remains experimental. Exact retained signed artifact, enabled features, runtime WAN/LAN, dependencies, retention, audience, applicable legal particulars and policy publication approval unresolved. Shared contact is confirmed per PRIVACY_STANDARDS.md and CUSTOMER_SUPPORT.md, not a new owner question. No public route or legal clearance.
+## Internal publication checklist — exclude from public copy
+- Effective date, intended audience and required operator particulars remain release decisions; confirm applicable legal and platform requirements before publishing.
+- Retained signed APK evidence: RELEASE-39 and RELEASE-40, product PR #196. Exact APK SHA-256 9e6086c1894cda4075438f34d457ef599ae947ef4421f2ae05b3ec846cb1fc1e, staged source a3bf97b0eb9d2630d726e912a0ed10b8b539923a. Runner verified signing and payload; private backup metadata matches. Independent local SDK signature and exhaustive runtime privacy verification not performed.
+- Confirm enabled Daily and LAN scope, packaged dependencies, retention and runtime behavior before final claims. Source references: docs/DATA_HANDLING_REGISTER_2026-11-27.md and docs/SR_HUB_16A_ITCH_PRIVACY_REVIEW_DRAFT.md. Shared support route and brand reused. No public deployment or legal clearance.
