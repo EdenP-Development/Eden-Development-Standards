@@ -85,7 +85,7 @@
         "next": "Beta 3 development; outstanding housekeeping: public verification, durable APK/art archive and reviewed source promotion",
         "archive_verification": "Original GitHub ZIP and inner APK SHA256 matched recorded hashes; ZIP CRC passed. Unshared My Drive upload, metadata size and subsequent complete Drive retrieval SHA256 verified 2026-11-30. Private locator retained outside public repository. No fresh signature verification or public download comparison."
       },
-      "status": "beta4_amazon_console_live_itch_owner_reported_published_public_verification_pending",
+      "status": "beta4_1_published_itch_exact_apk_verified_amazon_fire_owner_updated",
       "future_google_play": {
         "proposed_package_id": "com.playereden.gridmates.sudoku",
         "status": "long_term_not_configured",
@@ -167,13 +167,34 @@
         "next": "Verify fresh public listing, devlog and download hash; reconcile open release evidence; feedback-led maintenance proposed."
       },
       "port48_current": {
-        "observed_date": "2026-12-06",
-        "handoff_source": "b1a31e08137cf3e5d33010ebbb7f2eed90134ee2",
-        "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/b1a31e08137cf3e5d33010ebbb7f2eed90134ee2/docs/PROJECT_HANDOFF.md",
-        "development": "main maintenance; isolated startup audio branch; no new release",
-        "signed_run_confirmed": "47299058940",
-        "recovery": "original signed archive recovery previously documented; independent signer custody pending",
-        "amazon": "Owner console confirmed Live on Appstore 2026-12-08 08:26 CST, rollout 100%, all 12 tested devices passed; independent listing pending."
+        "observed_date": "2026-12-14",
+        "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta5-longevity/CONTINUE_HERE.md",
+        "development": "Beta 5 is the final development cycle toward the first full 1.0 release; development only, no publication approval.",
+        "previous_beta4_checkpoint": {
+          "observed_date": "2026-12-06",
+          "handoff_source": "b1a31e08137cf3e5d33010ebbb7f2eed90134ee2",
+          "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/b1a31e08137cf3e5d33010ebbb7f2eed90134ee2/docs/PROJECT_HANDOFF.md",
+          "development": "main maintenance; isolated startup audio branch; no new release",
+          "signed_run_confirmed": "47299058940",
+          "recovery": "original signed archive recovery previously documented; independent signer custody pending",
+          "amazon": "Owner console confirmed Live on Appstore 2026-12-08 08:26 CST, rollout 100%, all 12 tested devices passed; independent listing pending."
+        },
+        "release_4_1": {
+          "version_code": 36,
+          "version_name": "1.0.0-beta.4.1",
+          "source": "631b28ff0665764648a83fb3fea04772449b0929",
+          "signed_run": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/48203514462",
+          "apk_sha256": "7d4f92695edb980e550d4e60c399fbe4ed4ccdfdd3fed4a3be2273cba33de906",
+          "itch": {
+            "url": "https://sir-spudacus.itch.io/gridmates-sudoku",
+            "status": "Published; independently retrieved signed-out APK matched exact Build 36 SHA-256."
+          },
+          "amazon": {
+            "url": "https://www.amazon.com/dp/B0HV112B9S",
+            "status": "4.1 live; owner reported the Amazon-delivered in-place Fire tablet update worked. Amazon-served bytes and broader physical acceptance not independently verified."
+          },
+          "recovery": "Original signed and audit ZIPs independently recovered and hash-matched. Artifact recovery does not establish signer custody."
+        }
       }
     },
     {
@@ -1881,10 +1902,9 @@
         "limitations": "Both archives and APK checksums independently matched receipts; workflow signature checks passed. Independent key recovery, durable owner retention and physical acceptance pending; no public release authorization."
       },
       "port48_current": {
-        "observed_date": "2026-12-06",
-        "handoff_source": "661622e26dfbf161f768e901572496bb8614dc3f",
-        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/blob/661622e26dfbf161f768e901572496bb8614dc3f/docs/CONTINUE_HERE.md",
-        "signed_candidate": {
+        "observed_date": "2026-12-14",
+        "handoff": "https://github.com/EdenP-Development/Eden-Inventory/blob/main/docs/CONTINUE_HERE.md",
+        "recovery_baseline": {
           "version_code": 100003,
           "source": "a3fe2d5962f42ad81308dc8fdb4a4c4d23f8c5f5",
           "run": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/47670147724",
@@ -1894,8 +1914,18 @@
           "archive_status": "recovery_verified Dec8; original unshared Drive archive SHA256 matched GitHub provider and inner APK matched embedded receipt",
           "apk_sha256": "e979947919c74774129ec7122d958b482c1d131f3f4191008ce079ae0a548efe"
         },
-        "development": "post-100003 UI and inventory management changes; no new signed build in reviewed handoff",
-        "acceptance": "owner screenshots confirm launch and selected UI paths; physical upgrade/restore pending"
+        "signed_candidate": {
+          "version_code": 100005,
+          "signing_request_commit": "eca81968785cabb5aeb04e73efe7cb936889e0e2",
+          "run": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/49337391612",
+          "artifact_id": 16781423381,
+          "expires_at": "2026-12-28T16:39:00Z",
+          "archive_digest": "sha256:e016706fbc8365bb0c59b398ea0e9b2de37599b320e4ad782097752fdc65240c",
+          "apk_sha256": "642376112fc679cded634bd19c47c0116f9ecce8bcbc9e36603a819879fd7ab7",
+          "verification": "CI receipt only; no independent downloaded-byte or durable recovery verification recorded for this candidate."
+        },
+        "acceptance": "Owner screenshots after delivery show launch and selected UI paths; build number not shown. Physical install-over, SAF backup/restore and data preservation remain open (#5/#7).",
+        "development": "Internal only; no public release."
       }
     },
     {
