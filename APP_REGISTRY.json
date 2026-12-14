@@ -531,7 +531,7 @@
     {
       "name": "Sector Rebound",
       "repository": "EdenP-Development/Ricochet-Rumble",
-      "status": "beta1_consolidated_owner_QA_built_physical_and_release_gates_pending",
+      "status": "beta1_itch_owner_confirmed_published_maintenance",
       "channels": [
         {
           "name": "owner internal preview",
@@ -642,7 +642,7 @@
       },
       "public_beta": {
         "platform": "itch.io",
-        "status": "private_signer_verified_beta_apk_not_built_no_publication",
+        "status": "owner_confirmed_published_2026-12-14",
         "package_id": "com.playereden.ricochetrumble.beta",
         "certificate_sha256": "43840f1525c03a5279fa4d76723b593779fad5837c655296f182cb642e4656c7",
         "key_custody": "new_original_pkcs12_and_independent_gpg_recovery_generated_local_signing_verified_owner_offline_custody_unconfirmed",
@@ -652,7 +652,7 @@
           "SECTOR_REBOUND_BETA_KEY_ALIAS",
           "SECTOR_REBOUND_BETA_KEY_PASSWORD"
         ],
-        "note": "This newly generated beta identity is separate from .preview/public AOSP test key, historical default production identity and disposable M13 previews; no release or upgrade compatibility claims.",
+        "note": "Separate dedicated beta identity. Owner confirmed publication; exact public download hash and physical install-over remain unverified.",
         "secret_names": [
           "SECTOR_REBOUND_BETA_KEYSTORE_BASE64",
           "SECTOR_REBOUND_BETA_KEYSTORE_PASSWORD",
@@ -670,10 +670,19 @@
         "owner_independent_backup_confirmed": false,
         "preflight_workflow": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/main/.github/workflows/sector-rebound-beta-signing-preflight.yml",
         "documentation": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/main/docs/SECTOR_REBOUND_BETA_SIGNING_SETUP_2026-11-24.md",
-        "first_signed_beta_apk_verified": false,
+        "first_signed_beta_apk_verified": true,
         "preflight_installed_main_sha": "c6b3dc092744156b4519b569d5a9b4263b82faaf",
         "signing_preflight_run": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/45491161871",
-        "signing_preflight_source": "0c48be6ca5402a3373f63d79207fbd0b097f624e"
+        "signing_preflight_source": "0c48be6ca5402a3373f63d79207fbd0b097f624e",
+        "version_code": 1,
+        "version_name": "0.9.80-beta.1",
+        "apk_sha256": "9e6086c1894cda4075438f34d457ef599ae947ef4421f2ae05b3ec846cb1fc1e",
+        "apk_bytes": 18255182,
+        "signing_run": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/49203286687",
+        "public_url": "https://sir-spudacus.itch.io/sector-rebound",
+        "public_download_hash_verified": false,
+        "archive_status": "private_drive_metadata_hash_verified",
+        "release_receipt": "https://github.com/EdenP-Development/Ricochet-Rumble/pull/196#issuecomment-7707814971"
       },
       "owner_backup_status": "new_beta_original_and_gpg_recovery_generated_owner_independent_storage_unconfirmed",
       "branding": {
@@ -707,26 +716,32 @@
         "mainline_integration_qa_source": "0e25cf5189c576760c10b6e3952fae8ef28cbc14",
         "mainline_integration_qa_artifact": "https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/45556834260/artifacts/14996256774",
         "mainline_merged_sha": "756b9a7a61f57b6851a7b91223ef659dbd3a1f4a",
-        "mainline_pr": 154
+        "mainline_pr": 154,
+        "promotional_v1": {
+          "status": "owner_accepted_private_drive_archived_not_runtime_integrated",
+          "logo_sha256": "fc8f2c9e4ac8974e48c161332566c36423abdeb0fb8b3fb56d33e549c2ecf65f",
+          "emblem_sha256": "8f5a64552d4df9c653a0b0d3472b97a42762994ca2b2d4ac800bd8ba717379e4",
+          "verification": "Drive metadata; independent original byte comparison pending"
+        }
       },
       "beta1_itch": {
         "platform": "itch.io",
         "planned_channel": "Android APK Beta 1",
-        "status": "development_in_progress_not_published",
+        "status": "owner_confirmed_published_maintenance",
         "plan": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/main/docs/BETA1_ITCH_READINESS_2026-11-25.md",
         "issue": "https://github.com/EdenP-Development/Ricochet-Rumble/issues/152",
         "main_handoff": "https://github.com/EdenP-Development/Ricochet-Rumble/blob/main/CONTINUE_HERE.md",
         "signing_preflight": "PASS; https://github.com/EdenP-Development/Ricochet-Rumble/actions/runs/45491161871",
-        "signing_apk": "NOT_BUILT",
+        "signing_apk": "SIGNED_AND_ARCHIVED",
         "owner_android_install_over": "NOT_VERIFIED",
         "owner_30v40_physical_playtest": "PENDING",
         "two_phone_lan": "PENDING",
-        "actual_itch_publication": "NOT_PUBLISHED",
-        "owner_publication_approval": false,
+        "actual_itch_publication": "OWNER_CONFIRMED_2026-12-14",
+        "owner_publication_approval": true,
         "current_development_pr": 169,
         "accepted_spudacus_standalone_duration_ms": 2500,
         "normal_startup_adoption": "merged_PR_154_exact_head_Android_QA_pass_final_beta_phone_qa_pending",
-        "next_source_milestone": "Owner consolidated review and hub release gates",
+        "next_source_milestone": "Maintenance and feedback; Beta 2 parked",
         "visual_m13_slice": {
           "name": "B1-03-A Warm Industrial Hangar",
           "pr": "https://github.com/EdenP-Development/Ricochet-Rumble/pull/155",
@@ -1294,7 +1309,12 @@
           "approved_soundtrack_tracks": 0,
           "release_signed": false,
           "published": false
-        }
+        },
+        "public_url": "https://sir-spudacus.itch.io/sector-rebound",
+        "first_devlog": "owner_confirmed_published",
+        "privacy_url": "https://eden-practical.pages.dev/sector-rebound-privacy",
+        "max_human_players": 2,
+        "beta2_backlog": "https://github.com/EdenP-Development/Ricochet-Rumble/issues/198"
       },
       "audit_current_review": {
         "source": "c2447b5d0c98ab717acda9dba2cbcbfdd653c934",
