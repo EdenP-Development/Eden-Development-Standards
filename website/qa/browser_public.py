@@ -47,6 +47,21 @@ def main():
                         })""")
                         assert stats["scroll"]<=stats["width"]+1, f"Horizontal overflow: {stats}"
                         assert stats["css"] and stats["images"] and stats["main"], f"Resource failure: {stats}"
+                        if path.name in ("spudacus.html", "gridmates.html"):
+                            directory = page.evaluate("""()=>[...document.querySelectorAll('.cards>.card')].flatMap(card=>{
+                              const media = card.querySelector(':scope > .sr-directory-art, :scope > .product-icon-panel, :scope > img');
+                              if (!media) return [];
+                              const frame = media.getBoundingClientRect();
+                              const image = media.matches('img') ? media : media.querySelector('img');
+                              const rect = image?.getBoundingClientRect();
+                              const title = card.querySelector('h3');
+                              return [{title:title?.textContent, width:frame.width,height:frame.height,
+                                fits:!!rect && rect.left>=frame.left-1 && rect.right<=frame.right+1 && rect.top>=frame.top-1 && rect.bottom<=frame.bottom+1,
+                                titleAfterMedia:!!title && title.getBoundingClientRect().top>=frame.bottom-1}];
+                            })""")
+                            assert directory, "Directory media missing"
+                            assert all(x["fits"] and x["titleAfterMedia"] and x["width"]>0 and x["height"]>0 for x in directory), f"Directory media layout: {directory}"
+                            stats["directoryMedia"] = directory
                         page.keyboard.press("Tab")
                         assert page.evaluate("document.activeElement.classList.contains('skip')"), "Skip link not first focus"
                         page.keyboard.press("Enter")

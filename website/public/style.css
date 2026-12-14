@@ -240,3 +240,9 @@ main #help p{margin:.7rem 0}
 
 /* Sector Rebound approved adaptive foreground on its native launcher background. */
 .spudacus .directory-sector .sr-directory-art img{background:#101820}
+
+/* PORT directory rhythm: uniform media frames, with text-only cards left honest. */
+.spudacus .sr-directory-art{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.spudacus .sr-directory-art img{width:min(100%,180px);height:100%;max-height:180px;min-height:0;object-fit:contain}
+.spudacus .cards>.card>.category,.gridmates-hub .cards>.card>.category{font-size:.85rem;line-height:1.4;margin:0 0 .35rem}
+:is(.spudacus,.gridmates-hub) .cards>.card>.action{max-width:100%;white-space:normal}
