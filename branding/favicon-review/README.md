@@ -1,0 +1,2 @@
+# EP / EPD favicon review
+Review-only branch. EP is a new candidate using parent site cream #faf7ef and green #31533b; EPD is an exact crop of the approved raster, preserving purple/yellow. Existing masters and site unchanged. Generate size variants and preview using the branch workflow. Owner visual acceptance required before main integration. No new recurring schedule. Remove review-only workflow before production integration.

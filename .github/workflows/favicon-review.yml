@@ -1,0 +1,21 @@
+name: Favicon candidate review
+on:
+  push:
+    branches: [review/ep-favicon-candidates]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python branding/favicon-review/generate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: favicon-review
+          path: favicon-review-output/
