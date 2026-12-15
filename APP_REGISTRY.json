@@ -1947,11 +1947,11 @@
         }
       ],
       "development_checkpoint": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/feat/er06-envelope/CONTINUE_HERE.md",
-        "milestone": "ER-05 merged; ER-06 PR #9 A-D accepted including native journal cold restart (108/35 run 49453300159). Whole-envelope integrity and export preview accepted; 110 core/43 Android passed run 49463361696, including offline response and recovery. Debug-only export/import implemented; system picker launch/cancel observed. Filename fixture regex corrected at 58df08b; exact runtime 49466368774 pending.",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49463361696",
-        "limitations": "No accepted actual picker save or persistent user-triggered import roundtrip yet. Plaintext debug synthetic-only; production encryption, physical two-device tests, print, Windows, downloadable APK, independent signing recovery and signed upgrade remain open. Supplies & Inventory planned. Main remains ER-05."
+        "milestone": "ER-05 merged; ER-06 A–F debug sharing accepted at a62fc21, 110 core/43 Android, offline response, journal recovery, native export and independent import with post-restart Quick Response passed.",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49473906841",
+        "limitations": "Single disposable emulator; plaintext debug synthetic-only. Lifecycle/concurrency hardening, production encryption, physical two-device tests, print, Windows, downloadable APK, independent signing recovery and signed upgrade remain open. Supplies & Inventory planned. PR #9 unmerged; main remains ER-05."
       }
     }
   ]
