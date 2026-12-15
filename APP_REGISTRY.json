@@ -1962,9 +1962,9 @@
       "development_checkpoint": {
         "date": "2026-12-15",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/feat/er06-envelope/CONTINUE_HERE.md",
-        "milestone": "ER-05 merged; ER-06 A–F debug sharing accepted at a62fc21, 110 core/43 Android, offline response, journal recovery, native export and independent import with post-restart Quick Response passed.",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49473906841",
-        "limitations": "Single disposable emulator; plaintext debug synthetic-only. Lifecycle/concurrency hardening, production encryption, physical two-device tests, print, Windows, downloadable APK, independent signing recovery and signed upgrade remain open. Supplies & Inventory planned. PR #9 unmerged; main remains ER-05."
+        "milestone": "ER-05 merged; ER-06 debug sharing and retained lifecycle controllers accepted at 9688cc0, 110 core/49 Android; offline response, journal recovery, native export/import and activity recreation regressions passed.",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49647033665",
+        "limitations": "Single disposable emulator; plaintext debug synthetic-only. Lifecycle tests use simulated picker and commit callbacks; real picker/transaction recreation, production encryption, physical two-device tests, print, Windows, downloadable APK, independent signing recovery and signed upgrade remain open. Supplies & Inventory planned. PR #9 unmerged; main remains ER-05."
       }
     }
   ]
