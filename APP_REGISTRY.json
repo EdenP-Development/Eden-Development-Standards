@@ -1949,9 +1949,9 @@
       "development_checkpoint": {
         "date": "2026-12-14",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
-        "milestone": "ER-05 PR #8 in development; accepted 1144b6b: 90 core / 30 emulator, four-record and offline response cold restart, simulated 320dp/200% font acceptance",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49446114591",
-        "limitations": "ER-04 merged baseline. Final 90/32 scenario gate at 8c6dceb blocked by UTP dependency resolution before instrumentation; one exact-source retry requested. Supplies & Inventory planned, not implemented. No downloadable APK, physical UI/handler acceptance, print, Windows, independent owner recovery or signed upgrade acceptance. App-private plaintext records; undo session-only."
+        "milestone": "ER-05 merged PR #8 at d98047c; exact accepted 8c6dceb: 90 core / 32 emulator, four-record and offline response cold restart, accessibility and integrated household/business fixtures",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49447172070",
+        "limitations": "ER-06 draft PR #9 envelope foundation pending reconciliation and verification. Supplies & Inventory planned. No downloadable APK, physical UI/handler acceptance, print, Windows, independent owner recovery or signed upgrade acceptance. App-private plaintext records; undo session-only."
       }
     }
   ]
