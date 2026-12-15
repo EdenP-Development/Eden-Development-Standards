@@ -1,5 +1,8 @@
 # Release checklist
 
+## EPS independent marketplace direction (2026-12-14)
+Owner selected Uptodown as preferred initial EPS public distribution channel. See [EPS Uptodown publishing playbook](EPS_UPTODOWN_PUBLISHING_GUIDE.md) for verified source register, profile, asset specifications, submission, version control, review, maintenance and outstanding checks. Planning only; no account, pricing, licensing or release authorization. Existing product/security/signing gates and Spudacus itch distribution remain unchanged.
+
 ## Storefront pilot lessons — 2026-12-05 (submission checkpoint)
 First marketplace pilot: GridMates: Sudoku Beta 4 Build35 successfully submitted to Amazon at 15:40 PST Dec 5; Amazon estimates go-live before 16:00 PST Dec 10. Approval and public listing not yet verified. Evidence: SUDOKU_AMAZON_SCOUT.md B4-AMZ-06. Treat this as operational learning, not evidence of legal compliance or platform acceptance.
 - Freeze one exact signed candidate; record package, version, signer, source, hash, artifact expiry and archive recovery. Never rebuild to fix a console-only validation issue. Preserve existing installs and save backups; same-channel continuity matters, cross-store migration only if explicitly in scope.

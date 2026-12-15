@@ -1,5 +1,8 @@
 # Eden Development Standards
 
+## EPS independent marketplace direction (2026-12-14)
+Owner selected Uptodown as preferred initial EPS public distribution channel. See [EPS Uptodown publishing playbook](EPS_UPTODOWN_PUBLISHING_GUIDE.md) for verified source register, profile, asset specifications, submission, version control, review, maintenance and outstanding checks. Planning only; no account, pricing, licensing or release authorization. Existing product/security/signing gates and Spudacus itch distribution remain unchanged.
+
 **Mandatory session initialization:** Follow [ESIP — EdenP Session Initialization Protocol](SESSION_INITIALIZATION.md) at new-chat startup, context recovery and major milestones. Check the latest hub changes against the last reviewed hub SHA and reconcile product procedures before executing.
 
 **Troubleshooting:** Before repeating a material investigation, consult the [cross-project lessons learned and troubleshooting index](LESSONS_LEARNED.md). Record reusable fixes, failed approaches and evidence at normal handoff milestones; no duplicate reporting.
