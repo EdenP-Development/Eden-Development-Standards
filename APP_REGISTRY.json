@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
@@ -41,23 +41,31 @@
             "GRIDMATES_SUDOKU_BETA_KEYSTORE_BASE64",
             "GRIDMATES_SUDOKU_BETA_KEYSTORE_PASSWORD"
           ],
-          "last_accepted_version_code": 35,
-          "last_accepted_version_name": "1.0.0-beta.4",
-          "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/47299058940",
-          "last_accepted_source": "3a4cc4f1f76956a8614cc41e09050dd4b4a077e2",
-          "publication": "owner reported published 2026-12-05; independent exact public download verification pending",
+          "last_accepted_version_code": 36,
+          "last_accepted_version_name": "1.0.0-beta.4.1",
+          "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/48203514462",
+          "last_accepted_source": "631b28ff0665764648a83fb3fea04772449b0929",
+          "publication": "Published; exact signed-out itch APK hash matched per December 14 hub receipt. No new download performed in this reconciliation.",
           "public_url": "https://sir-spudacus.itch.io/gridmates-sudoku",
-          "last_accepted_apk_sha256": "99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39",
+          "last_accepted_apk_sha256": "7d4f92695edb980e550d4e60c399fbe4ed4ccdfdd3fed4a3be2273cba33de906",
           "latest_signing_preflight": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/46122329370",
           "previous_accepted_release": {
-            "version_code": 31,
-            "version_name": "1.0.0-beta.2",
-            "source": "c59bdf6860f7ff3ea0e01e28fe63643a7ac5342c",
-            "apk_sha256": "28f9fb4888f6ee32e960d22152b84aeed4daef55e9ec0230cb53725daa50b89c",
-            "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/45479430913",
-            "publication": "owner reported published 2026-11-24; live download verification pending"
+            "version_code": 35,
+            "version_name": "1.0.0-beta.4",
+            "source": "3a4cc4f1f76956a8614cc41e09050dd4b4a077e2",
+            "apk_sha256": "99dcd2c59c5712b06a24ed312af7c85ff587d54cfe5a2f8f0739858f94c88f39",
+            "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/47299058940",
+            "publication": "owner reported published 2026-12-05; independent exact public download verification pending",
+            "previous_accepted_release": {
+              "version_code": 31,
+              "version_name": "1.0.0-beta.2",
+              "source": "c59bdf6860f7ff3ea0e01e28fe63643a7ac5342c",
+              "apk_sha256": "28f9fb4888f6ee32e960d22152b84aeed4daef55e9ec0230cb53725daa50b89c",
+              "evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/45479430913",
+              "publication": "owner reported published 2026-11-24; live download verification pending"
+            }
           },
-          "acceptance_scope": "owner reported overall positive playtest and signed Solo continuity; individual physical cases not separately established"
+          "acceptance_scope": "Signed Build35-to-36 emulator upgrade and Solo restart continuity passed per product receipt; owner reported Amazon Fire update worked; broader physical and signer custody gates open."
         }
       ],
       "candidate": {
@@ -88,7 +96,7 @@
       "status": "beta4_1_published_itch_exact_apk_verified_amazon_fire_owner_updated",
       "future_google_play": {
         "proposed_package_id": "com.playereden.gridmates.sudoku",
-        "status": "long_term_not_configured",
+        "status": "V1 preparation; personal account selected by owner; final package and app-signing strategy not selected",
         "beta_save_migration": "not promised"
       },
       "branding": {
@@ -128,6 +136,11 @@
           "verification": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/48115686994",
           "standard": "audio/STARTUP_AUDIO_RESOLUTION.md",
           "next": "Production integration audit, dependency/license review, broader physical and signed upgrade acceptance; public Build35 unchanged."
+        },
+        "v1": {
+          "branch": "feat/beta5-longevity",
+          "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta5-longevity/CONTINUE_HERE.md",
+          "status": "comprehensive audit; no publication authorization"
         }
       },
       "amazon_beta4_submission": {
