@@ -1949,9 +1949,9 @@
       "development_checkpoint": {
         "date": "2026-12-14",
         "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
-        "milestone": "ER-04 Map Studio foundation merged; 63 core / 17 emulator tests and both cold restart checks passed at 956a29b",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49404014006",
-        "limitations": "ER-05 household planning next; no downloadable APK, physical UI, print, Windows, independent recovery or signed upgrade acceptance. App-private plaintext records; undo session-only."
+        "milestone": "ER-05 PR #8 in development; Quick Response and linked resources accepted at 49f6b14: 90 core / 28 emulator tests and four-record cold restart passed",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49445070113",
+        "limitations": "ER-04 remains merged baseline. ER-05 return shortcuts, 200% font/narrow layout, offline acceptance and integrated scenarios pending. No downloadable APK, physical UI/handler acceptance, print, Windows, independent owner recovery or signed upgrade acceptance. App-private plaintext records; undo session-only."
       }
     }
   ]
