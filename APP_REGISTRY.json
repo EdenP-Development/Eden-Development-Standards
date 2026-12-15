@@ -1948,10 +1948,10 @@
       ],
       "development_checkpoint": {
         "date": "2026-12-14",
-        "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/main/CONTINUE_HERE.md",
-        "milestone": "ER-05 merged PR #8 at d98047c; exact accepted 8c6dceb: 90 core / 32 emulator, four-record and offline response cold restart, accessibility and integrated household/business fixtures",
-        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49447172070",
-        "limitations": "ER-06 draft PR #9 envelope foundation pending reconciliation and verification. Supplies & Inventory planned. No downloadable APK, physical UI/handler acceptance, print, Windows, independent owner recovery or signed upgrade acceptance. App-private plaintext records; undo session-only."
+        "handoff": "https://github.com/EdenP-Development/Eden-Ready/blob/feat/er06-envelope/CONTINUE_HERE.md",
+        "milestone": "ER-05 merged (90/32); ER-06 draft PR #9 reconciled, A-C accepted through 103/32, D core/startup 108/32 accepted, 108/35 instrumentation passed; pending-journal integrated restart fixture corrected, retest pending. E export preview implemented, 108/37 pending.",
+        "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/49453300159",
+        "limitations": "No persistent user-triggered import or file export, encryption, APK, physical UI/handlers, print, Windows, independent signing recovery or signed upgrade acceptance. App-private plaintext; Supplies & Inventory planned. Latest handoff 60547cb; main remains ER-05."
       }
     }
   ]
