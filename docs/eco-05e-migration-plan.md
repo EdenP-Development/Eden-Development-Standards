@@ -1,0 +1,7 @@
+# ECO-05E Android v0.4 migration pilot
+
+Unpromoted experimental candidate: Gradle 9.9.4, AGP 9.5.3, Kotlin JVM and Compose 2.5.0, built-in Android Kotlin, JDK17, build-tools36.0.0, compile/target36, min26. AGP9.5 minimum Gradle9.6; Kotlin2.5 full-support ceiling Gradle9.8.1 / AGP9.4.1; candidate exceeds these ceilings and must not be described as fully supported. Prefer stable AGP to preview9.6. Preserve v0.3 and prior starters.
+
+Sources: https://developer.android.com/build/releases/agp-9-5-0-release-notes ; https://developer.android.com/build/migrate-to-built-in-kotlin ; https://kotlinlang.org/docs/gradle-configure-project.html ; https://gradle.org/release-checksums/ .
+
+Official expected Gradle9.9.4 binary SHA256 b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b; wrapper JAR SHA256 621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8. Verify actual upstream wrapper and license before execution; document modified properties. Copy v0.3 into isolated v0.4, remove external Android Kotlin plugin, retain JVM core and aligned Compose plugin, inspect migrated DSL and generator tests. Disable reuse of untrusted build caches, no signing secrets, no publishing. Run original regression and full 109-case acceptance including release identity; collect dependency reports and compare OSV findings with v0.3. Windows/physical acceptance and redistribution review remain open. No stable catalog changes or product migrations authorized by this experimental plan.
