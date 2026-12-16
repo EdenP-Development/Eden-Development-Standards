@@ -140,7 +140,19 @@
         "v1": {
           "branch": "feat/beta5-longevity",
           "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta5-longevity/CONTINUE_HERE.md",
-          "status": "comprehensive audit; no publication authorization"
+          "status": "automated balance and interface regression passed; unsigned package screening passed; runtime audit in progress; no publication authorization",
+          "latest_source": "386105f6c2611c109a0d2ff896d2c48f18613498",
+          "verified_balance_source": "a6721fc444f988f9b8629d6fc3cefa9b4aac6f7c",
+          "android_quality": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49710082142",
+          "integrated_qa": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49710082148",
+          "package_screening": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49712792380",
+          "package_evidence": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49712792380/artifacts/16961050839",
+          "unsigned_apk_bytes": 61063446,
+          "raw_dex_bytes": 26053400,
+          "runtime_audit": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49714135130",
+          "runtime_status": "preliminary steps passed; emulator measurements in progress at observation",
+          "lite": "post-V1 planned; feature scope and storefront strategy not finalized",
+          "remaining": "runtime evidence, physical acceptance, Daily decade evidence, release identity and signer custody, rights/privacy and storefront readiness"
         }
       },
       "amazon_beta4_submission": {
