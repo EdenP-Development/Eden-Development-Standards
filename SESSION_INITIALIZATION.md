@@ -22,3 +22,5 @@ Owner-directed 2026-12-14. Applies across all Eden products and development envi
 
 ## ECO — consolidation coordination (2026-12-15)
 At normal initialization and major checkpoints consult [PORTFOLIO_CONSOLIDATION.md](PORTFOLIO_CONSOLIDATION.md) for applicable assignments. Dedicated product chats own implementation; acknowledge relevant assignments in existing handoff or linked issue at safe checkpoints. Do not interrupt active work or invalidate frozen candidates for administrative updates. Escalate material security issues promptly. Respect access/usage pauses and preserve owner approval gates. No automatic cross-chat notification.
+
+For branch integration, PR reconciliation or workflow retirement, consult [ECO-04D lifecycle guidance](BRANCH_WORKFLOW_LIFECYCLE.md). Adopt at existing verified checkpoints; preserve product ownership and active work.
