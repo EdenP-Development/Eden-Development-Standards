@@ -38,9 +38,11 @@ if len(sys.argv) == 1:
             require("org.edenstarter." not in path.read_text(), "Placeholder package leaked: " + rel)
     actual = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
     require(actual == paths | {"eden-project.json"}, "Unexpected generated files")
-    require(len(actual) == (33 if audio else 27), "Unexpected file count")
+    require(len(actual) == (37 if audio else 31), "Unexpected file count")
     require(any(p.endswith("AudioController.kt") for p in paths) == audio, "Audio selection mismatch")
     require(not any(p.startswith("app/src/main/res/raw/") for p in paths), "Unexpected runtime audio")
+    require(hashlib.sha256((root / "gradle/wrapper/gradle-wrapper.jar").read_bytes()).hexdigest() == "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046", "Wrapper JAR mismatch")
+    require(os.access(root / "gradlew", os.X_OK), "Wrapper launcher not executable")
     print(f"GENERATED_SOURCE PASS: {variant}, {package}, {len(actual)} files", flush=True)
 elif sys.argv[1:] == ["apk"]:
     apk = root / "app/build/outputs/apk/debug/app-debug.apk"

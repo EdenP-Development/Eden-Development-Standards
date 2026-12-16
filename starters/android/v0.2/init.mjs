@@ -1,10 +1,11 @@
 // Local-only Android project generator. Node 22; no network, git or signing.
-import {mkdir,readFile,writeFile,lstat} from 'node:fs/promises';
+import {mkdir,readFile,writeFile,lstat,chmod} from 'node:fs/promises';
 import {resolve,join,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 const root=dirname(fileURLToPath(import.meta.url));
 const sourceFiles=[
+  "gradlew", "gradlew.bat", "gradle/wrapper/gradle-wrapper.jar", "gradle/wrapper/gradle-wrapper.properties",
   ".gitignore",
   "app/build.gradle.kts",
   "app/src/androidTest/kotlin/org/edenstarter/demo/AtomicRecordTest.kt",
@@ -54,7 +55,7 @@ export async function initialize({title,id,destination,modules=[]}){
   if(!(await lstat(source)).isFile())throw Error('Expected regular source file: '+path);
   let bytes=await readFile(source);
   const target=path.replaceAll('org/edenstarter/demo',appPath).replaceAll('org/edenstarter/core',corePath);
-  if(!path.endsWith('.wav')){
+  if(!/\.(wav|jar)$/.test(path) && !['gradlew','gradlew.bat','gradle/wrapper/gradle-wrapper.properties'].includes(path)){
    let content=bytes.toString('utf8').replaceAll('org.edenstarter.demo',()=>id).replaceAll('org.edenstarter.core',()=>id+'.core');
    if(path==='settings.gradle.kts')content=content.replace('EdenAndroidStarter',()=>id.split('.').at(-1));
    if(path==='app/src/main/res/values/strings.xml')content=content.replace('Eden Starter Demo',()=>title.replaceAll('&','&amp;'));
@@ -65,12 +66,12 @@ export async function initialize({title,id,destination,modules=[]}){
  }
  const selected=['storage','preferences','lifecycle','responsive',...(withAudio?['audio']:[])];
  const coreTests=withAudio?25:17,nativeTests=withAudio?12:9;
- payload.set('README.md',Buffer.from('# '+title+'\n\nGenerated Android foundation; use JDK 17, installed Gradle 8.11.1, Android SDK 36. Run gradle :core:test :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug. Verify core reports with python scripts/verify_tests.py core/build/test-results/test '+coreTests+'. On a dedicated disposable emulator only, run gradle :app:connectedDebugAndroidTest and verify reports with python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug '+nativeTests+'. The tests intentionally reset demo records. Do not run against an install containing valued data. Cold restart script clears the debug package; requires explicit EDEN_DISPOSABLE_CI=1 and ANDROID_SERIAL emulator serial, installed debug APK. No wrapper bundled, no production signer, no accounts, no runtime network permissions or imported creative assets. Optional audio is not wired into the demo. Replace demo with product design and establish release acceptance.\n'));
- payload.set('PROJECT_HANDOFF.md',Buffer.from('# Project handoff\n\nProduct: '+title+'\nApplication ID: '+id+'\nDebug ID: '+id+'.debug\nStarter: eden-android/0.1\nModules: '+selected.join(', ')+'\nStatus: generated, not independently accepted. Record the exact hub source commit used. Choose original icon, artwork, product data policy and signing identity before release.\n'));
- const manifest={schema:1,starter:'eden-android/0.1',title,applicationId:id,debugApplicationId:id+'.debug',modules:selected,assets:[],testFixtures:withAudio?['synthetic WAV in instrumentation APK only']:[],expected:{core:coreTests,instrumentation:nativeTests,coldRestart:1},files:[...payload].map(([path,bytes])=>({path,sha256:createHash('sha256').update(bytes).digest('hex')}))};
+ payload.set('README.md',Buffer.from('# '+title+'\n\nGenerated Android foundation; use JDK 17, the bundled Gradle 8.11.1 wrapper, Android SDK 36. Run ./gradlew :core:test :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug. Verify core reports with python scripts/verify_tests.py core/build/test-results/test '+coreTests+'. On a dedicated disposable emulator only, run ./gradlew :app:connectedDebugAndroidTest and verify reports with python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug '+nativeTests+'. The tests intentionally reset demo records. Do not run against an install containing valued data. Cold restart script clears the debug package; requires explicit EDEN_DISPOSABLE_CI=1 and ANDROID_SERIAL emulator serial, installed debug APK. On Windows use gradlew.bat instead of ./gradlew; no production signer, no accounts, no runtime network permissions or imported creative assets. Optional audio is not wired into the demo. Replace demo with product design and establish release acceptance.\n'));
+ payload.set('PROJECT_HANDOFF.md',Buffer.from('# Project handoff\n\nProduct: '+title+'\nApplication ID: '+id+'\nDebug ID: '+id+'.debug\nStarter: eden-android/0.2\nModules: '+selected.join(', ')+'\nStatus: generated, not independently accepted. Record the exact hub source commit used. Choose original icon, artwork, product data policy and signing identity before release.\n'));
+ const manifest={schema:1,starter:'eden-android/0.2',title,applicationId:id,debugApplicationId:id+'.debug',modules:selected,assets:[],testFixtures:withAudio?['synthetic WAV in instrumentation APK only']:[],expected:{core:coreTests,instrumentation:nativeTests,coldRestart:1},files:[...payload].map(([path,bytes])=>({path,sha256:createHash('sha256').update(bytes).digest('hex')}))};
  payload.set('eden-project.json',Buffer.from(JSON.stringify(manifest,null,2)+'\n'));
  await mkdir(out);
- try{for(const [path,bytes] of payload){const target=join(out,path);await mkdir(dirname(target),{recursive:true});await writeFile(target,bytes,{flag:'wx'});}}
+ try{for(const [path,bytes] of payload){const target=join(out,path);await mkdir(dirname(target),{recursive:true});await writeFile(target,bytes,{flag:'wx',mode:path==='gradlew'?0o755:0o644});if(path==='gradlew'&&process.platform!=='win32')await chmod(target,0o755);}}
  catch(e){throw Error('Generation incomplete; inspect newly created directory '+out,{cause:e});}
  return {destination:out,applicationId:id,modules:selected,files:payload.size,expected:manifest.expected};
 }
