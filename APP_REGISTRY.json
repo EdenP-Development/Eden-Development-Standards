@@ -1938,7 +1938,15 @@
           "verification": "CI receipt only; no independent downloaded-byte or durable recovery verification recorded for this candidate."
         },
         "acceptance": "Owner screenshots after delivery show launch and selected UI paths; build number not shown. Physical install-over, SAF backup/restore and data preservation remain open (#5/#7).",
-        "development": "Internal only; no public release."
+        "development": "Internal only; Personal Library supplier/product sourcing, preferences, shared search and native menu regression integrated at ef07e6063c6773b0b415cde7bf5b4ba3556cbd16. PR #59 exact head 333abfde9a0456764abe994c98d8d8f441465cd2 passed both jobs in 49706781105; physical acceptance and new signing pending. No public release.",
+        "library_checkpoint": {
+          "source": "ef07e6063c6773b0b415cde7bf5b4ba3556cbd16",
+          "verification": "https://github.com/EdenP-Development/Eden-Inventory/actions/runs/49706781105",
+          "playtest": "https://github.com/EdenP-Development/Eden-Inventory/blob/main/docs/PRODUCT_LIBRARY_PLAYTEST.md",
+          "schema": 11,
+          "backup_format": 9,
+          "limitations": "PR automated acceptance, not physical device verification. Latest signed candidate remains 100005."
+        }
       }
     },
     {
