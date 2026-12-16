@@ -1,0 +1,47 @@
+name: ECO-05D Android dependency inventory
+on:
+  push:
+    branches: [pilot/eco-05c-android-toolchain]
+    paths: ['.github/workflows/eden-android-dependency-audit.yml']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: starters/android/v0.3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify wrapper
+        run: echo 'ad16bca46cb71bb5887c546860d93992aeee35c1fdaf4a242b0a612375d937e0  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: android-actions/setup-android@v4
+      - run: sdkmanager 'platforms;android-36' 'build-tools;35.0.0'
+      - name: Inventory resolved graphs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/eden-dependency-audit"
+          out="$RUNNER_TEMP/eden-dependency-audit"
+          ./gradlew --no-daemon --console=plain buildEnvironment :app:buildEnvironment :core:buildEnvironment | tee "$out/build-environment.txt"
+          ./gradlew --no-daemon --console=plain :app:dependencies :core:dependencies | tee "$out/dependencies.txt"
+          if grep -E '(^|[[:space:]])FAILED([[:space:]]|$)' "$out/"*.txt; then
+            echo 'Unresolved dependency report entries; inventory not accepted.'
+            exit 1
+          fi
+          git rev-parse HEAD > "$out/commit.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eden-android-dependency-inventory
+          path: ${{ runner.temp }}/eden-dependency-audit/
+          if-no-files-found: error
+          retention-days: 14
