@@ -1,0 +1,2 @@
+# Eden Android Starter v0.2 — ECO-05B pilot
+Unpromoted wrapper-enabled revision of the pinned v1.0 foundation. Same Gradle 8.11.1, AGP, Kotlin, SDK and JDK versions. Use ./gradlew on Unix, gradlew.bat on Windows. Verify wrapper and distribution checksums. No signing or publication. CI must pass original core/native/cold restart and generated minimal/full gates before promotion. Windows execution not yet verified. Existing v0.1 remains unchanged.
