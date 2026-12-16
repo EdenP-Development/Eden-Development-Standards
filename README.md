@@ -1,7 +1,10 @@
 # Eden Development Standards
 
+## ECO — engineering consolidation (2026-12-15)
+[Current operation and recovery handoff](PORTFOLIO_CONSOLIDATION.md): owner-authorized central coordination, read-only audit, project assignments and safe incremental remediation. Dedicated project chats retain implementation ownership; follow ESIP. No automatic merges, signing changes, license changes or release authorization.
+
 ## EPS independent marketplace direction (2026-12-14)
-Owner selected Uptodown as preferred initial EPS public distribution channel. See [EPS Uptodown publishing playbook](EPS_UPTODOWN_PUBLISHING_GUIDE.md) for verified source register, profile, asset specifications, submission, version control, review, maintenance and outstanding checks. Planning only; no account, pricing, licensing or release authorization. Existing product/security/signing gates and Spudacus itch distribution remain unchanged.
+Owner selected Uptodown as preferred initial EPS public distribution channel. See [EPS Uptodown publishing playbook](EPS_UPTODOWN_PUBLISHING_GUIDE.md) for verified source register, profile, asset specifications, submission, version control, review, maintenance and outstanding checks. Owner reports publisher profile approved 2026-12-15; public page independently unverified. No application, pricing, licensing or release authorization. Existing product/security/signing gates and Spudacus itch distribution remain unchanged.
 
 **Mandatory session initialization:** Follow [ESIP — EdenP Session Initialization Protocol](SESSION_INITIALIZATION.md) at new-chat startup, context recovery and major milestones. Check the latest hub changes against the last reviewed hub SHA and reconcile product procedures before executing.
 
