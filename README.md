@@ -8,6 +8,8 @@ Owner selected Uptodown as preferred initial EPS public distribution channel. Se
 
 **Mandatory session initialization:** Follow [ESIP — EdenP Session Initialization Protocol](SESSION_INITIALIZATION.md) at new-chat startup, context recovery and major milestones. Check the latest hub changes against the last reviewed hub SHA and reconcile product procedures before executing.
 
+**Owner continuation and status:** During pending CI, short continuation requests mean recheck and resume when possible. Clearly identify waiting, blocked, ready or owner-action checkpoints. See the [ESIP standing rule](SESSION_INITIALIZATION.md#standing-rule--owner-continuation-and-waiting-status-2026-12-16).
+
 **Troubleshooting:** Before repeating a material investigation, consult the [cross-project lessons learned and troubleshooting index](LESSONS_LEARNED.md). Record reusable fixes, failed approaches and evidence at normal handoff milestones; no duplicate reporting.
 
 ## Future GridMates games

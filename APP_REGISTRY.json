@@ -140,8 +140,8 @@
         "v1": {
           "branch": "feat/beta5-longevity",
           "handoff": "https://github.com/EdenP-Development/SudokuTogether/blob/feat/beta5-longevity/CONTINUE_HERE.md",
-          "status": "automated balance and interface regression passed; unsigned package screening passed; runtime audit in progress; no publication authorization",
-          "latest_source": "386105f6c2611c109a0d2ff896d2c48f18613498",
+          "status": "RC2 build38 automated quality, packaging and startup continuity passed; physical owner review pending; no production release authorization",
+          "latest_source": "92444c2cabf2bc9c044f9e9c8c74db93b4107b69",
           "verified_balance_source": "a6721fc444f988f9b8629d6fc3cefa9b4aac6f7c",
           "android_quality": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49710082142",
           "integrated_qa": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49710082148",
@@ -150,9 +150,23 @@
           "unsigned_apk_bytes": 61063446,
           "raw_dex_bytes": 26053400,
           "runtime_audit": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49714135130",
-          "runtime_status": "preliminary steps passed; emulator measurements in progress at observation",
+          "runtime_status": "passed five process-cold emulator samples, median499ms; physical gameplay pending",
           "lite": "post-V1 planned; feature scope and storefront strategy not finalized",
-          "remaining": "runtime evidence, physical acceptance, Daily decade evidence, release identity and signer custody, rights/privacy and storefront readiness"
+          "remaining": "physical acceptance, public signed upgrade, independent signer custody, release identity, rights/privacy and storefront readiness",
+          "daily_decade": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49734939408",
+          "rc2": {
+            "package_id": "com.playereden.gridmates.sudoku.qa.v1rc2",
+            "version_code": 38,
+            "version_name": "1.0.0-rc.2-qa",
+            "source": "92444c2cabf2bc9c044f9e9c8c74db93b4107b69",
+            "build": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49739148911",
+            "artifact": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49739148911/artifacts/16971068984",
+            "artifact_zip_bytes": 60871741,
+            "artifact_zip_sha256": "1728f605ded3a47a0e658d65d0308b7a143ea19273b5e64b3bb2ea6e4208768c",
+            "quality": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49739149033",
+            "audio": "https://github.com/EdenP-Development/SudokuTogether/actions/runs/49739149126",
+            "scope": "isolated disposable QA signer; owner physical review pending; provider receipt only, inner APK hash/cert and archive recovery pending; no install-over or public authorization"
+          }
         }
       },
       "amazon_beta4_submission": {
