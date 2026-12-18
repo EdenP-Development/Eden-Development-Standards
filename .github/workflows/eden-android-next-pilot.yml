@@ -1,0 +1,158 @@
+name: ECO-05E Android next-generation pilot
+on:
+  push:
+    branches: ['pilot/eco-05e-android-next']
+    paths: ['starters/android/v0.4/**', '.github/workflows/eden-android-next-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: starters/android/v0.4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate wrapper JAR before execution
+        run: echo '621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
+      - run: node --test tests/initializer.test.mjs
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-disabled: true
+      - uses: android-actions/setup-android@v4
+      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - run: ./gradlew --no-daemon --no-build-cache :core:test :app:testDebugUnitTest :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug :app:assembleRelease :app:lintRelease
+      - name: Verify unsigned release identity
+        run: |
+          set -eu
+          apk=app/build/outputs/apk/release/app-release-unsigned.apk
+          test -f "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='org.edenstarter.demo'"
+          if "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify "$apk"; then exit 1; fi
+          sha256sum "$apk"
+      - name: Verify executed core tests
+        run: python scripts/verify_tests.py core/build/test-results/test 25
+  emulator:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-disabled: true
+      - uses: android-actions/setup-android@v4
+      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Validate wrapper JAR before execution
+        run: echo '621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8  starters/android/v0.4/gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
+      - name: Enable KVM on disposable runner
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          arch: x86_64
+          target: google_apis
+          profile: pixel_5
+          emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none
+          disable-animations: true
+          script: |
+            cd starters/android/v0.4 && ./gradlew --no-daemon --no-build-cache :app:connectedDebugAndroidTest && python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug 12
+            cd "$GITHUB_WORKSPACE/starters/android/v0.4" && adb -s "$ANDROID_SERIAL" install -r app/build/outputs/apk/debug/app-debug.apk && EDEN_DISPOSABLE_CI=1 python scripts/cold_restart.py
+
+  generated:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: minimal
+            title: 'Independent Puzzles & Play'
+            package: org.edenqa.minimal
+            modules: ''
+            core_tests: 17
+            native_tests: 9
+          - variant: full
+            title: 'Independent Audio Game'
+            package: org.edenqa.full
+            modules: audio
+            core_tests: 25
+            native_tests: 12
+    env:
+      GENERATED_VARIANT: ${{ matrix.variant }}
+      GENERATED_TITLE: ${{ matrix.title }}
+      GENERATED_PACKAGE: ${{ matrix.package }}
+      GENERATED_MODULES: ${{ matrix.modules }}
+      EXPECTED_CORE: ${{ matrix.core_tests }}
+      EXPECTED_NATIVE: ${{ matrix.native_tests }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-disabled: true
+      - uses: android-actions/setup-android@v4
+      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Generate and verify independent project
+        run: |
+          set -eu
+          export GENERATED_DIR="$RUNNER_TEMP/eden-generated-$GENERATED_VARIANT"
+          node starters/android/v0.4/init.mjs "$GENERATED_TITLE" "$GENERATED_PACKAGE" "$GENERATED_DIR" $GENERATED_MODULES
+          python starters/android/v0.4/tests/generated_acceptance.py
+          echo "GENERATED_DIR=$GENERATED_DIR" >> "$GITHUB_ENV"
+      - name: Build generated project
+        run: |
+          cd "$GENERATED_DIR"
+          echo '621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
+          ./gradlew --no-daemon --no-build-cache :core:test :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug :app:assembleRelease :app:lintRelease
+          python scripts/verify_tests.py core/build/test-results/test "$EXPECTED_CORE"
+          python "$GITHUB_WORKSPACE/starters/android/v0.4/tests/generated_acceptance.py" apk
+          apk=app/build/outputs/apk/release/app-release-unsigned.apk
+          test -f "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='$GENERATED_PACKAGE'"
+          if "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify "$apk"; then exit 1; fi
+          sha256sum "$apk"
+      - name: Enable KVM on disposable runner
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          arch: x86_64
+          target: google_apis
+          profile: pixel_5
+          emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none
+          disable-animations: true
+          script: |
+            cd "$GENERATED_DIR" && ./gradlew --no-daemon --no-build-cache :app:connectedDebugAndroidTest && python scripts/verify_tests.py app/build/outputs/androidTest-results/connected/debug "$EXPECTED_NATIVE"
+            cd "$GENERATED_DIR" && adb -s "$ANDROID_SERIAL" install -r app/build/outputs/apk/debug/app-debug.apk && EDEN_DISPOSABLE_CI=1 python scripts/cold_restart.py
