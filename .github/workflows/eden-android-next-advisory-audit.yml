@@ -1,0 +1,73 @@
+name: ECO-05E scoped comparative advisory audit
+on:
+  push:
+    branches: [pilot/eco-05e-android-next]
+    paths: ['.github/workflows/eden-android-next-advisory-audit.yml']
+permissions:
+  contents: read
+jobs:
+  advisory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Query OSV public advisory database
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/eden-advisory"
+          python - "$RUNNER_TEMP/eden-advisory" <<'PY'
+          import csv, json, pathlib, sys, urllib.request, time, hashlib, datetime
+          from collections import defaultdict
+          out = pathlib.Path(sys.argv[1])
+          sources = {"v0.3":pathlib.Path("docs/eco-05d-dependency-inventory.tsv"),"v0.4":pathlib.Path("docs/eco-05e-dependency-inventory.tsv")}
+          scopes = defaultdict(set)
+          counts = {}
+          for lane,source in sources.items():
+              rows = list(csv.DictReader((l for l in source.read_text().splitlines() if not l.startswith("#")), delimiter="\t"))
+              counts[lane] = len(rows)
+              for r in rows:
+                  scopes[(r["module"],r["version"])].add((lane,r["project"],r["configuration"]))
+          assert scopes, "Empty inventory"
+          keys = sorted(scopes)
+          findings = []
+          def request(url, payload=None):
+              data = None if payload is None else json.dumps(payload).encode()
+              req = urllib.request.Request(url, data=data, headers={"Content-Type":"application/json","User-Agent":"Eden-dependency-audit"})
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(req,timeout=45) as response:
+                          return json.load(response)
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(2 ** attempt)
+          for start in range(0,len(keys),50):
+              batch = keys[start:start+50]
+              response = request("https://api.osv.dev/v1/querybatch", {"queries":[{"package":{"ecosystem":"Maven","name":m},"version":v} for m,v in batch]})
+              results = response["results"]
+              if len(results) != len(batch): raise RuntimeError("Incomplete OSV response")
+              for (m,v), result in zip(batch,results):
+                  if result.get("next_page_token"): raise RuntimeError("Paginated results require explicit follow-up")
+                  for vuln in result.get("vulns",[]):
+                      findings.append({"module":m,"version":v,"id":vuln["id"],"scopes":sorted(scopes[(m,v)])})
+          details = {i:request("https://api.osv.dev/v1/vulns/"+i) for i in sorted({f["id"] for f in findings})}
+          report = {"queried_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"inventory_sha256":{lane:hashlib.sha256(source.read_bytes()).hexdigest() for lane,source in sources.items()},"coordinates_queried":len(keys),"scope_rows":counts,"findings":findings,"advisories":details,"limitations":"Derived Maven inventories scanned at the same time; v0.4 parser includes explicit substitutions and versionless selected entries, prior v0.3 inventory coverage may differ. No binary reachability, Gradle distribution, SDK, or CI action coverage. Empty results do not imply security clearance."}
+          (out/"report.json").write_text(json.dumps(report,indent=2))
+          print("Coordinates queried:",len(keys),"matched coordinate/advisory pairs:",len(findings),"distinct advisories:",len(details))
+          for lane in sources:
+              subset = [f for f in findings if any(s[0] == lane for s in f["scopes"])]
+              coords = sum(any(s[0] == lane for s in value) for value in scopes.values())
+              print(lane, "coordinates:",coords,"matches:",len(subset),"distinct advisories:",len({f["id"] for f in subset}))
+              for f in subset:
+                  lane_scopes = [s[1]+"/"+s[2] for s in f["scopes"] if s[0] == lane]
+                  print(lane,f["module"],f["version"],f["id"],"scopes",json.dumps(lane_scopes))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eden-v03-v04-comparative-advisory-report
+          path: ${{ runner.temp }}/eden-advisory/
+          if-no-files-found: error
+          retention-days: 14
