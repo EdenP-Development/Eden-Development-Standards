@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-28",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
@@ -1999,6 +1999,32 @@
         "milestone": "ER-06G independent offline receiver accepted at 7812393: API26 and API35 each 115 core/58 Android; separate API35 receiver imported exact encrypted transfer offline and reopened plan after cold restart. All jobs successful.",
         "evidence": "https://github.com/EdenP-Development/Eden-Ready/actions/runs/50254359756",
         "limitations": "Separate disposable emulators only, debug synthetic; production sharing disabled. Physical two-device acceptance, production security/privacy review, ER-06H PDF/print, Windows, downloadable APK, signing recovery and signed upgrade remain open. Supplies & Inventory planned. PR #9 remains draft; main ER-05."
+      }
+    },
+    {
+      "name": "Eden Anchor",
+      "repository": "EdenP-Development/Eden-Anchor",
+      "status": "initial_planning_public_repository_no_app",
+      "channels": [
+        {
+          "name": "internal development (proposed)",
+          "package_id": "com.edenpractical.anchor",
+          "certificate_sha256": null,
+          "secret_names": [
+            "EDEN_ANCHOR_INTERNAL_KEYSTORE_BASE64",
+            "EDEN_ANCHOR_INTERNAL_KEYSTORE_PASSWORD"
+          ],
+          "key_custody": "Not provisioned; proposed names only; independent recovery and signer proof required before persistent distribution.",
+          "evidence": null,
+          "last_accepted_version_code": null
+        }
+      ],
+      "development_checkpoint": {
+        "date": "2026-12-28",
+        "handoff": "https://github.com/EdenP-Development/Eden-Anchor/blob/feat/anchor-foundation/CONTINUE_HERE.md",
+        "milestone": "EA-01 product definition, feasibility, privacy and roadmap committed at dca893dcb86fb9a7b7076f010f4a75ca6933b2da.",
+        "evidence": "https://github.com/EdenP-Development/Eden-Anchor/pull/1",
+        "limitations": "Planning only; draft PR, no build/CI, physical tests, key provisioning, release, rights decision or backend spend. Synthetic data only."
       }
     }
   ]
