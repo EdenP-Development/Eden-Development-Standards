@@ -1,5 +1,5 @@
 # Eden Practical — App Idea Backlog
-Updated: 2026-12-01
+Updated: 2026-12-28
 Status: Living idea list, not release commitments.
 
 ## Product direction
@@ -7,6 +7,9 @@ Eden Practical makes straightforward, reliable software that does a useful job w
 
 ## Active concept — Eden Inventory
 A household-first inventory and replenishment tracker with optional path toward small-business use. See [Inventory discovery brief](EDEN_INVENTORY_BRIEF.md). Prioritize simple item records, quantities, units, locations, purchase links and prices, photos, low-stock prompts, recurring replenishment, shopping list, and clearly labeled cost estimates. Optional QR/barcode lookup and team sharing later. No automatic inventory claims.
+
+## Active project — Eden Ledger (2026-12-28)
+Owner-created [public repository](https://github.com/EdenP-Development/Eden-Ledger), Android-first personal alpha; chronological bills/payday cash-flow planning with recurrence, variable/uncertain amounts, rollover and shortfall forecasts. Optional utility history, debt grouping/payoff/consolidation scenarios and savings planning are roadmap items, not implementation. [EL-00 handoff](https://github.com/EdenP-Development/Eden-Ledger/blob/feat/personal-alpha/CONTINUE_HERE.md) records scope, privacy, proposed starter and signing boundaries. No real financial data in public source/CI, no APK or release authorization, no signing secrets provisioned; persistent internal use remains gated by identity, recovery and acceptance. Product chat owns implementation. No storefront or website update.
 
 ## Parked candidates
 | Concept | Core job | Important boundary |
