@@ -15,6 +15,9 @@ Owner selected Uptodown as preferred initial EPS public distribution channel. Se
 ## Future GridMates games
 See the [GridMates future game idea backlog](ideas/GRIDMATES_GAME_BACKLOG.md) for owner-selected puzzle concepts and selection criteria. Ideas are not active projects or release commitments.
 
+## App updates and continuity (2026-12-29)
+Use the [app update procedure](APP_UPDATE_PROCEDURE.md) for persistent Android and other distributed channels: stable identities, increasing versions, actual install-over, durable approved update sources and recovery. Eden Anchor is the sensitive-local-data pilot; no persistent or public release authorization implied.
+
 ## New-project signing foundation
 At project initiation use the [new-project starter](templates/NEW_PROJECT_STARTER.md) to plan identity and signing channels. Before distributing a persistent Android test APK, establish the dedicated internal signer, selected-repository organization Actions secrets, independently verified encrypted recovery and exact signed artifact receipt. Disposable CI remains separate; existing identities are preserved and production authorization remains independent. See [signing management](SIGNING_KEY_MANAGEMENT.md).
 
