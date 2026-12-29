@@ -12,6 +12,8 @@ First marketplace pilot: GridMates: Sudoku Beta 4 Build35 successfully submitted
 - Retain rejection/reviewer feedback verbatim in authorized private evidence, public-safe reason and linked issue in product handoff; reproduce, fix only the implicated issue, repeat affected QA, pin replacement artifact and resubmission result. Preserve original receipt. On approval verify real listing, supported devices, installed version, clean launch, core gameplay, saves, offline and nearby behavior as applicable, policy/support links, and only then mark channel live. Record after-action lessons with actual results. No private console IDs, personal contact details or credentials in public Git.
 
 
+For distributed updates and first persistent distribution, follow [App update and continuity procedure](APP_UPDATE_PROCEDURE.md) for update delivery, increasing version reservation, exact previous APK install-over and product-specific sensitive-data recovery. Keep this checklist as the evidence gate.
+
 Before first persistent test distribution, complete the new-project signing gate in SIGNING_KEY_MANAGEMENT.md: record channel identity, verify dedicated Android internal signer and independent encrypted recovery, confirm selected-repository secret scope, and retain the signed artifact and receipt. Disposable CI fixtures remain distinct from persistent testing. Production approval remains separate.
 
 - [ ] Identify channel, previous accepted APK, package, signer and version.

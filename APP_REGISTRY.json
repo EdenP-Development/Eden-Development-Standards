@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "notes": "Public identifiers only. Null means unverified. No passwords, key bytes or private backup paths. PORT-48 current checkpoints supplement historical receipts; source or CI observations are not publication or physical acceptance. Private project details remain in authorized handoffs.",
   "apps": [
     {
@@ -2004,27 +2004,35 @@
     {
       "name": "Eden Anchor",
       "repository": "EdenP-Development/Eden-Anchor",
-      "status": "initial_planning_public_repository_no_app",
+      "status": "native_android_disposable_qa_active_persistent_internal_gated",
       "channels": [
         {
-          "name": "internal development (proposed)",
-          "package_id": "com.edenpractical.anchor",
+          "name": "disposable QA",
+          "package_id": "com.edenpractical.anchor.qa",
           "certificate_sha256": null,
+          "key_custody": "Disposable CI debug signing only; synthetic test data, no update promise.",
+          "evidence": "https://github.com/EdenP-Development/Eden-Anchor/actions/runs/52581234693/artifacts/18172100019",
+          "last_accepted_version_code": null
+        },
+        {
+          "name": "persistent internal (planned; preflight passed)",
+          "package_id": "com.edenpractical.anchor",
+          "certificate_sha256": "f06aafa0c98eabab51627562b0aad9f82fe412a96c7a7beef66200b9905aa4a9",
           "secret_names": [
             "EDEN_ANCHOR_INTERNAL_KEYSTORE_BASE64",
             "EDEN_ANCHOR_INTERNAL_KEYSTORE_PASSWORD"
           ],
-          "key_custody": "Not provisioned; proposed names only; independent recovery and signer proof required before persistent distribution.",
-          "evidence": null,
+          "key_custody": "Owner reported organization secrets configured; trusted original certificate/private-key probe passed. Owner independent encrypted recovery and selected-repository scope still not confirmed. No signed persistent APK distributed.",
+          "evidence": "https://github.com/EdenP-Development/Eden-Anchor/actions/runs/52412442595",
           "last_accepted_version_code": null
         }
       ],
       "development_checkpoint": {
-        "date": "2026-12-28",
-        "handoff": "https://github.com/EdenP-Development/Eden-Anchor/blob/feat/anchor-foundation/CONTINUE_HERE.md",
-        "milestone": "EA-01 product definition, feasibility, privacy and roadmap committed at dca893dcb86fb9a7b7076f010f4a75ca6933b2da.",
-        "evidence": "https://github.com/EdenP-Development/Eden-Anchor/pull/1",
-        "limitations": "Planning only; draft PR, no build/CI, physical tests, key provisioning, release, rights decision or backend spend. Synthetic data only."
+        "date": "2026-12-29",
+        "handoff": "https://github.com/EdenP-Development/Eden-Anchor/blob/main/CONTINUE_HERE.md",
+        "milestone": "EA-SUPPORT-02 accepted main 85baf112053e2950e6b1579862eced0cd0a17721; teal artwork, support contact handoffs and reminder diagnostics. EA-UX11 and EA-PERSONAL-01 in independent draft PR CI; not accepted at preparation.",
+        "evidence": "https://github.com/EdenP-Development/Eden-Anchor/pull/24",
+        "limitations": "Disposable QA only. No real-record readiness, portable encrypted backup/restore, persistent signed upgrade, recovery confirmation, physical reminder reliability, automatic supporter delivery or public release. Adopt APP_UPDATE_PROCEDURE.md."
       }
     }
   ]
